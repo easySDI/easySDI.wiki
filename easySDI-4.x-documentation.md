@@ -1,14 +1,12 @@
-# easySDI 4.x documentation ![](joomla_30.png)
+# easySDI 4.x documentation [[/images/joomla_30.png|joomla_30]]
 
 ## EasySDI architecture
 
-![](easysdi_modules.png)
+[[/images/easysdi_modules.png|easysdi_modules]]
 
 ## Installation and configuration
 
------
-
-### EasySDI client ![](joomla.png)
+### EasySDI client [[/images/joomla.png|joomla]]
 
 EasySDI client has a “one click” installation process via a Joomla\!
 package installer. You can download it
@@ -46,7 +44,7 @@ documentation](https://docs.joomla.org/J3.x:Language_Overrides_in_Joomla)
 * You can add your custom plugins to change the behavior of some
 pages : \[\[4\_use\_custom\_plugins|Use custom plugins\]\]
 
-### EasySDI server ![](java.jpg)
+### EasySDI server [[/images/java.jpg|java]]
 
 ***Requirements***  
 * [Tomcat](http://tomcat.apache.org/) version \>= 6  
@@ -65,8 +63,6 @@ Server](http://www.esri.com) ,… could be used as well)
 \> \[\[Extract Installation\]\]
 
 ## Developer manual
-
------
 
   - \[\[4\_development\_environment|Development environment\]\]
   - \[\[4\_monitor\_api\_description|Restfull Monitor API
