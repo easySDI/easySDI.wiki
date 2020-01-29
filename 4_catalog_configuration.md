@@ -1,1 +1,0 @@
-4_catalog_configuration
