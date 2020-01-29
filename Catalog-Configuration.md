@@ -256,7 +256,8 @@ The administrator of the plateform can manage for each user the roles he will ha
 
 When a resource manager create an new resource, he will have to select for each role authorized users.
 
-|_.Role|_.Actions|
+| Role| Actions|
+|----------|-------------|
 |Resource Manager|manage ressource (resource's versions): create, edit, delete, publish, ...|
 |Metadata Responsible| validate, update (after validation), and archive metadata|
 |Metadata Editor|edit metadata (before validation)|
