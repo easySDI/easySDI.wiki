@@ -10,7 +10,7 @@
 EasySDI Catalog permit to define and catalog several ressource types (dataset, map, contact, product...). For each type, the admin can manage the associate metadata model.
 You can start from a "blank page" or use an existing one.
 
-You will find [here](files/import_ISO19139.sql) a model to insert in you JOOMLA database. It contains 3 ressource types : contact, dataset, series. It's a sql file to execute in mysql.
+You will find [here](../files/import_ISO19139.sql) a model to insert in you JOOMLA database. It contains 3 ressource types : contact, dataset, series. It's a sql file to execute in mysql.
 If you've done that you can skip the next paragraph.
 
 ## Creation of resource types
@@ -60,7 +60,7 @@ Third, we need to create an access policy for this new service :
 
 Finally we can configure the catalog URL in the JOOMLA admin panel (Component -> EasySDI -> Catalog -> Options)
 * set the Catalog URL field to the CSW virtual service created : http(s)://<server:port>/proxy/<virtualservicename> (e.g. http://localhost:8080/proxy/geonetwork)
-* set the XSLT file corresponding to your model. This XSLT file is used on front-end to display the catalog result and metadata detail sheet. You can find [here](files/XML2HTML.xsl) the XSLT corresponding to the metadata models that we gave you just before.
+* set the XSLT file corresponding to your model. This XSLT file is used on front-end to display the catalog result and metadata detail sheet. You can find [here](../files/XML2HTML.xsl) the XSLT corresponding to the metadata models that we gave you just before.
 
 Be aware that you've created an EasySDI user with the right rules (cf. manage contacts)
 
@@ -80,7 +80,7 @@ What you need to know :
 3. Calling EasySDI function to display a specific metadata sends back XML content of CSW metadata (stored inside CSW catalog) and XML content of EasySDI metadata (stored inside MySQL database and related to resource)
 
 As we can manage metadata profiles for ressource types, it is also needed to manage the output on front-end. This is done by creating an XSL file that will be used to transform the metadata XML to the HTML diplaid on front-end in the catalog results and in the detailed sheet of a metadata. 
-You will find [here](files/catalog_xsl.zip) the XSL and associated css and js files that correspond to the profile shared above (ISO 19139).
+You will find [here](../files/catalog_xsl.zip) the XSL and associated css and js files that correspond to the profile shared above (ISO 19139).
 
 You have also to configure your catalog to make it use this XSL
 
