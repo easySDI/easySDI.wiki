@@ -27,12 +27,12 @@ The EasySDI component is pretty big. Make sure you have configured
 your server to allow upload file bigger than 40 Mo.
 
 Once you have installed the easySDI Package, you can configure it :  
-* (Catalog Configuration)
-* (Map Configuration)
-* (Shop Configuration)
-* (Monitor Configuration)
-* (Dashboard Configuration)
-* (Report Engine)
+* [[Catalog Configuration]]
+* [[Map Configuration]]
+* [[Shop Configuration]]
+* [[Monitor Configuration]]
+* [[Dashboard Configuration]]
+* [[Report Engine]]
 
 ***Customization***  
 * You can customize EasySDI Client with a Joomla\! template, see :
