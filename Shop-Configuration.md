@@ -50,7 +50,7 @@ Note: all fields are mandatory. If you only use download features, you can keep 
     * Folder to store uploaded diffusion package : [download]: choose the folder where packaged data for download will be stored (securize this folder with an htaccess)
     * Folder to store uploaded data for integration purpose : if you have an integration system, this is where file will be uploaded to (securize this folder with an htaccess)
     * Map context for the basket : [extraction] the easySDI MAP you created for the shop	
-    * Global extraction user : [extraction] this is the user that will have access to the [[WPS]] service (v4.0+) or [[extractionInterface]] (v4.3+)
+    * Global extraction user : [extraction] this is the user that will have access to the [[WPS]] service (v4.0+) or [[Shop REST Service]] (v4.3+)
 *    * This user will have access to ALL order (in sent status) of ALL providers
 *    * To give access to the service to a specific organism (with only it's products): set it in Contact/Organisms
     * Folder to store the uploaded order responses : [extraction] Files containing order's response data files will be uploaded here (securize this folder with an htaccess)
