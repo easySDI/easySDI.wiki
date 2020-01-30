@@ -64,7 +64,8 @@ ProxyPassReverse /proxy www.proxy-easysdi:8080/proxy
  *Proxy Service configuration*
  The Map viewer sends GetCapabilities requests on the remote services added to the map to retreive for each available operation the URL to query.
  With the use of the Apache module_proxy, those URL won't be overwritten with the reverse proxy URL (eg : www.my-easysdi.com/proxy) (this is not the purpose of this module) and will expose URL of the original location (eg : www.proxy-easysdi:8080/proxy). The following map requests for those operations will failed due to crossdomain restriction.
- ```xml
+
+```xml
  <GetFeatureInfo>
  <Format>application/vnd.ogc.gml</Format>
  <DCPType>
@@ -89,7 +90,7 @@ ProxyPassReverse /proxy www.proxy-easysdi:8080/proxy
  - With the configured Apache reverse proxy, this service can be reached at www.my-easysdi.com/proxy/ogc/myvirtualwms
  - Set "www.my-easysdi.com/proxy/ogc/myvirtualwms" as the *Host Translator* value, then the capabilities document will be overwritten and expose redirected URL, eg :
  
-		```xml
+```xml
  <GetFeatureInfo>
  <Format>application/vnd.ogc.gml</Format>
  <DCPType>
@@ -103,7 +104,7 @@ ProxyPassReverse /proxy www.proxy-easysdi:8080/proxy
  </HTTP>
  </DCPType>
  </GetFeatureInfo>
- ```
+```
  
  ### Print service
 
@@ -185,8 +186,9 @@ ProxyPassReverse /proxy www.proxy-easysdi:8080/proxy
  * Style : One of the advertised layer styles. Must be provided.
  * Options : All the key/value pairs (comma separated) to add in the 'options' object to send to the layer constructor 
  `xmlnew OpenLayers.Layer.WMS (name, url, params, options)`
- eg : ```
-		resolutions: [1056.633663,528.3168317,264.1584158,132.0792079,66.03960396,26.41584158, 13.229166668, 6.614583334, 2.645833334],
+ eg : 
+```
+ resolutions: [1056.633663,528.3168317,264.1584158,132.0792079,66.03960396,26.41584158, 13.229166668, 6.614583334, 2.645833334],
  attribution:'<a href="http://www.provider.org/" target="_blank"><img src="http://provder.org/logo.gif"></a>
  <a href="http://www.provider.org/terms.pdf" alt="TOS" title="TOS" target="_blank">Terms of Service</a>
  ```
@@ -198,7 +200,7 @@ ProxyPassReverse /proxy www.proxy-easysdi:8080/proxy
 
  * *Name* : page title
  * *Alias* : internal identifier
- * *Url* : URL to view the context (with the default Joomla! template. To go further on integrated context in Joomla!, see [[Defining Context Links]])
+ * *Url* : URL to view the context (with the default Joomla! template. To go further on integrated context in Joomla!, see [Defining Context Links](#context_link) )
  * *Background group* : group to use as background group. This means that layers of this group will be used as base layers in the map.
  * *Overlay Groups* : groups to use as overlay group.
  * *Default adding group* : the layer adding with the "Add layer" tool will be here. If not set, the first overlay group will be used for that purpose.
@@ -224,7 +226,7 @@ If you want to use your own template or refine the default rendering, you need t
 
 # Loading a context
 
-## Defining Joomla! links
+## <a name="context_link"></a>Defining Joomla! links
 
 To allow user access to the defined contexts, EasySDI administrator has to provide links to them. 
 
