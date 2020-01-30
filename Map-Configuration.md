@@ -206,7 +206,7 @@ ProxyPassReverse /proxy www.proxy-easysdi:8080/proxy
  * *Default adding group* : the layer adding with the "Add layer" tool will be here. If not set, the first overlay group will be used for that purpose.
  * *Service* : available services in this context. This list must contain all the services delivering the layers belonging to the selected groups (background and overlay). 
  This list can contain additional services available for adding layer with the "Add layer" tool.
- * *Default service type* : when using a Proxyhost (see [[System_environment]]), you can dynamically add services in the viewer. The type of those services must be set here. Only one type by context.
+ * *Default service type* : when using a Proxyhost (see [[System environment]]), you can dynamically add services in the viewer. The type of those services must be set here. Only one type by context.
  * *Srs* : System reference system of the map, eg : EPSG:900913
  * *Unit* : Unit of the map.
  * *Center coordinates* : Center coordinates, in the previous srs, of the map, eg : -900, 5350000
