@@ -2,6 +2,7 @@
 
 Go to the Joomla! admin panel, choose Components-> EasySDI -> Monitor -> Options and enter the new key:
 MONITOR_URL -> `http://{Server}/Monitor`
+
 For example: `http://Admin:adm@localhost:8080/Monitor`
 
 If you do not give the username/password to the servlet, Monitor will prompt you credentials the first time you try to access a protected ressource. Be aware of one thing: if your Joomla directory is protected by a .htaccess file that is configured to prompt credentials, then you will have to add the Monitor credentials to the valid-user in the .htpasswd file.
