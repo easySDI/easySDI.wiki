@@ -30,7 +30,7 @@ specialties)
 The EasySDI component is pretty big. Make sure you have configured
 your server to allow upload file bigger than 40 Mo.
 
-Once you have installed the easySDI Package, you can configure it :  
+Once you have installed the easySDI Package, you can ***configure it*** :  
 * [[Catalog Configuration]]
 * [[Map Configuration]]
 * [[Shop Configuration]]
@@ -60,6 +60,7 @@ Server](http://www.esri.com) ,… )
 * [MapFish Print](https://github.com/mapfish/mapfish-print)
 (Optional: java servlet for printing maps in PDF)
 
+***Installation guides***  
 - [[Proxy Installation]] 
 - [[Geonetwork configuration]]
 - [[Monitor Installation]]
