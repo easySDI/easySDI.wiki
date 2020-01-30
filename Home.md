@@ -1,5 +1,9 @@
 # easySDI 4.x documentation [[/images/joomla_30.png|joomla_30]]
 
+| :warning: WARNING: easySDI has no community support |
+| --- |
+| To obtain maintenance/support on this product, contact [Depth SA (CH)](http://www.depth.ch/) or [Datakode (FR)](https://www.datakode.fr/)|
+
 ## EasySDI architecture
 
 [[/images/easysdi_modules.png|easysdi_modules]]
