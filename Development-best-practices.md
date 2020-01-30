@@ -104,7 +104,7 @@ Note : x.x is the current version. On version update, the continuous integration
 ## External libraries
 
 * External libraries have to be validated by TC before add or upgrade
-* If any hack has to be done in external libs, the have to be validated by TC, and reported in [[4 libs code hack list]]
+* If any hack has to be done in external libs, the have to be validated by TC, and reported in [[libs code hack list]]
 
 ## SVN Management
 
