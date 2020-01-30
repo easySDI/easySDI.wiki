@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<!-- Mirrored from forge.easysdi.org/projects/easysdi/search by HTTrack Website Copier/3.x [XR&CO'2014], Wed, 29 Jan 2020 11:23:02 GMT -->
+<!-- Added by HTTrack --><meta http-equiv="content-type" content="text/html;charset=utf-8" /><!-- /Added by HTTrack -->
+<head>
+<meta charset="utf-8" />
+<title>Recherche - easySDI - easySDI Forge</title>
+<meta name="description" content="Redmine" />
+<meta name="keywords" content="issue,bug,tracker" />
+<meta content="authenticity_token" name="csrf-param" />
+<meta content="KSbySdagXxOr/RIWnDaa7ws08VWjS/k1zNEJmufwces=" name="csrf-token" />
+<link rel='shortcut icon' href='https://forge.easysdi.org/favicon.ico?1413918776' />
+<link href="../../stylesheets/jquery/jquery-ui-1.9.28dfc.css?1413918776" media="all" rel="stylesheet" type="text/css" />
+<link href="../../themes/easysdi/stylesheets/applicationa60a.css?1406896293" media="all" rel="stylesheet" type="text/css" />
+
+<script src="../../javascripts/jquery-1.8.3-ui-1.9.2-ujs-2.0.38dfc.js?1413918776" type="text/javascript"></script>
+<script src="../../javascripts/application8dfc.js?1413918776" type="text/javascript"></script>
+<script type="text/javascript">
+//<![CDATA[
+$(window).load(function(){ warnLeavingUnsaved('Cette page contient du texte non sauvegardé qui sera perdu si vous quittez la page.'); });
+//]]>
+</script>
+
+
+<!-- page specific tags -->
+</head>
+<body class="theme-Easysdi project-easysdi controller-search action-index">
+<div id="wrapper">
+<div id="wrapper2">
+<div id="wrapper3">
+<div id="top-menu">
+    <div id="account">
+        <ul><li><a href="https://forge.easysdi.org/login" class="login">Connexion</a></li></ul>    </div>
+    
+    <ul><li><a href="https://forge.easysdi.org/" class="home">Accueil</a></li>
+<li><a href="https://forge.easysdi.org/projects" class="projects">Projets</a></li>
+<li><a href="http://www.redmine.org/guide" class="help">Aide</a></li></ul></div>
+
+<div id="header">
+    <div id="quick-search">
+        <form accept-charset="UTF-8" action="https://forge.easysdi.org/projects/easysdi/search" method="get"><div style="margin:0;padding:0;display:inline"><input name="utf8" type="hidden" value="&#x2713;" /></div>
+        
+        <label for='q'>
+          <a href="search.html" accesskey="4">Recherche</a>:
+        </label>
+        <input accesskey="f" class="small" id="q" name="q" size="20" type="text" value="" />
+</form>        
+    </div>
+
+    <h1>easySDI</h1>
+
+    <div id="main-menu">
+        <ul><li><a href="../easysdi.html" class="overview">Aperçu</a></li>
+<li><a href="https://forge.easysdi.org/projects/easysdi/activity" class="activity">Activité</a></li>
+<li><a href="roadmap.html" class="roadmap">Roadmap</a></li>
+<li><a href="https://forge.easysdi.org/projects/easysdi/issues" class="issues">Demandes</a></li>
+<li><a href="news.html" class="news">Annonces</a></li>
+<li><a href="wiki/Documentation.html" class="wiki">Wiki</a></li>
+<li><a href="boards.html" class="boards">Forums</a></li>
+<li><a href="files.html" class="files">Fichiers</a></li>
+<li><a href="https://forge.easysdi.org/projects/easysdi/repository" class="repository">Dépôt</a></li></ul>
+    </div>
+</div>
+
+<div id="main" class="nosidebar">
+    <div id="sidebar">
+        
+        
+    </div>
+
+    <div id="content">
+        
+        <h2>Recherche</h2>
+
+<div class="box">
+<form accept-charset="UTF-8" action="https://forge.easysdi.org/projects/easysdi/search" id="search-form" method="get"><div style="margin:0;padding:0;display:inline"><input name="utf8" type="hidden" value="&#x2713;" /></div>
+<label class="hidden-for-sighted" for="search-input">Champ de recherche</label>
+<p><input id="search-input" name="q" size="60" type="text" value="" />
+<label class="hidden-for-sighted" for="scope">Périmètre de recherche</label><select id="scope" name="scope"><option value="all">Tous les projets</option>
+<option value="" selected="selected">easySDI</option></select>
+<input name="all_words" type="hidden" value="" />
+<label><input checked="checked" id="all_words" name="all_words" type="checkbox" value="1" /> Tous les mots</label>
+<input name="titles_only" type="hidden" value="" />
+<label><input id="titles_only" name="titles_only" type="checkbox" value="1" /> Uniquement dans les titres</label>
+</p>
+
+<p id="search-types">
+<label><input checked="checked" id="issues" name="issues" type="checkbox" value="1" /> <a href="#">Demandes</a></label>
+<label><input checked="checked" id="news" name="news" type="checkbox" value="1" /> <a href="#">Annonces</a></label>
+<label><input checked="checked" id="changesets" name="changesets" type="checkbox" value="1" /> <a href="#">Révisions</a></label>
+<label><input checked="checked" id="wiki_pages" name="wiki_pages" type="checkbox" value="1" /> <a href="#">Pages wiki</a></label>
+<label><input checked="checked" id="messages" name="messages" type="checkbox" value="1" /> <a href="#">Messages</a></label>
+</p>
+
+<p><input name="commit" type="submit" value="Soumettre" /></p>
+</form></div>
+
+
+<p class="pagination">
+</p>
+
+
+<script type="text/javascript">
+//<![CDATA[
+
+$("#search-types a").click(function(e){
+  e.preventDefault();
+  $("#search-types input[type=checkbox]").attr('checked', false);
+  $(this).siblings("input[type=checkbox]").attr('checked', true);
+  if ($("#search-input").val() != "") {
+    $("#search-form").submit();
+  }
+});
+
+//]]>
+</script>
+        
+        <div style="clear:both;"></div>
+    </div>
+</div>
+</div>
+
+<div id="ajax-indicator" style="display:none;"><span>Chargement...</span></div>
+<div id="ajax-modal" style="display:none;"></div>
+
+<div id="footer">
+  <div class="bgl"><div class="bgr">
+    Powered by <a href="http://www.redmine.org/">Redmine</a> &copy; 2006-2014 Jean-Philippe Lang
+  </div></div>
+</div>
+</div>
+</div>
+
+</body>
+
+<!-- Mirrored from forge.easysdi.org/projects/easysdi/search by HTTrack Website Copier/3.x [XR&CO'2014], Wed, 29 Jan 2020 11:23:02 GMT -->
+</html>

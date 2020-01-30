@@ -1,0 +1,519 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<!-- Mirrored from forge.easysdi.org/projects/easysdi/wiki/4_map_configuration by HTTrack Website Copier/3.x [XR&CO'2014], Wed, 29 Jan 2020 11:23:32 GMT -->
+<!-- Added by HTTrack --><meta http-equiv="content-type" content="text/html;charset=utf-8" /><!-- /Added by HTTrack -->
+<head>
+<meta charset="utf-8" />
+<title>4 map configuration - easySDI - easySDI Forge</title>
+<meta name="description" content="Redmine" />
+<meta name="keywords" content="issue,bug,tracker" />
+<meta content="authenticity_token" name="csrf-param" />
+<meta content="KSbySdagXxOr/RIWnDaa7ws08VWjS/k1zNEJmufwces=" name="csrf-token" />
+<link rel='shortcut icon' href='https://forge.easysdi.org/favicon.ico?1413918776' />
+<link href="../../../stylesheets/jquery/jquery-ui-1.9.28dfc.css?1413918776" media="all" rel="stylesheet" type="text/css" />
+<link href="../../../themes/easysdi/stylesheets/applicationa60a.css?1406896293" media="all" rel="stylesheet" type="text/css" />
+
+<script src="../../../javascripts/jquery-1.8.3-ui-1.9.2-ujs-2.0.38dfc.js?1413918776" type="text/javascript"></script>
+<script src="../../../javascripts/application8dfc.js?1413918776" type="text/javascript"></script>
+<script type="text/javascript">
+//<![CDATA[
+$(window).load(function(){ warnLeavingUnsaved('Cette page contient du texte non sauvegardé qui sera perdu si vous quittez la page.'); });
+//]]>
+</script>
+
+
+<!-- page specific tags -->
+</head>
+<body class="theme-Easysdi project-easysdi controller-wiki action-show">
+<div id="wrapper">
+<div id="wrapper2">
+<div id="wrapper3">
+<div id="top-menu">
+    <div id="account">
+        <ul><li><a href="https://forge.easysdi.org/login" class="login">Connexion</a></li></ul>    </div>
+    
+    <ul><li><a href="https://forge.easysdi.org/" class="home">Accueil</a></li>
+<li><a href="https://forge.easysdi.org/projects" class="projects">Projets</a></li>
+<li><a href="http://www.redmine.org/guide" class="help">Aide</a></li></ul></div>
+
+<div id="header">
+    <div id="quick-search">
+        <form accept-charset="UTF-8" action="https://forge.easysdi.org/projects/easysdi/search" method="get"><div style="margin:0;padding:0;display:inline"><input name="utf8" type="hidden" value="&#x2713;" /></div>
+        <input name="wiki_pages" type="hidden" value="1" />
+        <label for='q'>
+          <a href="../search.html" accesskey="4">Recherche</a>:
+        </label>
+        <input accesskey="f" class="small" id="q" name="q" size="20" type="text" />
+</form>        
+    </div>
+
+    <h1>easySDI</h1>
+
+    <div id="main-menu">
+        <ul><li><a href="../../easysdi.html" class="overview">Aperçu</a></li>
+<li><a href="https://forge.easysdi.org/projects/easysdi/activity" class="activity">Activité</a></li>
+<li><a href="../roadmap.html" class="roadmap">Roadmap</a></li>
+<li><a href="https://forge.easysdi.org/projects/easysdi/issues" class="issues">Demandes</a></li>
+<li><a href="../news.html" class="news">Annonces</a></li>
+<li><a href="Documentation.html" class="wiki selected">Wiki</a></li>
+<li><a href="../boards.html" class="boards">Forums</a></li>
+<li><a href="../files.html" class="files">Fichiers</a></li>
+<li><a href="https://forge.easysdi.org/projects/easysdi/repository" class="repository">Dépôt</a></li></ul>
+    </div>
+</div>
+
+<div id="main" class="">
+    <div id="sidebar">
+          
+<h3>Wiki</h3>
+<ul>
+  <li><a href="Documentation.html">Page de démarrage</a></li>
+  <li><a href="index.html">Index par titre</a></li>
+  <li><a href="date_index.html">Index par date</a></li>
+</ul>
+
+
+        
+    </div>
+
+    <div id="content">
+        
+        <div class="contextual">
+  
+  
+  
+  
+  
+  
+
+</div>
+
+<p class="breadcrumb"><a href="Documentation.html">Documentation</a> » <a href="4.html">4</a> » </p>
+
+
+<div class="wiki wiki-page">
+  <a name="Map-configuration"></a>
+<h1 ><img src="../../../attachments/download/657/easysdi_picto_map.jpg" alt="" /> Map configuration<a href="#Map-configuration" class="wiki-anchor">&para;</a></h1>
+
+
+	<p>MAP is a module to generate a geodata viewer with view, annotate, search and query capabilities based on OGC services (WMS, WFS, WPS...).</p>
+
+
+	<ul class="toc"><li><a href="#Map-configuration">Map configuration</a><ul><li><a href="#Component-options">Component options</a><ul><li><a href="#Proxyhost">Proxyhost</a></li><li><a href="#Print-service">Print service</a></li></ul>
+</li><li><a href="#Layer-groups-properties">Layer groups properties</a></li><li><a href="#Layer-properties">Layer properties</a></li><li><a href="#Map-context-properties">Map context properties</a></li><li><a href="#Applying-Joomla-template-to-Geodata-viewer">Applying Joomla template to Geodata viewer</a></li></ul>
+</li><li><a href="#Loading-a-context">Loading a context</a><ul><li><a href="#Defining-Joomla-links">Defining Joomla! links</a></li><li><a href="#Access-process">Access process</a></li></ul></li></ul>
+
+
+	<p>EasySDI Map Geodata viewer can be deliveres as Geoext or as Leaflet.</p>
+
+
+	<p>Geoext Map is built on several javascript libraries :</p>
+
+
+	<p>- OpenLayers <a class="external" href="http://openlayers.org/">http://openlayers.org/</a><br />- ExtJS <a class="external" href="http://www.sencha.com/products/extjs">http://www.sencha.com/products/extjs</a><br />- GeoExt <a class="external" href="http://www.geoext.org/">http://www.geoext.org/</a><br />- OpenGeo Suite SDK <a class="external" href="http://opengeo.org/technology/sdk/">http://opengeo.org/technology/sdk/</a></p>
+
+
+	<p>The purpose of using this libraries combination is to give the best user experience.</p>
+
+
+	<p><img src="../../../attachments/download/661/UI-map.png" alt="" /></p>
+
+
+	<p>As EasySDI Map is a Joomla! component, the administration section is a standard Joomla! back-end site.<br />The main purpose of the administration section is to define <strong>contexts</strong>.</p>
+
+
+	<p>A context consists of the contents (geoservices and layers) and of the tools available in the geodata viewer.<br />A context, and all of its constituting elements, are subject to access level restrictions.</p>
+
+
+	<p>With the combination of context definition and access level restrictions, you can build a powerfull geodata viewer with a very fine-tune user access management.</p>
+
+
+	<a name="Component-options"></a>
+<h2 >Component options<a href="#Component-options" class="wiki-anchor">&para;</a></h2>
+
+
+<hr />
+
+
+<blockquote>
+
+	<a name="Proxyhost"></a>
+<h3 >Proxyhost<a href="#Proxyhost" class="wiki-anchor">&para;</a></h3>
+
+
+<blockquote>
+
+	<p>As the component Map is a javascript base viewer consuming remote OGC web services, you have to handle the same origin policy in your system configuration to avoid crossdomain restrictions.</p>
+
+
+	<p>Two ways to configure your system :</p>
+
+
+	<ul>
+	<li><strong>Use a ProxyHost</strong> <br />EasySDI provide a proxy php by default that is used if nothing is filled in this field</li>
+	</ul>
+
+
+<blockquote>
+
+	<p>This solution is not recommanded due to security holes that this script introduces into EasySDI solution.<br />To handle same origin policy and assure remote web services security access, we do recommand to use the EasySDI Proxy combined with a web server proxy/gateway extension, like apache proxy_module.</p>
+
+
+</blockquote>
+
+	<ul>
+	<li><strong>EasySDI Proxy &#38; Apache proxy_module</strong><br />See Apache documentation : <a class="external" href="http://httpd.apache.org/docs/2.2/en/mod/mod_proxy.html">http://httpd.apache.org/docs/2.2/en/mod/mod_proxy.html</a></li>
+	</ul>
+
+
+<blockquote>
+
+	<p><strong>Apache configuration</strong><br />Let's explained by the example :</p>
+
+
+<blockquote>
+
+	<p>You are hosting your Joomla site at the following address : <a class="external" href="http://www.my-easysdi.com/">www.my-easysdi.com</a>.<br />And having your EasySDI Proxy servlet at this one : <a class="external" href="http://www.proxy-easysdi:8080/proxy">www.proxy-easysdi:8080/proxy</a>. <br />In order to access your proxied services into the map viewer, the two have to be in the same domain, so define <a class="external" href="http://www.my-easysdi.com/proxy">www.my-easysdi.com/proxy</a> as EasySDI Proxy URL would be the solution.<br />To do that :<br />1/ Enable proxy_module : open the Apache configuration file [Apache root]/conf/httpd.conf, remove '#' character in front of, or add the all following line <br /><pre>LoadModule proxy_module modules/mod_proxy.so</pre><br />2/ Define your reverse proxy at the end of the configuration file :</p>
+
+
+</blockquote></blockquote>
+
+<blockquote><blockquote>
+
+<pre>
+ProxyPass /proxy www.proxy-easysdi:8080/proxy
+ProxyPassReverse /proxy www.proxy-easysdi:8080/proxy
+</pre>
+
+</blockquote>
+
+	<p>With this configuration, the map viewer makes requests for content in the name-spaced of the reverse proxy. The reverse proxy then sends those requests to the actual Proxy location and returns the content as if it was itself the origin.</p>
+
+
+</blockquote>
+
+<blockquote>
+
+	<p><strong>Proxy Service configuration</strong><br />The Map viewer sends GetCapabilities requests on the remote services added to the map to retreive for each available operation the URL to query.<br />With the use of the Apache module_proxy, those URL won't be overwritten with the reverse proxy URL (eg : <a class="external" href="http://www.my-easysdi.com/proxy">www.my-easysdi.com/proxy</a>) (this is not the purpose of this module) and will expose URL of the original location (eg : <a class="external" href="http://www.proxy-easysdi:8080/proxy">www.proxy-easysdi:8080/proxy</a>). The following map requests for those operations will failed due to crossdomain restriction.</p>
+
+
+<blockquote>
+
+<pre>
+ &lt;GetFeatureInfo&gt;
+ &lt;Format&gt;application/vnd.ogc.gml&lt;/Format&gt;
+ &lt;DCPType&gt;
+ &lt;HTTP&gt;
+ &lt;Get&gt;
+ &lt;OnlineResource xlink:href="http://www.proxy-easysdi:8080/proxy/ogc/myvirtualwms?"/&gt;
+ &lt;/Get&gt;
+ &lt;Post&gt;
+ &lt;OnlineResource xlink:href="http://www.proxy-easysdi:8080/proxy/ogc/myvirtualwms?"/&gt;
+ &lt;/Post&gt;
+ &lt;/HTTP&gt;
+ &lt;/DCPType&gt;
+ &lt;/GetFeatureInfo&gt;
+ </pre>
+
+</blockquote></blockquote></blockquote>
+
+<blockquote><blockquote>
+
+	<p>To get around this problem, the EasySDI Proxy proposes a <strong>Host translator</strong> option for each proxied service (called Virtual Service, see EasySDI component Service documentation).<br />Use your reverse proxy URL as the <strong>host translator</strong>, will allow the EasySDI Proxy to overwrite all the URL contained in the capabilities document and then all the requests from the Map viewer to be correctly redirected.</p>
+
+
+</blockquote></blockquote>
+
+<blockquote><blockquote>
+
+	<p>To follow the previous example :<br />- You set a vitual service named 'myvirtualwms' in your EasySDI Proxy configuration.<br />- The original address of this service is <a class="external" href="http://www.proxy-easysdi:8080/proxy/ogc/myvirtualwms">www.proxy-easysdi:8080/proxy/ogc/myvirtualwms</a><br />- With the configured Apache reverse proxy, this service can be reached at <a class="external" href="http://www.my-easysdi.com/proxy/ogc/myvirtualwms">www.my-easysdi.com/proxy/ogc/myvirtualwms</a><br />- Set "www.my-easysdi.com/proxy/ogc/myvirtualwms" as the <strong>Host Translator</strong> value, then the capabilities document will be overwritten and expose redirected URL, eg :</p>
+
+
+<blockquote>
+
+<pre>
+ &lt;GetFeatureInfo&gt;
+ &lt;Format&gt;application/vnd.ogc.gml&lt;/Format&gt;
+ &lt;DCPType&gt;
+ &lt;HTTP&gt;
+ &lt;Get&gt;
+ &lt;OnlineResource xlink:href="http://www.my-easysdi.com/proxy/ogc/myvirtualwms?"/&gt;
+ &lt;/Get&gt;
+ &lt;Post&gt;
+ &lt;OnlineResource xlink:href="http://www.my-easysdi.com/proxy/ogc/myvirtualwms?"/&gt;
+ &lt;/Post&gt;
+ &lt;/HTTP&gt;
+ &lt;/DCPType&gt;
+ &lt;/GetFeatureInfo&gt;
+ </pre>
+
+</blockquote></blockquote>
+
+</blockquote>
+
+	<a name="Print-service"></a>
+<h3 >Print service<a href="#Print-service" class="wiki-anchor">&para;</a></h3>
+
+
+</blockquote>
+
+<blockquote>
+
+	<p>It is required to deploy the mapfish print servlet available here : <a class="external" href="../files.html">https://forge.easysdi.org/projects/easysdi/files</a></p>
+
+
+	<ul>
+	<li>Url of the print service</li>
+	</ul>
+
+
+	<p>Url of the mapfish-print service, eg : <a class="external" href="http://localhost/print-servlet/pdf/">http://localhost/print-servlet/pdf/</a><br />If this URL is not defined, the Print tool will be automatically disabled.</p>
+
+
+	<ul>
+	<li>Url of the method print</li>
+	</ul>
+
+
+	<p>Url of the print method.<br />If not set, it will be deducted from the print service URL like this :<br />[print service url]print.pdf</p>
+
+
+	<ul>
+	<li>Url of the method create</li>
+	</ul>
+
+
+	<p>Url of the create method.<br />If not set, it will be deducted from the print service URL like this :<br />[print service url]create.json</p>
+
+
+</blockquote>
+
+	<a name="Layer-groups-properties"></a>
+<h2 >Layer groups properties<a href="#Layer-groups-properties" class="wiki-anchor">&para;</a></h2>
+
+
+<hr />
+
+
+<blockquote>
+
+	<p>Layer groups are used to gather layers by theme/subject in the map viewer.</p>
+
+
+	<ul>
+	<li><strong>Name</strong> : visible denomination of the group in the layers tree </li>
+		<li><strong>Alias</strong> : internal denomination of the group in the map viewer.<br />The alias 'background' is a reserved word used by the viewer to identify the background layer group (typically, a background layer group contains exclusive base layers).<br />As background group is defined by context and is not an intrinsic property of a group, the used of this alias is protected.</li>
+		<li><strong>is default open</strong> : initial opening status of the group</li>
+	</ul>
+
+
+</blockquote>
+
+	<a name="Layer-properties"></a>
+<h2 >Layer properties<a href="#Layer-properties" class="wiki-anchor">&para;</a></h2>
+
+
+<hr />
+
+
+<blockquote>
+
+	<ul>
+	<li><strong>Name</strong> : initial layer name in the layer tree, overwrite with the value from the capabilities of the service</li>
+		<li><strong>Alias</strong> : internal denomination</li>
+		<li><strong>Type</strong> : GeoExt or Leaflet Map type</li>
+		<li><strong>Overlay Groups</strong> : group to which the layer belongs to</li>
+		<li><strong>Service</strong> : physical or virtual service from which the layer is issued</li>
+		<li><strong>Authentication</strong> : optional user/password fields in case of the selected service requires authentication</li>
+		<li><strong>Layer</strong> : layer name as  defined in the service. Button at the right of this combobox executes a GetCapabilities on the selected service and populates with layer names this element</li>
+		<li><strong>Tiled</strong> : layer tiled state</li>
+		<li><strong>Default visible</strong> : initial layer visibility</li>
+		<li><strong>Opacity</strong> : initial layer opacity</li>
+		<li><strong>Metadata link</strong> : url to a web page. If defined, the layer tree node will be rendered as a link.</li>
+	</ul>
+
+
+	<ul>
+	<li><strong>To add as an OpenLayers layer</strong><br />Adding a layer to the viewer is done by using high-level libraries options (OpenGeo SDK and GeoExt).<br />However, this option allow to define a layer directly with the low-level librarie OpenLayers. <br />This can be usefull when :<br />- some specific parameters are not handle by the high-level libraries<br />- the layer to add is a WMTS which does not have a high-level libraries handler</li>
+	</ul>
+
+
+<blockquote>
+
+The following properties are used to build the OpenLayers layer, in combination with the previous generic properties :
+	<ul>
+	<li><strong>WMTS</strong></li>
+	</ul>
+
+
+<blockquote>
+
+	<ul>
+	<li>Style : One of the advertised layer styles.  Must be provided.</li>
+		<li>Matrix Set : One of the advertised matrix set identifiers.  Must be provided.</li>
+		<li>Options : All the key/value pairs (comma separated) to add in the 'config' object to send to the layer constructor</li>
+	</ul>
+
+
+<blockquote>
+
+<pre>new OpenLayers.Layer.WMTS (config)</pre><br />eg : <pre>format:"image/png",
+ dimensions:[],
+ requestEncoding: "KVP",
+ matrixIds:[
+ {identifier:"0",scaleDenominator:559082264.02,matrixWidth:1,matrixHeight:1,tileWidth:256,tileHeight:256,topLeftCorner:{lon:-20037508.34,lat:20037508.34 }},
+ {identifier:"1",scaleDenominator:279541132.01,matrixWidth:2,matrixHeight:2,tileWidth:256,tileHeight:256,topLeftCorner:{lon:-20037508.34,lat:20037508.34 }},
+ {identifier:"2",scaleDenominator:139770566.00,matrixWidth:4,matrixHeight:4,tileWidth:256,tileHeight:256,topLeftCorner:{lon:-20037508.34,lat:20037508.34 }},
+ {identifier:"3",scaleDenominator:698852830.03,matrixWidth:8,matrixHeight:8,tileWidth:256,tileHeight:256,topLeftCorner:{lon:-20037508.34,lat:20037508.34 }}
+ ]</pre>
+
+</blockquote>
+
+	<p><strong>NB</strong> : To allow a WMTS layer with a KVP request Encoding to be print with MapFish Print, the matrixIds param must be provided with all the properties present in the previous example.</p>
+
+
+</blockquote>
+
+	<ul>
+	<li><strong>WMS/WMS-C</strong></li>
+	</ul>
+
+
+<blockquote>
+
+	<ul>
+	<li>Style : One of the advertised layer styles.  Must be provided.</li>
+		<li>Options : All the key/value pairs (comma separated) to add in the 'options' object to send to the layer constructor</li>
+	</ul>
+
+
+<blockquote>
+
+<pre>new OpenLayers.Layer.WMS (name, url, params, options)</pre><br />eg : <pre>resolutions: [1056.633663,528.3168317,264.1584158,132.0792079,66.03960396,26.41584158, 13.229166668, 6.614583334, 2.645833334],
+ attribution:'&lt;a href="http://www.provider.org/" target="_blank"&gt;&lt;img src="http://provder.org/logo.gif"&gt;&lt;/a&gt;
+ &lt;a href="http://www.provider.org/terms.pdf" alt="TOS" title="TOS" target="_blank"&gt;Terms of Service&lt;/a&gt;</pre>
+
+</blockquote></blockquote></blockquote></blockquote>
+
+	<a name="Map-context-properties"></a>
+<h2 >Map context properties<a href="#Map-context-properties" class="wiki-anchor">&para;</a></h2>
+
+
+<hr />
+
+
+<blockquote>
+
+	<ul>
+	<li><strong>Name</strong> : page title</li>
+		<li><strong>Alias</strong> : internal identifier</li>
+		<li><strong>Url</strong> : URL to view the context (with the default Joomla! template. To go further on integrated context in Joomla!, see <a href="Defining_Context_Links6ef2.html?parent=4_map_configuration" class="wiki-page new">Defining Context Links</a>)</li>
+		<li><strong>Background group</strong> : group to use as background group. This means that layers of this group will be used as base layers in the map.</li>
+		<li><strong>Overlay Groups</strong> : groups to use as overlay group.</li>
+		<li><strong>Default adding group</strong> : the layer adding with the "Add layer" tool will be here. If not set, the first overlay group will be used for that purpose.</li>
+		<li><strong>Service</strong> : available services in this context. This list must contain all the services delivering the layers belonging to the selected groups (background and overlay). <br />This list can contain additional services available for adding layer with the "Add layer" tool.</li>
+		<li><strong>Default service type</strong> : when using a Proxyhost (see <a href="System_environment.html" class="wiki-page">System_environment</a>), you can dynamically add services in the viewer. The type of those services must be set here. Only one type by context.</li>
+		<li><strong>Srs</strong> : System reference system of the map, eg : EPSG:900913</li>
+		<li><strong>Unit</strong> : Unit of the map.</li>
+		<li><strong>Center coordinates</strong> : Center coordinates, in the previous srs, of the map, eg : -900, 5350000</li>
+		<li><strong>Max resolution</strong> : max resolution of the map, eg : 156543</li>
+		<li><strong>Max extent</strong> : max extent, in the previous srs, of the map, eg : -1100000,4600000,989115,6216470</li>
+		<li><strong>Root node text</strong> : optional text to overwrite the layer tree root node text. Default value is empty.</li>
+		<li><strong>Map title</strong> : Title of the document to print</li>
+		<li><strong>Abstract</strong> : Abstract of the document to print</li>
+		<li><strong>Tools</strong> : list of the tools available in the context. No dependencies between each other.</li>
+	</ul>
+
+
+</blockquote>
+
+	<a name="Applying-Joomla-template-to-Geodata-viewer"></a>
+<h2 >Applying Joomla template to Geodata viewer<a href="#Applying-Joomla-template-to-Geodata-viewer" class="wiki-anchor">&para;</a></h2>
+
+
+	<p>EasySDI Map is delivered with the minimum css defined to have a nice render in the default Joomla! template Protostar.</p>
+
+
+	<p>If you want to use your own template or refine the default rendering, you need to do some CSS override in your own JOOMLA template.</p>
+
+
+	<a name="Loading-a-context"></a>
+<h1 >Loading a context<a href="#Loading-a-context" class="wiki-anchor">&para;</a></h1>
+
+
+	<a name="Defining-Joomla-links"></a>
+<h2 >Defining Joomla! links<a href="#Defining-Joomla-links" class="wiki-anchor">&para;</a></h2>
+
+
+	<p>To allow user access to the defined contexts, EasySDI administrator has to provide links to them.</p>
+
+
+	<p>A direct link is automatically build at the context creation. It can be found in the context list form (column "Url") or in the context edition form (field "Url"). This link can be used as it is.</p>
+
+
+Or, the administrator can choose to build a link based on Joomla! functionnalities. These links would be made as new menu items:
+	<ul>
+	<li>Follow the described steps here <a class="external" href="http://docs.joomla.org/Adding_a_new_menu_item">http://docs.joomla.org/Adding_a_new_menu_item</a></li>
+		<li>In step 5, select "EasySDI component Map : context view" as the item type.</li>
+		<li>In step 6, set the "Context id" param with the value visible in the context list form or in the context edition form.</li>
+		<li>"Target window" and "Template Style" are two parameters that are very usefull to customize your viewer.</li>
+	</ul>
+
+
+	<a name="Access-process"></a>
+<h2 >Access process<a href="#Access-process" class="wiki-anchor">&para;</a></h2>
+
+
+	<p>When a context is requested by a user, the following check access level process is executed :</p>
+
+
+	<p><img src="../../../attachments/download/663/access_map.png" alt="" /></p>
+</div>
+
+
+<div class="attachments">
+<p><a href="../../../attachments/download/657/easysdi_picto_map.jpg" class="icon icon-attachment">easysdi_picto_map.jpg</a>  
+  <span class="size">(3,821 ko)</span>
+    <span class="author">Portier Thomas, 07/04/2014 12:33</span>
+  </p>
+<p><a href="../../../attachments/download/661/UI-map.png" class="icon icon-attachment">UI-map.png</a>  
+  <span class="size">(50,757 ko)</span>
+    <span class="author">Portier Thomas, 07/04/2014 12:49</span>
+  </p>
+<p><a href="../../../attachments/download/662/access_map.png" class="icon icon-attachment">access_map.png</a>  
+  <span class="size">(68,198 ko)</span>
+    <span class="author">Portier Thomas, 07/04/2014 12:49</span>
+  </p>
+<p><a href="../../../attachments/download/663/access_map.png" class="icon icon-attachment">access_map.png</a>  
+  <span class="size">(68,198 ko)</span>
+    <span class="author">Portier Thomas, 07/04/2014 13:27</span>
+  </p>
+</div>
+
+
+
+
+
+
+        
+        <div style="clear:both;"></div>
+    </div>
+</div>
+</div>
+
+<div id="ajax-indicator" style="display:none;"><span>Chargement...</span></div>
+<div id="ajax-modal" style="display:none;"></div>
+
+<div id="footer">
+  <div class="bgl"><div class="bgr">
+    Powered by <a href="http://www.redmine.org/">Redmine</a> &copy; 2006-2014 Jean-Philippe Lang
+  </div></div>
+</div>
+</div>
+</div>
+
+</body>
+
+<!-- Mirrored from forge.easysdi.org/projects/easysdi/wiki/4_map_configuration by HTTrack Website Copier/3.x [XR&CO'2014], Wed, 29 Jan 2020 11:23:33 GMT -->
+</html>

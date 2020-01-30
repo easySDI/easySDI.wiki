@@ -1,0 +1,300 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>easySDI: Translation</title>
+  <link rel="self" href="http://forge.easysdi.org/projects/easysdi/boards/38.atom"/>
+  <link rel="alternate" href="http://forge.easysdi.org/projects/easysdi/boards/38"/>
+  <id>http://forge.easysdi.org/</id>
+  <icon>http://forge.easysdi.org/favicon.ico?1413918776</icon>
+  <updated>2014-04-29T16:00:48Z</updated>
+  <author>
+    <name>easySDI Forge</name>
+  </author>
+  <generator uri="http://www.redmine.org/">
+Redmine  </generator>
+  <entry>
+    <title>Translation: RE: Localization tool</title>
+    <link rel="alternate" href="http://forge.easysdi.org/boards/38/topics/522?r=539#message-539"/>
+    <id>http://forge.easysdi.org/boards/38/topics/522?r=539#message-539</id>
+    <updated>2014-04-29T16:00:48Z</updated>
+    <author>
+      <name>Magoni Bruno</name>
+      <email>bruno.magoni@iceng.ch</email>
+    </author>
+    <content type="html">
+&lt;p&gt;As majority of easySDI Steering Coommunity as voted for Crowdin, I'm pleased to announce that official translation platform will be available under &lt;a class="external" href="https://crowdin.net/project/easysdi"&gt;https://crowdin.net/project/easysdi&lt;/a&gt;&lt;br /&gt;Regulation of translation process still need to be explained to the Community but public translator have already possibility to contribute!&lt;/p&gt;
+
+
+	&lt;p&gt;Current post is closed!&lt;/p&gt;    </content>
+  </entry>
+  <entry>
+    <title>Translation: RE: Localization tool</title>
+    <link rel="alternate" href="http://forge.easysdi.org/boards/38/topics/522?r=538#message-538"/>
+    <id>http://forge.easysdi.org/boards/38/topics/522?r=538#message-538</id>
+    <updated>2014-04-29T13:51:23Z</updated>
+    <author>
+      <name>Mérour Xavier</name>
+    </author>
+    <content type="html">
+&lt;p&gt;I guess you did a good job Bruno :-)&lt;br /&gt;So, I will follow your conclusion.&lt;/p&gt;    </content>
+  </entry>
+  <entry>
+    <title>Translation: RE: Localization tool</title>
+    <link rel="alternate" href="http://forge.easysdi.org/boards/38/topics/522?r=537#message-537"/>
+    <id>http://forge.easysdi.org/boards/38/topics/522?r=537#message-537</id>
+    <updated>2014-04-29T10:11:47Z</updated>
+    <author>
+      <name>Portier Thomas</name>
+      <email>portier@datakode.fr</email>
+    </author>
+    <content type="html">
+&lt;p&gt;Ok I change my vote for crowdin ;-)&lt;/p&gt;    </content>
+  </entry>
+  <entry>
+    <title>Translation: RE: Localization tool</title>
+    <link rel="alternate" href="http://forge.easysdi.org/boards/38/topics/522?r=536#message-536"/>
+    <id>http://forge.easysdi.org/boards/38/topics/522?r=536#message-536</id>
+    <updated>2014-04-29T09:25:15Z</updated>
+    <author>
+      <name>Blatti Yves</name>
+    </author>
+    <content type="html">
+&lt;p&gt;You're not the only one, reddit has just moved from transifex to crowdin ;-)&lt;br /&gt;&lt;a class="external" href="http://www.reddit.com/r/i18n/comments/237598/important_moving_to_a_new_translation_platform/"&gt;http://www.reddit.com/r/i18n/comments/237598/important_moving_to_a_new_translation_platform/&lt;/a&gt;&lt;/p&gt;    </content>
+  </entry>
+  <entry>
+    <title>Translation: RE: Localization tool</title>
+    <link rel="alternate" href="http://forge.easysdi.org/boards/38/topics/522?r=535#message-535"/>
+    <id>http://forge.easysdi.org/boards/38/topics/522?r=535#message-535</id>
+    <updated>2014-04-29T08:13:59Z</updated>
+    <author>
+      <name>Magoni Bruno</name>
+      <email>bruno.magoni@iceng.ch</email>
+    </author>
+    <content type="html">
+&lt;p&gt;Hi,&lt;/p&gt;
+
+
+	&lt;p&gt;Here is the result of my evaluation between localization platforms &lt;strong&gt;Crowdin&lt;/strong&gt; (Ukranian team) and &lt;strong&gt;Transifex&lt;/strong&gt; (Greek team)...&lt;br /&gt;&lt;em&gt;LP&lt;/em&gt; = Localization Platform_&lt;br /&gt;&lt;em&gt;CIP = Continuous Integration Platform&lt;/em&gt;&lt;br /&gt;&lt;em&gt;SCP = Source Control Platform&lt;/em&gt;&lt;/p&gt;
+
+
+	&lt;table&gt;
+		&lt;tr&gt;
+			&lt;th&gt;Tested features&lt;/th&gt;
+			&lt;th&gt;Crowdin&lt;/th&gt;
+			&lt;th&gt;Transifex&lt;/th&gt;
+			&lt;th&gt;Crowdin Note&lt;/th&gt;
+			&lt;th&gt;Transifex Note&lt;/th&gt;
+		&lt;/tr&gt;
+		&lt;tr&gt;
+			&lt;td&gt;Multilanguage interface&lt;/td&gt;
+			&lt;td&gt;Only in english, but translators are working from english version to their target language ;-)&lt;/td&gt;
+			&lt;td&gt;Multilanguage but all contents aren't completely translated&lt;/td&gt;
+			&lt;td&gt;0&lt;/td&gt;
+			&lt;td&gt;+0.5&lt;/td&gt;
+		&lt;/tr&gt;
+		&lt;tr&gt;
+			&lt;td&gt;Revision mechanism&lt;/td&gt;
+			&lt;td&gt;A very useful revision mechanism which allow manager to revert to any translation revision; very powerful when LP is not driven by CIP&lt;/td&gt;
+			&lt;td&gt;No revision available which complicates managing manually translation files in regard of SCP revision&lt;/td&gt;
+			&lt;td&gt;+1&lt;/td&gt;
+			&lt;td&gt;0&lt;/td&gt;
+		&lt;/tr&gt;
+		&lt;tr&gt;
+			&lt;td&gt;Source translation changes&lt;/td&gt;
+			&lt;td&gt;Detect automatically "slight changes" in source language files like upper/lower case, code renaming to prevent translating again all translated files&lt;/td&gt;
+			&lt;td&gt;No time helper&lt;/td&gt;
+			&lt;td&gt;+1&lt;/td&gt;
+			&lt;td&gt;0&lt;/td&gt;
+		&lt;/tr&gt;
+		&lt;tr&gt;
+			&lt;td&gt;Ergonomic&lt;/td&gt;
+			&lt;td&gt;Simple for managers and translators with Bootstrap style&lt;/td&gt;
+			&lt;td&gt;Simple for managers and translators with a little bit old school interface&lt;/td&gt;
+			&lt;td&gt;0&lt;/td&gt;
+			&lt;td&gt;0&lt;/td&gt;
+		&lt;/tr&gt;
+		&lt;tr&gt;
+			&lt;td&gt;Building translation results&lt;/td&gt;
+			&lt;td&gt;Very powerful building mechanisms which allow manager downloading at any time a like he wants structured archive; archive's structure reflects exactly SCP structure which is very useful when managing lot of dispatched translation files&lt;/td&gt;
+			&lt;td&gt;No building mechanism which implies to manage a flat translation files structure or an automatic synchronisation with SCP&lt;/td&gt;
+			&lt;td&gt;+2&lt;/td&gt;
+			&lt;td&gt;0&lt;/td&gt;
+		&lt;/tr&gt;
+		&lt;tr&gt;
+			&lt;td&gt;Dashboard&lt;/td&gt;
+			&lt;td&gt;Smart Dashboard about state of progress&lt;/td&gt;
+			&lt;td&gt;Smart Dashboard about state of progress&lt;/td&gt;
+			&lt;td&gt;+1&lt;/td&gt;
+			&lt;td&gt;+1&lt;/td&gt;
+		&lt;/tr&gt;
+		&lt;tr&gt;
+			&lt;td&gt;Web Integration&lt;/td&gt;
+			&lt;td&gt;API, Web Hooks and subdmomain facilities&lt;/td&gt;
+			&lt;td&gt;Web API&lt;/td&gt;
+			&lt;td&gt;+1&lt;/td&gt;
+			&lt;td&gt;+0.5&lt;/td&gt;
+		&lt;/tr&gt;
+		&lt;tr&gt;
+			&lt;td&gt;SCP Integration&lt;/td&gt;
+			&lt;td&gt;Open Source command line tool available in Ruby and Java for Git, Svn; my preference comes for Java which is common technologies used  by easySDI Community developers&lt;/td&gt;
+			&lt;td&gt;Open Source command line tool available in Python for Git, Svn;&lt;/td&gt;
+			&lt;td&gt;+2&lt;/td&gt;
+			&lt;td&gt;+1&lt;/td&gt;
+		&lt;/tr&gt;
+		&lt;tr&gt;
+			&lt;td&gt;Translation machines&lt;/td&gt;
+			&lt;td&gt;Microsoft + Google&lt;/td&gt;
+			&lt;td&gt;Microsoft + Google&lt;/td&gt;
+			&lt;td&gt;+1&lt;/td&gt;
+			&lt;td&gt;+1&lt;/td&gt;
+		&lt;/tr&gt;
+		&lt;tr&gt;
+			&lt;td&gt;Organism and project management&lt;/td&gt;
+			&lt;td&gt;Multi projects (stable) inside an organism (Beta)&lt;/td&gt;
+			&lt;td&gt;Multi projects (stable) inside an organism (stable)&lt;/td&gt;
+			&lt;td&gt;+0.5&lt;/td&gt;
+			&lt;td&gt;+1&lt;/td&gt;
+		&lt;/tr&gt;
+		&lt;tr&gt;
+			&lt;td&gt;Source files management&lt;/td&gt;
+			&lt;td&gt;Upload of multiples files, directories tree dispatch, asset (i.e. images)&lt;/td&gt;
+			&lt;td&gt;Upload of a single non archived file, flat content, no asset management&lt;/td&gt;
+			&lt;td&gt;+1&lt;/td&gt;
+			&lt;td&gt;0&lt;/td&gt;
+		&lt;/tr&gt;
+		&lt;tr&gt;
+			&lt;td&gt;Bundled synchronization&lt;/td&gt;
+			&lt;td&gt;None&lt;/td&gt;
+			&lt;td&gt;Source files are automatically scanned from SCM in raw mode (i.e. from forge)&lt;/td&gt;
+			&lt;td&gt;0&lt;/td&gt;
+			&lt;td&gt;+1&lt;/td&gt;
+		&lt;/tr&gt;
+	&lt;/table&gt;
+
+
+
+
+	&lt;p&gt;My global advice is that, even if Crowdin is younger, it is a power challenger beside Transifex. Waiting easySDI CIP, Crowdin is much more convenient for manually integrating translations inside SCP.&lt;br /&gt;Crowdin looks a little bit smarter and is already used by other improved Open Source communities (i.e. Alfresco).&lt;br /&gt;Changing LP solution implies very small stuff and I consider that Crowdin fits better our actual needs. So my preference goes clearly to Crowdin :-)&lt;/p&gt;    </content>
+  </entry>
+  <entry>
+    <title>Translation: RE: Localization tool</title>
+    <link rel="alternate" href="http://forge.easysdi.org/boards/38/topics/522?r=530#message-530"/>
+    <id>http://forge.easysdi.org/boards/38/topics/522?r=530#message-530</id>
+    <updated>2014-04-23T15:44:27Z</updated>
+    <author>
+      <name>Mérour Xavier</name>
+    </author>
+    <content type="html">
+&lt;p&gt;Thanks Bruno for doing this "tour" on both solutions.&lt;/p&gt;
+
+
+	&lt;p&gt;Great news from Bern ;-)&lt;br /&gt;Thanks to them.&lt;/p&gt;    </content>
+  </entry>
+  <entry>
+    <title>Translation: RE: Localization tool</title>
+    <link rel="alternate" href="http://forge.easysdi.org/boards/38/topics/522?r=529#message-529"/>
+    <id>http://forge.easysdi.org/boards/38/topics/522?r=529#message-529</id>
+    <updated>2014-04-23T15:42:48Z</updated>
+    <author>
+      <name>Magoni Bruno</name>
+      <email>bruno.magoni@iceng.ch</email>
+    </author>
+    <content type="html">
+&lt;p&gt;Regarding your responses, I have open an easySDI test account on each solution (Transifex &amp;#38; Crowdin) that I will use next days.&lt;br /&gt;Seems that Transifex is much more mature but I just want to "make a tour" on both...and give you my feedback!&lt;/p&gt;
+
+
+	&lt;p&gt;Goal is to make official such solution for easySDI Community as soon as possible. Canton Bern will be the first contributor which could benefit of such tool without having to dive into SVN repository, as they plan to translate easySDi V4 in german since 16th of May 2014.&lt;/p&gt;    </content>
+  </entry>
+  <entry>
+    <title>Translation: RE: Localization tool</title>
+    <link rel="alternate" href="http://forge.easysdi.org/boards/38/topics/522?r=527#message-527"/>
+    <id>http://forge.easysdi.org/boards/38/topics/522?r=527#message-527</id>
+    <updated>2014-04-23T07:56:17Z</updated>
+    <author>
+      <name>Mérour Xavier</name>
+    </author>
+    <content type="html">
+&lt;p&gt;Just to have a look at it, one interesting ressource from someone who worked with Transifex for a Joomla project :&lt;/p&gt;
+
+
+	&lt;p&gt;&lt;a class="external" href="http://opentranslators.org/en/forum/topic/98-tutorial-for-joomla-projects-on-transifex/379"&gt;http://opentranslators.org/en/forum/topic/98-tutorial-for-joomla-projects-on-transifex/379&lt;/a&gt;&lt;/p&gt;    </content>
+  </entry>
+  <entry>
+    <title>Translation: RE: Localization tool</title>
+    <link rel="alternate" href="http://forge.easysdi.org/boards/38/topics/522?r=526#message-526"/>
+    <id>http://forge.easysdi.org/boards/38/topics/522?r=526#message-526</id>
+    <updated>2014-04-23T07:53:25Z</updated>
+    <author>
+      <name>Mérour Xavier</name>
+    </author>
+    <content type="html">
+&lt;p&gt;Since I have no experience with Transifex or Crowdin... I will follow Yves' advices.&lt;/p&gt;
+
+
+	&lt;p&gt;So if, as Yves mentionned, it can be well integrated with our integration process, I vote for Transifex&lt;/p&gt;    </content>
+  </entry>
+  <entry>
+    <title>Translation: RE: Localization tool</title>
+    <link rel="alternate" href="http://forge.easysdi.org/boards/38/topics/522?r=525#message-525"/>
+    <id>http://forge.easysdi.org/boards/38/topics/522?r=525#message-525</id>
+    <updated>2014-04-22T08:50:10Z</updated>
+    <author>
+      <name>Portier Thomas</name>
+      <email>portier@datakode.fr</email>
+    </author>
+    <content type="html">
+&lt;p&gt;I vote for transifex&lt;/p&gt;    </content>
+  </entry>
+  <entry>
+    <title>Translation: RE: Localization tool</title>
+    <link rel="alternate" href="http://forge.easysdi.org/boards/38/topics/522?r=524#message-524"/>
+    <id>http://forge.easysdi.org/boards/38/topics/522?r=524#message-524</id>
+    <updated>2014-04-22T08:03:17Z</updated>
+    <author>
+      <name>Blatti Yves</name>
+    </author>
+    <content type="html">
+Hi Bruno,&lt;br /&gt;We already talked about it once, and I enjoy this idea!&lt;br /&gt;I never tried Crowdin, but worked on translations with transifex for multiple open source apps, and loved it:
+	&lt;ul&gt;
+	&lt;li&gt;&lt;strong&gt;translations are really fast&lt;/strong&gt;&lt;/li&gt;
+		&lt;li&gt;integrated dictionary is smarter than I thought ;-)&lt;/li&gt;
+		&lt;li&gt;you can get the context (usages of the string), but I don't know if it's possible with Joomla files.&lt;/li&gt;
+		&lt;li&gt;great validation process&lt;/li&gt;
+		&lt;li&gt;&lt;strong&gt;easy for every one&lt;/strong&gt; (not only developers)&lt;/li&gt;
+	&lt;/ul&gt;
+
+
+	&lt;p&gt;Both tools seems to provide about the same features, and are free for opensource projects.&lt;br /&gt;I suppose that the integration process will make the difference between them (SVN,GIT, global process...)&lt;/p&gt;    </content>
+  </entry>
+  <entry>
+    <title>Translation: Localization tool</title>
+    <link rel="alternate" href="http://forge.easysdi.org/boards/38/topics/522"/>
+    <id>http://forge.easysdi.org/boards/38/topics/522</id>
+    <updated>2014-04-21T13:31:54Z</updated>
+    <author>
+      <name>Magoni Bruno</name>
+      <email>bruno.magoni@iceng.ch</email>
+    </author>
+    <content type="html">
+&lt;p&gt;Hi,&lt;/p&gt;
+
+
+As easySDI Community is growing, I suggest that translations files should be managed through an official localization tool.&lt;br /&gt;Such tool should help up in:
+	&lt;ul&gt;
+	&lt;li&gt;organizing translation team&lt;/li&gt;
+		&lt;li&gt;speeding up translation process&lt;/li&gt;
+		&lt;li&gt;giving a clear overview of translation progress&lt;/li&gt;
+		&lt;li&gt;bringing efficient tool for interfacing translated files with Continuous Integration Environment&lt;/li&gt;
+		&lt;li&gt;other things that I haven't think about...&lt;/li&gt;
+	&lt;/ul&gt;
+
+
+Making some web scan, it seems that two solutions are particulary well designed for such need:
+	&lt;ul&gt;
+	&lt;li&gt;&lt;strong&gt;Transifex&lt;/strong&gt; &lt;a class="external" href="https://www.transifex.com/"&gt;https://www.transifex.com/&lt;/a&gt;&lt;/li&gt;
+		&lt;li&gt;&lt;strong&gt;Crowdin&lt;/strong&gt; &lt;a class="external" href="https://crowdin.net/page/tour"&gt;https://crowdin.net/page/tour&lt;/a&gt;&lt;/li&gt;
+	&lt;/ul&gt;
+
+
+	&lt;p&gt;All suggestions are welcome about this subject!&lt;/p&gt;    </content>
+  </entry>
+</feed>

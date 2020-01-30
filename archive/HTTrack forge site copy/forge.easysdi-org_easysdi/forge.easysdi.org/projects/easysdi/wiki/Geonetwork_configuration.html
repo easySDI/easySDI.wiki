@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<!-- Mirrored from forge.easysdi.org/projects/easysdi/wiki/Geonetwork_configuration by HTTrack Website Copier/3.x [XR&CO'2014], Wed, 29 Jan 2020 11:23:35 GMT -->
+<!-- Added by HTTrack --><meta http-equiv="content-type" content="text/html;charset=utf-8" /><!-- /Added by HTTrack -->
+<head>
+<meta charset="utf-8" />
+<title>Geonetwork configuration - easySDI - easySDI Forge</title>
+<meta name="description" content="Redmine" />
+<meta name="keywords" content="issue,bug,tracker" />
+<meta content="authenticity_token" name="csrf-param" />
+<meta content="KSbySdagXxOr/RIWnDaa7ws08VWjS/k1zNEJmufwces=" name="csrf-token" />
+<link rel='shortcut icon' href='https://forge.easysdi.org/favicon.ico?1413918776' />
+<link href="../../../stylesheets/jquery/jquery-ui-1.9.28dfc.css?1413918776" media="all" rel="stylesheet" type="text/css" />
+<link href="../../../themes/easysdi/stylesheets/applicationa60a.css?1406896293" media="all" rel="stylesheet" type="text/css" />
+
+<script src="../../../javascripts/jquery-1.8.3-ui-1.9.2-ujs-2.0.38dfc.js?1413918776" type="text/javascript"></script>
+<script src="../../../javascripts/application8dfc.js?1413918776" type="text/javascript"></script>
+<script type="text/javascript">
+//<![CDATA[
+$(window).load(function(){ warnLeavingUnsaved('Cette page contient du texte non sauvegardé qui sera perdu si vous quittez la page.'); });
+//]]>
+</script>
+
+
+<!-- page specific tags -->
+</head>
+<body class="theme-Easysdi project-easysdi controller-wiki action-show">
+<div id="wrapper">
+<div id="wrapper2">
+<div id="wrapper3">
+<div id="top-menu">
+    <div id="account">
+        <ul><li><a href="https://forge.easysdi.org/login" class="login">Connexion</a></li></ul>    </div>
+    
+    <ul><li><a href="https://forge.easysdi.org/" class="home">Accueil</a></li>
+<li><a href="https://forge.easysdi.org/projects" class="projects">Projets</a></li>
+<li><a href="http://www.redmine.org/guide" class="help">Aide</a></li></ul></div>
+
+<div id="header">
+    <div id="quick-search">
+        <form accept-charset="UTF-8" action="https://forge.easysdi.org/projects/easysdi/search" method="get"><div style="margin:0;padding:0;display:inline"><input name="utf8" type="hidden" value="&#x2713;" /></div>
+        <input name="wiki_pages" type="hidden" value="1" />
+        <label for='q'>
+          <a href="../search.html" accesskey="4">Recherche</a>:
+        </label>
+        <input accesskey="f" class="small" id="q" name="q" size="20" type="text" />
+</form>        
+    </div>
+
+    <h1>easySDI</h1>
+
+    <div id="main-menu">
+        <ul><li><a href="../../easysdi.html" class="overview">Aperçu</a></li>
+<li><a href="https://forge.easysdi.org/projects/easysdi/activity" class="activity">Activité</a></li>
+<li><a href="../roadmap.html" class="roadmap">Roadmap</a></li>
+<li><a href="https://forge.easysdi.org/projects/easysdi/issues" class="issues">Demandes</a></li>
+<li><a href="../news.html" class="news">Annonces</a></li>
+<li><a href="Documentation.html" class="wiki selected">Wiki</a></li>
+<li><a href="../boards.html" class="boards">Forums</a></li>
+<li><a href="../files.html" class="files">Fichiers</a></li>
+<li><a href="https://forge.easysdi.org/projects/easysdi/repository" class="repository">Dépôt</a></li></ul>
+    </div>
+</div>
+
+<div id="main" class="">
+    <div id="sidebar">
+          
+<h3>Wiki</h3>
+<ul>
+  <li><a href="Documentation.html">Page de démarrage</a></li>
+  <li><a href="index.html">Index par titre</a></li>
+  <li><a href="date_index.html">Index par date</a></li>
+</ul>
+
+
+        
+    </div>
+
+    <div id="content">
+        
+        <div class="contextual">
+  
+  
+  
+  
+  
+  
+
+</div>
+
+
+
+
+<div class="wiki wiki-page">
+  <a name="Geonetwork-configuration"></a>
+<h1 >Geonetwork configuration<a href="#Geonetwork-configuration" class="wiki-anchor">&para;</a></h1>
+
+
+	<p>By default, Geonetwork stores metadata in an H2 database. It is recommanded to change the database configuration to a more 'accessible' database like postgres. This configuration is described <a href="http://geonetwork-opensource.org/manuals/trunk/fra/users/admin/advanced/advanced/index.html" class="external">here</a></p>
+
+
+	<p>Geonetwork version must be <= 2.6.3 to be compliant with easySDI !</p>
+
+
+	<a name="Configuring-search-on-EasySDI-metadata-and-harvested-metadata"></a>
+<h2 >Configuring search on EasySDI metadata and harvested metadata<a href="#Configuring-search-on-EasySDI-metadata-and-harvested-metadata" class="wiki-anchor">&para;</a></h2>
+
+
+	<p>EasySDI's metadatas and harvested metadatas can coexist in the same Geonetwork catalog.<br />To allow EasySDI solution to handle these two kinds of data, the EasySDI's 'harvested' attribute needs to be set in the Geonetwork configuration as an index field.</p>
+
+
+	<p>- edit the file <strong>/var/lib/tomcat6/webapps/geonetwork/xml/schemas/iso19139/index-fields.xsl</strong></p>
+
+
+	<p>- in namespaces declaration, add the sdi namespace:</p>
+
+
+<pre>
+&lt;xsl:stylesheet version="1.0" xmlns:gmd="http://www.isotc211.org/2005/gmd" 
+            xmlns:sdi="http://www.easysdi.org/2011/sdi" 
+            xmlns:gco="http://www.isotc211.org/2005/gco" 
+            xmlns:gml="http://www.opengis.net/gml" 
+</pre> 
+
+	<p>- in the node:</p>
+
+
+<pre>
+&lt;xsl:template match="*" mode="metadata"&gt;
+</pre>
+
+	<p>- add the new node:<br /><pre>
+        &lt;xsl:for-each select="sdi:platform"&gt;
+            &lt;xsl:for-each select="@guid"&gt;
+                &lt;Field name="platform" string="{string(.)}" store="true" index="true" token="true"/&gt;
+            &lt;/xsl:for-each&gt;
+
+            &lt;xsl:for-each select="@harvested"&gt;
+                &lt;Field name="harvested" string="{string(.)}" store="true" index="true" token="true"/&gt;
+            &lt;/xsl:for-each&gt;
+
+            &lt;xsl:for-each select="sdi:resource/@type"&gt;
+                &lt;Field name="resourcetype" string="{string(.)}" store="true" index="true" token="true"/&gt;
+            &lt;/xsl:for-each&gt;
+
+            &lt;xsl:for-each select="sdi:resource/@name"&gt;
+                &lt;Field name="resourcename" string="{string(.)}" store="true" index="true" token="true"/&gt;
+            &lt;/xsl:for-each&gt;
+
+            &lt;xsl:for-each select="sdi:resource/@organism"&gt;
+                &lt;Field name="resourceorganism" string="{string(.)}" store="true" index="true" token="true"/&gt;
+            &lt;/xsl:for-each&gt;
+
+            &lt;xsl:for-each select="sdi:resource/@scope"&gt;
+                &lt;Field name="scope" string="{string(.)}" store="true" index="true" token="true"/&gt;
+            &lt;/xsl:for-each&gt;
+
+            &lt;xsl:for-each select="sdi:resource/sdi:users/sdi:user/@guid"&gt;
+                &lt;Field name="sdiuser" string="{string(.)}" store="true" index="true" token="true"/&gt;
+            &lt;/xsl:for-each&gt;
+
+            &lt;xsl:for-each select="sdi:resource/sdi:organisms/sdi:organism/@guid"&gt;
+                &lt;Field name="sdiorganism" string="{string(.)}" store="true" index="true" token="true"/&gt;
+            &lt;/xsl:for-each&gt;
+
+            &lt;xsl:for-each select="sdi:resource/sdi:categories/sdi:category/@guid"&gt;
+                &lt;Field name="sdicategory" string="{string(.)}" store="true" index="true" token="true"/&gt;
+            &lt;/xsl:for-each&gt; 
+
+            &lt;xsl:for-each select="sdi:resource/sdi:metadata/@state"&gt;
+                &lt;Field name="metadatastate" string="{string(.)}" store="true" index="true" token="true"/&gt;
+            &lt;/xsl:for-each&gt;
+
+            &lt;xsl:for-each select="sdi:resource/sdi:metadata/@lastVersion"&gt;
+                &lt;Field name="lastversion" string="{string(.)}" store="true" index="true" token="true"/&gt;
+            &lt;/xsl:for-each&gt;
+
+            &lt;xsl:for-each select="sdi:resource/sdi:metadata/@published"&gt;
+                &lt;Field name="published" string="{string(.)}" store="true" index="true" token="false"/&gt;
+            &lt;/xsl:for-each&gt;
+
+            &lt;xsl:for-each select="sdi:resource/sdi:metadata/@endpublished"&gt;
+           &lt;Field name="endpublished" string="{string(.)}" store="true" index="true" token="false"/&gt;
+        &lt;/xsl:for-each&gt;
+
+            &lt;xsl:for-each select="sdi:resource/sdi:metadata/@created"&gt;
+                &lt;Field name="created" string="{string(.)}" store="true" index="true" token="false"/&gt;
+            &lt;/xsl:for-each&gt;
+
+            &lt;xsl:for-each select="sdi:resource/sdi:metadata/sdi:diffusion/@isFree"&gt;
+                &lt;Field name="isfree" string="{string(.)}" store="true" index="true" token="true"/&gt;
+            &lt;/xsl:for-each&gt;
+
+            &lt;xsl:for-each select="sdi:resource/sdi:metadata/sdi:diffusion/@isDownloadable"&gt;
+                &lt;Field name="isdownloadable" string="{string(.)}" store="true" index="true" token="true"/&gt;
+            &lt;/xsl:for-each&gt;
+
+            &lt;xsl:for-each select="sdi:resource/sdi:metadata/sdi:diffusion/@isOrderable"&gt;
+                &lt;Field name="isorderable" string="{string(.)}" store="true" index="true" token="true"/&gt;
+            &lt;/xsl:for-each&gt;
+
+            &lt;xsl:for-each select="sdi:resource/sdi:metadata/sdi:visualization/@isViewable"&gt;
+                &lt;Field name="isviewable" string="{string(.)}" store="true" index="true" token="true"/&gt;
+            &lt;/xsl:for-each&gt;
+        &lt;/xsl:for-each&gt;
+</pre></p>
+
+
+	<p>- after :</p>
+
+
+<pre>
+ &lt;xsl:for-each select="*/gmd:EX_Extent"&gt;
+     &lt;xsl:apply-templates select="gmd:geographicElement/gmd:EX_GeographicBoundingBox" mode="latLon"/&gt;
+</pre>
+
+	<p>- add the new node:</p>
+
+
+<pre>
+ &lt;xsl:for-each select="gmd:geographicElement/gmd:EX_GeographicDescription/gmd:geographicIdentifier/gmd:MD_Identifier/gmd:code/gco:CharacterString"&gt;
+      &lt;Field name="definedBoundary" string="{string(.)}" store="true" index="true" token="false"/&gt;
+ &lt;/xsl:for-each&gt;
+</pre>
+
+	<a name="Configuring-Geonetwork-to-allow-EasySDI-metadatas-to-be-harvested"></a>
+<h2 >Configuring Geonetwork to allow EasySDI metadatas to be harvested<a href="#Configuring-Geonetwork-to-allow-EasySDI-metadatas-to-be-harvested" class="wiki-anchor">&para;</a></h2>
+
+
+	<p>Harvesting can be done on a EasySDI catalog (via EasySDI Proxy), by adding in the default configuration of the 'ElementSet' named 'summary', the element 'sdi:platform' :</p>
+
+
+	<p>- edit the file  <strong>..\geonetwork\xml\csw\schemas\iso19139\iso-summary.xsl</strong></p>
+
+
+	<p>- add copy instruction of the 'sdi:platform' element in the following template :</p>
+
+
+<pre>
+&lt;xsl:template match="gmd:MD_Metadata|*[@gco:isoType='gmd:MD_Metadata']"&gt;
+        &lt;xsl:variable name="info" select="geonet:info"/&gt;
+        &lt;xsl:copy&gt;
+            &lt;xsl:apply-templates select="gmd:fileIdentifier"/&gt;
+            &lt;xsl:apply-templates select="gmd:language"/&gt;
+            &lt;xsl:apply-templates select="gmd:characterSet"/&gt;
+            &lt;xsl:apply-templates select="gmd:parentIdentifier"/&gt;
+            &lt;xsl:apply-templates select="gmd:hierarchyLevel"/&gt;
+            &lt;xsl:apply-templates select="gmd:hierarchyLevelName"/&gt;
+            &lt;xsl:apply-templates select="gmd:dateStamp"/&gt;
+            &lt;xsl:apply-templates select="gmd:metadataStandardName"/&gt;
+            &lt;xsl:apply-templates select="gmd:metadataStandardVersion"/&gt;
+            &lt;xsl:apply-templates select="gmd:referenceSystemInfo"/&gt;
+            &lt;xsl:apply-templates select="gmd:identificationInfo"/&gt;
+            &lt;xsl:apply-templates select="gmd:distributionInfo"/&gt;
+            &lt;xsl:apply-templates select="gmd:dataQualityInfo"/&gt;
+            &lt;xsl:apply-templates select="sdi:platform"/&gt;
+            &lt;!-- GeoNetwork elements added when resultType is equal to results_with_summary --&gt;
+            &lt;xsl:if test="$displayInfo = 'true'"&gt;
+                &lt;xsl:copy-of select="$info"/&gt;
+            &lt;/xsl:if&gt;
+
+        &lt;/xsl:copy&gt;
+    &lt;/xsl:template&gt;
+</pre>
+
+	<p>- and the corresponding namespace in the declaration :</p>
+
+
+<pre>
+&lt;xsl:stylesheet version="1.0" xmlns:xsl="http://www.w3.org/1999/XSL/Transform" 
+         xmlns:csw="http://www.opengis.net/cat/csw/2.0.2" 
+         xmlns:gmd="http://www.isotc211.org/2005/gmd" 
+         xmlns:gco="http://www.isotc211.org/2005/gco" 
+         xmlns:srv="http://www.isotc211.org/2005/srv" 
+         xmlns:ows="http://www.opengis.net/ows" 
+         xmlns:geonet="http://www.fao.org/geonetwork" 
+         xmlns:sdi="http://www.easysdi.org/2011/sdi"&gt;
+</pre>
+
+	<a name="Configuring-Geonetwork-to-handle-emptynullnon-existing-attribute"></a>
+<h2 >Configuring Geonetwork to handle empty/null/non existing attribute<a href="#Configuring-Geonetwork-to-handle-emptynullnon-existing-attribute" class="wiki-anchor">&para;</a></h2>
+
+
+	<p><em>Usefull when you update your EasySDI CATALOG from a version that not handle harvesting to a version which do</em></p>
+
+
+	<p>In the file <strong>..\geonetwork\xml\csw\filter-to-lucene.xsl</strong>, find the template PropertyIsNull.<br />It should be like this :<br /><pre>
+&lt;xsl:template match="ogc:PropertyIsNull"&gt;
+   &lt;error type="Operator not implemented"&gt;
+    &lt;xsl:copy-of select="."/&gt;
+  &lt;/error&gt;
+&lt;/xsl:template&gt;
+</pre></p>
+
+
+	<p>Replace it by :<br /><pre>
+&lt;xsl:template match="ogc:PropertyIsNull"&gt;
+    &lt;BooleanQuery&gt;
+      &lt;BooleanClause required="true" prohibited="false"&gt;
+        &lt;MatchAllDocsQuery required="true" prohibited="false"/&gt;
+      &lt;/BooleanClause&gt;
+
+      &lt;BooleanClause required="false" prohibited="true"&gt;
+        &lt;WildcardQuery fld="{ogc:PropertyName}" txt="*"/&gt;
+      &lt;/BooleanClause&gt;
+    &lt;/BooleanQuery&gt;
+&lt;/xsl:template&gt;
+</pre></p>
+
+
+	<a name="Configuring-index-fields"></a>
+<h2 >Configuring index fields<a href="#Configuring-index-fields" class="wiki-anchor">&para;</a></h2>
+
+
+	<p>- Index fields to add in <strong>WEB-INF/config-lucene.xml</strong><br /><pre>
+&lt;config&gt;
+    &lt;tokenized&gt;
+        &lt;Field name="any"/&gt;
+        &lt;Field name="abstract"/&gt;
+        &lt;Field name="abstractFR"/&gt;
+        &lt;Field name="abstract_FR"/&gt;
+        &lt;Field name="title"/&gt;
+        &lt;Field name="titleFR"/&gt;
+        &lt;Field name="title_FR"/&gt;
+        &lt;Field name="altTitle"/&gt;
+    &lt;!-- SDI system fields --&gt; 
+    &lt;Field name="platform"/&gt;
+    &lt;Field name="harvested"/&gt;
+    &lt;Field name="resourcetype"/&gt;
+    &lt;Field name="resourcename"/&gt;
+    &lt;Field name="resourceorganism"/&gt;
+    &lt;Field name="scope"/&gt;
+    &lt;Field name="sdiuser"/&gt;
+    &lt;Field name="sdiorganism"/&gt;
+    &lt;Field name="metadatastate"/&gt;
+    &lt;Field name="lastversion"/&gt;
+    &lt;Field name="published"/&gt;
+    &lt;Field name="created"/&gt;
+    &lt;Field name="isfree"/&gt;
+    &lt;Field name="isdownloadable"/&gt;
+    &lt;Field name="isorderable"/&gt;
+    &lt;Field name="isviewable"/&gt;
+         &lt;!--Field name="inspiretheme"/--&gt;
+        &lt;Field name="keywordType"/&gt;
+        &lt;Field name="keyword"/&gt;
+        &lt;Field name="keyword_FR"/&gt;
+        &lt;Field name="subject"/&gt;
+        &lt;Field name="orgName"/&gt;
+        &lt;Field name="specificationTitle"/&gt;
+        &lt;Field name="levelName"/&gt;
+        &lt;Field name="responsiblePartyRole"/&gt;
+        &lt;!-- from SearchManager/static --&gt;
+        &lt;Field name="_uuid"/&gt;
+        &lt;Field name="parentUuid"/&gt;
+        &lt;Field name="operatesOn"/&gt;
+        &lt;Field name="mainsearch"/&gt;
+        &lt;Field name="mainsearch_FR"/&gt;
+    &lt;/tokenized&gt;
+
+    &lt;numeric&gt;
+        &lt;Field name="denominator" type="integer" /&gt;
+    &lt;/numeric&gt;
+&lt;/config&gt;
+</pre></p>
+
+
+	<p>In the admin panel of geonetwork, launch the "Rebuild Lucene index". You're now ready to use geonetwork with EasySDI.</p>
+</div>
+
+
+
+
+
+
+
+
+        
+        <div style="clear:both;"></div>
+    </div>
+</div>
+</div>
+
+<div id="ajax-indicator" style="display:none;"><span>Chargement...</span></div>
+<div id="ajax-modal" style="display:none;"></div>
+
+<div id="footer">
+  <div class="bgl"><div class="bgr">
+    Powered by <a href="http://www.redmine.org/">Redmine</a> &copy; 2006-2014 Jean-Philippe Lang
+  </div></div>
+</div>
+</div>
+</div>
+
+</body>
+
+<!-- Mirrored from forge.easysdi.org/projects/easysdi/wiki/Geonetwork_configuration by HTTrack Website Copier/3.x [XR&CO'2014], Wed, 29 Jan 2020 11:23:35 GMT -->
+</html>

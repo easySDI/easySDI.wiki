@@ -1,0 +1,396 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>easySDI: CATALOG</title>
+  <link rel="self" href="http://forge.easysdi.org/projects/easysdi/boards/16.atom"/>
+  <link rel="alternate" href="http://forge.easysdi.org/projects/easysdi/boards/16"/>
+  <id>http://forge.easysdi.org/</id>
+  <icon>http://forge.easysdi.org/favicon.ico?1413918776</icon>
+  <updated>2017-11-23T10:56:00Z</updated>
+  <author>
+    <name>easySDI Forge</name>
+  </author>
+  <generator uri="http://www.redmine.org/">
+Redmine  </generator>
+  <entry>
+    <title>CATALOG: Metadata visibility with status "archived"</title>
+    <link rel="alternate" href="http://forge.easysdi.org/boards/16/topics/688"/>
+    <id>http://forge.easysdi.org/boards/16/topics/688</id>
+    <updated>2017-11-23T10:56:00Z</updated>
+    <author>
+      <name>Mérour Xavier</name>
+    </author>
+    <content type="html">
+&lt;p&gt;Hello,&lt;/p&gt;
+
+
+	&lt;p&gt;We encounter the following situation : &lt;strong&gt;one metadata is in "archived" status, meaning it should not be visibile anymore in the catalog&lt;/strong&gt;.&lt;/p&gt;
+
+
+	&lt;p&gt;--&gt; That's the case when doing a search in the catalog, great !&lt;/p&gt;
+
+
+	&lt;p&gt;--&gt; BUT if someone has a direct link to the metadata (i.e. URL index.php?option=com_easysdi_catalog&amp;#38;view=sheet&amp;#38;guid=XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXcatalog=main&amp;#38;type=complete&amp;#38;preview=search_list&amp;#38;tmpl=component), connected or not, the metadata is visible. That should not be the case.&lt;/p&gt;
+
+
+	&lt;p&gt;Did someone encounter that before ? is it a bug or a misconfiguration ?&lt;/p&gt;
+
+
+	&lt;p&gt;&lt;em&gt;I guess it's a bug...&lt;/em&gt;&lt;/p&gt;    </content>
+  </entry>
+  <entry>
+    <title>CATALOG: RE: ExtendedMetadata</title>
+    <link rel="alternate" href="http://forge.easysdi.org/boards/16/topics/683?r=687#message-687"/>
+    <id>http://forge.easysdi.org/boards/16/topics/683?r=687#message-687</id>
+    <updated>2015-12-17T08:19:19Z</updated>
+    <author>
+      <name>BRUNET Clément</name>
+      <email>brunet@apem.asso.fr</email>
+    </author>
+    <content type="html">
+&lt;p&gt;BRUNET Clément wrote:&lt;/p&gt;
+
+
+&lt;blockquote&gt;
+
+	&lt;p&gt;Hi,&lt;/p&gt;
+
+
+	&lt;p&gt;Thanks, yes it helped me.&lt;/p&gt;
+
+
+	&lt;p&gt;I had ever seen this option harvested checked but without the confirmation of a specific procesing in the java code it was difficult to confirm it, futhermore I needed to restart the proxy war to make it effective.&lt;/p&gt;
+
+
+	&lt;p&gt;After that I could see again my own metadata. Then I could see that my BBox pushed on the policy was to restricted and prevented a coherent display !&lt;/p&gt;
+
+
+	&lt;p&gt;I've got some other work on it to make a nice catalog but I can now go on !&lt;/p&gt;
+
+
+	&lt;p&gt;thanks.&lt;br /&gt;Bye.&lt;/p&gt;
+
+
+	&lt;p&gt;Clément.&lt;/p&gt;
+
+
+&lt;/blockquote&gt;    </content>
+  </entry>
+  <entry>
+    <title>CATALOG: RE: ExtendedMetadata</title>
+    <link rel="alternate" href="http://forge.easysdi.org/boards/16/topics/683?r=686#message-686"/>
+    <id>http://forge.easysdi.org/boards/16/topics/683?r=686#message-686</id>
+    <updated>2015-12-17T08:17:49Z</updated>
+    <author>
+      <name>BRUNET Clément</name>
+      <email>brunet@apem.asso.fr</email>
+    </author>
+    <content type="html">
+&lt;p&gt;Hi,&lt;/p&gt;
+
+
+	&lt;p&gt;Thanks, yes it helped me.&lt;/p&gt;
+
+
+	&lt;p&gt;I had ever seen this option harvested checked but without the confirmation of a specific procesing in the java code it was difficult to confirm it, futhermore I needed to restart the proxy war to make it effective.&lt;/p&gt;
+
+
+	&lt;p&gt;After that I could see again my own metadata. Then I could see that my BBox pushed on the policy was to restricted and prevented a coherent display !&lt;/p&gt;
+
+
+	&lt;p&gt;I've got some other work on it to make a nice catalog but I can now goes on !&lt;/p&gt;
+
+
+	&lt;p&gt;thanks.&lt;br /&gt;Bye.&lt;/p&gt;
+
+
+	&lt;p&gt;Clément.&lt;/p&gt;    </content>
+  </entry>
+  <entry>
+    <title>CATALOG: RE: ExtendedMetadata</title>
+    <link rel="alternate" href="http://forge.easysdi.org/boards/16/topics/683?r=685#message-685"/>
+    <id>http://forge.easysdi.org/boards/16/topics/683?r=685#message-685</id>
+    <updated>2015-12-15T11:18:29Z</updated>
+    <author>
+      <name>Blatti Yves</name>
+    </author>
+    <content type="html">
+&lt;p&gt;Hi Cléments, sorry for late reply.&lt;/p&gt;
+
+
+	&lt;p&gt;You got it right, &lt;code&gt;sdi:platform&lt;/code&gt; base is saved in XML metadata in your CSW catalog and used for CSW filters (search etc), then the metadata is dynamically extended with database elements in &lt;code&gt;cswmetadata::extend&lt;/code&gt; on read.&lt;/p&gt;
+
+
+I don't have harvesting on my platform, so I cannot guarantee any of my answers, but I may have a track to follow:
+	&lt;ul&gt;
+	&lt;li&gt;You data stored in GeoNetwork says &lt;code&gt;harvested="false"&lt;/code&gt; and when you get it with easySDI catalog you get &lt;code&gt;harvested="true"&lt;/code&gt;, am I right ?&lt;/li&gt;
+		&lt;li&gt;the process tunnel to get a data is:
+	&lt;ul&gt;
+	&lt;li&gt;[read from CSW catalog (geonetowrk)] -&gt; [java proxy] -&gt; [Joomla Catalog component] -&gt; [XSL transforms] -&gt; [display]&lt;/li&gt;
+	&lt;/ul&gt;
+	&lt;/li&gt;
+		&lt;li&gt;I suppose you don't overwrites this values in XSL&lt;/li&gt;
+		&lt;li&gt;My guess is proxy is the problem
+	&lt;ul&gt;
+	&lt;li&gt;What is your proxy configuration ?
+	&lt;ul&gt;
+	&lt;li&gt; Have you accidentally set the 'harvester service' ('Moissonnage') flag on your geonetwork catalog virtual service? (I suppose this could lead to this kind of symptoms... )&lt;/li&gt;
+		&lt;li&gt; See lines 443+ &lt;a href="https://forge.easysdi.org/projects/easysdi/repository/entry/trunk/java/easysdi/proxy/src/main/java/org/easysdi/proxy/csw/CSWProxyServlet.java#L383" class="external"&gt;here&lt;/a&gt;&lt;/li&gt;
+	&lt;/ul&gt;&lt;/li&gt;
+	&lt;/ul&gt;&lt;/li&gt;
+	&lt;/ul&gt;
+
+
+	&lt;p&gt;HIH&lt;/p&gt;    </content>
+  </entry>
+  <entry>
+    <title>CATALOG: RE: ExtendedMetadata</title>
+    <link rel="alternate" href="http://forge.easysdi.org/boards/16/topics/683?r=684#message-684"/>
+    <id>http://forge.easysdi.org/boards/16/topics/683?r=684#message-684</id>
+    <updated>2015-12-15T09:36:47Z</updated>
+    <author>
+      <name>BRUNET Clément</name>
+      <email>brunet@apem.asso.fr</email>
+    </author>
+    <content type="html">
+&lt;p&gt;Ok,&lt;/p&gt;
+
+
+	&lt;p&gt;I've find some answers: the ExtendMetadta section is created on the fly in the &lt;code&gt;cswmetadata.php&lt;/code&gt; file and more exactly in the &lt;code&gt;extend&lt;/code&gt; function.&lt;/p&gt;
+
+
+	&lt;p&gt;What I can confirm after some research, is that the  xml attribute name &lt;code&gt;isharvested&lt;/code&gt; in the code remains blocked at &lt;code&gt;true&lt;/code&gt;, and so the &lt;code&gt;ExtendedMetadata&lt;/code&gt; block is never generated.&lt;/p&gt;
+
+
+	&lt;p&gt;What I can't explain is why in my database my metadata seems good, i.e whith harveted at false value:&lt;br /&gt;&lt;code&gt;&lt;br /&gt;&amp;lt;sdi:platform guid="4db7ef53-9751-11e5-ba8b-bc305bdf52d8" harvested="false"&amp;gt;&lt;br /&gt;    &amp;lt;sdi:resource guid="996e0f19-eae6-c2f4-a1c2-0ffa469e39a0" alias="nouvelle-metadonnee" name="nouvelle metadonnée" type="donneesgeographique" organism="805e9016-2adb-efc4-b9f2-24b5c017593c" scope="public"&amp;gt;&lt;br /&gt;      &amp;lt;sdi:metadata guid="711a513e-6cb6-0664-05f1-6f8cebe5c81a" created="2015-12-11 15:45:14" published="2015-12-11 00:00:00" endpublished="0000-00-00 00:00:00" state="published"&amp;gt;&lt;br /&gt;        &amp;lt;sdi:diffusion isFree="false" isDownloadable="false" isOrderable="false" /&amp;gt;&lt;br /&gt;        &amp;lt;sdi:visualization isViewable="false" /&amp;gt;&lt;br /&gt;      &amp;lt;/sdi:metadata&amp;gt;&lt;br /&gt;    &amp;lt;/sdi:resource&amp;gt;&lt;br /&gt;  &amp;lt;/sdi:platform&amp;gt;&lt;/code&gt;&lt;/p&gt;
+
+
+	&lt;p&gt;whereas when I open it with the xml view from the catalog I see the value set to "true" ?&lt;/p&gt;
+
+
+	&lt;p&gt;&lt;code&gt;&lt;br /&gt;&amp;lt;sdi:platform guid="4db7ef53-9751-11e5-ba8b-bc305bdf52d8" harvested="true"&amp;gt;&lt;br /&gt;      &amp;lt;sdi:resource guid="996e0f19-eae6-c2f4-a1c2-0ffa469e39a0" alias="nouvelle-metadonnee" name="nouvelle metadonnée" type="donneesgeographique" organism="805e9016-2adb-efc4-b9f2-24b5c017593c" scope="public"&amp;gt;&lt;br /&gt;        &amp;lt;sdi:metadata guid="711a513e-6cb6-0664-05f1-6f8cebe5c81a" created="2015-12-11 15:45:14" published="2015-12-11 00:00:00" endpublished="0000-00-00 00:00:00" state="published"&amp;gt;&lt;br /&gt;          &amp;lt;sdi:diffusion isFree="false" isDownloadable="false" isOrderable="false"/&amp;gt;&lt;br /&gt;          &amp;lt;sdi:visualization isViewable="false"/&amp;gt;&lt;br /&gt;        &amp;lt;/sdi:metadata&amp;gt;&lt;br /&gt;      &amp;lt;/sdi:resource&amp;gt;&lt;br /&gt;    &amp;lt;/sdi:platform&amp;gt;&lt;br /&gt;&lt;/code&gt;&lt;/p&gt;
+
+
+	&lt;p&gt;Is it a known bug or just a personnal one ;-) ?&lt;br /&gt;Thanks.&lt;/p&gt;    </content>
+  </entry>
+  <entry>
+    <title>CATALOG: ExtendedMetadata</title>
+    <link rel="alternate" href="http://forge.easysdi.org/boards/16/topics/683"/>
+    <id>http://forge.easysdi.org/boards/16/topics/683</id>
+    <updated>2015-12-11T11:12:39Z</updated>
+    <author>
+      <name>BRUNET Clément</name>
+      <email>brunet@apem.asso.fr</email>
+    </author>
+    <content type="html">
+&lt;p&gt;Hello,&lt;/p&gt;
+
+
+	&lt;p&gt;I'd like to know how and where is generated the xml section named ExtendMetadata in a metadata ?&lt;/p&gt;
+
+
+	&lt;p&gt;Is there a relation to create in the catalog to manage this fields or is it made automaticaly ?&lt;/p&gt;
+
+
+	&lt;p&gt;I've a problem with this xml section that i can't see in my metadatas.&lt;/p&gt;
+
+
+	&lt;p&gt;Thanks.&lt;/p&gt;    </content>
+  </entry>
+  <entry>
+    <title>CATALOG: RE: [ Catalaog V2 ] Problems with search criteria labels</title>
+    <link rel="alternate" href="http://forge.easysdi.org/boards/16/topics/297?r=409#message-409"/>
+    <id>http://forge.easysdi.org/boards/16/topics/297?r=409#message-409</id>
+    <updated>2012-07-03T10:00:53Z</updated>
+    <author>
+      <name>bad momo</name>
+      <email>bidandou@yahoo.fr</email>
+    </author>
+    <content type="html">
+&lt;p&gt;in the CATALOG V2 you should modify the file :&lt;br /&gt;by Remplacing : &lt;strong&gt;$searchFilter-&gt;guid."_LABEL"&lt;/strong&gt;  by   &lt;strong&gt;$searchFilter-&gt;label&lt;/strong&gt;&lt;/p&gt;
+
+
+	&lt;p&gt;and add the folowing entries to the translation files :&lt;/p&gt;
+
+
+	&lt;p&gt;Ajouter au fichier : ../administrator/language/fr-FR/fr-FR.com_easysdi_catalog.ini&lt;br /&gt;CATALOG_SEARCHCRITERIA_SYSTEMFIELD_ISFREE = Gratuit&lt;br /&gt;CATALOG_SEARCHCRITERIA_SYSTEMFIELD_ISORDERABLE = Commandable&lt;/p&gt;
+
+
+	&lt;p&gt;Ajouter au fichier : ../administrator/language/en-GB/en-GB.com_easysdi_catalog.ini&lt;br /&gt;CATALOG_SEARCHCRITERIA_SYSTEMFIELD_ISFREE = Free&lt;br /&gt;CATALOG_SEARCHCRITERIA_SYSTEMFIELD_ISORDERABLE = Orderable&lt;/p&gt;    </content>
+  </entry>
+  <entry>
+    <title>CATALOG: RE: Search navigation</title>
+    <link rel="alternate" href="http://forge.easysdi.org/boards/16/topics/372?r=375#message-375"/>
+    <id>http://forge.easysdi.org/boards/16/topics/372?r=375#message-375</id>
+    <updated>2012-02-09T14:53:16Z</updated>
+    <author>
+      <name>FREJAFON Alexandre</name>
+      <email>a.frejafon@cacg.fr</email>
+    </author>
+    <content type="html">
+&lt;p&gt;Ok Thanks !!&lt;/p&gt;    </content>
+  </entry>
+  <entry>
+    <title>CATALOG: RE: Search navigation</title>
+    <link rel="alternate" href="http://forge.easysdi.org/boards/16/topics/372?r=374#message-374"/>
+    <id>http://forge.easysdi.org/boards/16/topics/372?r=374#message-374</id>
+    <updated>2012-02-09T13:43:12Z</updated>
+    <author>
+      <name>Portier Thomas</name>
+      <email>portier@datakode.fr</email>
+    </author>
+    <content type="html">
+&lt;p&gt;You have to add the file attached in the html directory of your JOOMLA template.&lt;/p&gt;    </content>
+  </entry>
+  <entry>
+    <title>CATALOG: RE: Search navigation</title>
+    <link rel="alternate" href="http://forge.easysdi.org/boards/16/topics/372?r=373#message-373"/>
+    <id>http://forge.easysdi.org/boards/16/topics/372?r=373#message-373</id>
+    <updated>2012-02-06T07:37:00Z</updated>
+    <author>
+      <name>FREJAFON Alexandre</name>
+      <email>a.frejafon@cacg.fr</email>
+    </author>
+    <content type="html">
+&lt;p&gt;Sorry, I use [CATALOG_V2]&lt;/p&gt;    </content>
+  </entry>
+  <entry>
+    <title>CATALOG: Search navigation</title>
+    <link rel="alternate" href="http://forge.easysdi.org/boards/16/topics/372"/>
+    <id>http://forge.easysdi.org/boards/16/topics/372</id>
+    <updated>2012-02-06T07:35:48Z</updated>
+    <author>
+      <name>FREJAFON Alexandre</name>
+      <email>a.frejafon@cacg.fr</email>
+    </author>
+    <content type="html">
+&lt;p&gt;I configured the number of items per search to 5 (admin-&gt;catalog-&gt;nb search results).&lt;/p&gt;
+
+
+	&lt;p&gt;When I search, the number of items listed matches the search conditions, the number of page too ...&lt;/p&gt;
+
+
+	&lt;p&gt;The problem is in navigation. When I want to return to the previous page or first page, the frontend is on the last page ?&lt;/p&gt;
+
+
+	&lt;p&gt;What's the problem ?&lt;/p&gt;
+
+
+	&lt;p&gt;Thanks&lt;/p&gt;    </content>
+  </entry>
+  <entry>
+    <title>CATALOG: RE: [ Catalaog V2 ] Search metadata always returns empty liste</title>
+    <link rel="alternate" href="http://forge.easysdi.org/boards/16/topics/335?r=367#message-367"/>
+    <id>http://forge.easysdi.org/boards/16/topics/335?r=367#message-367</id>
+    <updated>2011-10-04T11:09:14Z</updated>
+    <author>
+      <name>BRUNET Clément</name>
+      <email>brunet@apem.asso.fr</email>
+    </author>
+    <content type="html">
+&lt;p&gt;Hello Xavier,&lt;/p&gt;
+
+
+	&lt;p&gt;Thanks for your response complement.&lt;/p&gt;
+
+
+	&lt;p&gt;On my catalog, and with your help I had made work well the  search functionality throws a writing field like "title".&lt;/p&gt;
+
+
+	&lt;p&gt;Today, after a lot of meta data inserted in my catalogue, this search option don't work again and give me the same behaviour as I had when I posted my first message on this topic(i.e : results = 0)&lt;/p&gt;
+
+
+	&lt;p&gt;I haven't change anything on my relations, attributes or classes, just filled my catalogue.&lt;/p&gt;
+
+
+	&lt;p&gt;What I've seen in logs is that the search request is using this syntax :&lt;/p&gt;
+
+
+	&lt;p&gt;&amp;lt;ogc:PropertyIsLike wildCard="%" singleChar="_" escapeChar="\"&amp;gt;&lt;br /&gt; &amp;lt;ogc:PropertyName&amp;gt;title&amp;lt;/ogc:PropertyName&amp;gt;&lt;br /&gt; &amp;lt;ogc:Literal&amp;gt;%zni%&amp;lt;/ogc:Literal&amp;gt;&lt;br /&gt;&amp;lt;/ogc:PropertyIsLike&amp;gt;&lt;br /&gt;&amp;lt;ogc:Or&amp;gt;&amp;lt;ogc:PropertyIsEqualTo&amp;gt;&amp;lt;ogc:PropertyName&amp;gt;fileId&amp;lt;/ogc:PropertyName&amp;gt;&amp;lt;ogc:Literal&amp;gt;f850a4d3-6e2f-44bf-b4a1-761fbab8abcd&amp;lt;/ogc:Literal&amp;gt;&amp;lt;/ogc:PropertyIsEqualTo&amp;gt;&lt;br /&gt;&amp;lt;ogc:PropertyIsEqualTo&amp;gt;&amp;lt;ogc:PropertyName&amp;gt;fileId&amp;lt;/ogc:PropertyName&amp;gt;&amp;lt;ogc:Literal&amp;gt;1489ae9d-aabd-4385-b2d1-65649832cff8&amp;lt;/ogc:Literal&amp;gt;&amp;lt;/ogc:PropertyIsEqualTo&amp;gt;&lt;br /&gt;&amp;lt;ogc:PropertyIsEqualTo&amp;gt;&amp;lt;ogc:PropertyName&amp;gt;fileId&amp;lt;/ogc:PropertyName&amp;gt;&amp;lt;ogc:Literal&amp;gt;be8d3c7c-16db-4d4e-8d0e-a925d5c3f982&amp;lt;/ogc:Literal&amp;gt;&amp;lt;/ogc:PropertyIsEqualTo&amp;gt;&lt;br /&gt;&amp;lt;ogc:PropertyIsEqualTo&amp;gt;&amp;lt;ogc:PropertyName&amp;gt;fileId&amp;lt;/ogc:PropertyName&amp;gt;&amp;lt;ogc:Literal&amp;gt;8fb6d466-4feb-4b34-9283-d74528bda7e7&amp;lt;/ogc:Literal&amp;gt;&amp;lt;/ogc:PropertyIsEqualTo&amp;gt;&lt;br /&gt;&amp;lt;ogc:PropertyIsEqualTo&amp;gt;&amp;lt;ogc:PropertyName&amp;gt;fileId&amp;lt;/ogc:PropertyName&amp;gt;&amp;lt;ogc:Literal&amp;gt;9273f1a5-fc01-45c9-bcf0-6a8d66cd53a8&amp;lt;/ogc:Literal&amp;gt;&amp;lt;/ogc:PropertyIsEqualTo&amp;gt;&lt;br /&gt;&amp;lt;ogc:PropertyIsEqualTo&amp;gt;&amp;lt;ogc:PropertyName&amp;gt;fileId.......&lt;br /&gt;....&lt;br /&gt;&amp;lt;/ogc:Or&amp;gt;&amp;lt;/ogc:And&amp;gt;&lt;br /&gt;&amp;lt;/ogc:Filter&amp;gt;&lt;/p&gt;
+
+
+	&lt;p&gt;&amp;lt;/csw:Constraint&amp;gt;&lt;br /&gt;&amp;lt;ogc:SortBy&amp;gt;&amp;lt;ogc:SortProperty&amp;gt;&amp;lt;ogc:PropertyName&amp;gt;title&amp;lt;/ogc:PropertyName&amp;gt;&amp;lt;ogc:SortOrder&amp;gt;ASC&amp;lt;/ogc:SortOrder&amp;gt;&amp;lt;/ogc:SortProperty&amp;gt;&amp;lt;/ogc:SortBy&amp;gt;&amp;lt;/csw:Query&amp;gt;&lt;br /&gt;&amp;lt;/csw:GetRecords&amp;gt;&lt;/p&gt;
+
+
+	&lt;p&gt;This always give me no records.&lt;/p&gt;
+
+
+	&lt;p&gt;What is surprising, is that, using a dropdownBox search field, the request work well and the only difference between it and the previous one is the search keyword :&lt;/p&gt;
+
+
+	&lt;p&gt;&amp;lt;ogc:PropertyIsEqualTo&amp;gt;&lt;br /&gt; &amp;lt;ogc:PropertyName&amp;gt;topicCategory&amp;lt;/ogc:PropertyName&amp;gt;&lt;br /&gt; &amp;lt;ogc:Literal&amp;gt;farming&amp;lt;/ogc:Literal&amp;gt;&lt;br /&gt;&amp;lt;/ogc:PropertyIsEqualTo&amp;gt;&lt;/p&gt;
+
+
+	&lt;p&gt;etc ....&lt;/p&gt;
+
+
+	&lt;p&gt;Do you have any idea of this strange behaviour ?&lt;/p&gt;
+
+
+	&lt;p&gt;Thanks.&lt;/p&gt;
+
+
+	&lt;p&gt;Clément.&lt;/p&gt;    </content>
+  </entry>
+  <entry>
+    <title>CATALOG: RE: [CATALOG] MultiCatalogage</title>
+    <link rel="alternate" href="http://forge.easysdi.org/boards/16/topics/333?r=363#message-363"/>
+    <id>http://forge.easysdi.org/boards/16/topics/333?r=363#message-363</id>
+    <updated>2011-09-22T09:37:42Z</updated>
+    <author>
+      <name>Granjon Ludovic</name>
+      <email>ludovic.granjon@u-bourgogne.fr</email>
+    </author>
+    <content type="html">
+&lt;p&gt;I don't know how to explain, we need to manage differents catalogs as if we have differents instances of geonetwork but with only one container and only one user for one person and one user can write in differents catalog.&lt;br /&gt;For the difference between a laboratory and a research project :&lt;br /&gt;a laboratory is an admnistrative entity with some people who work in, we have to manage a catalog for the laboratory to know what is produce by the laboratory.&lt;br /&gt;a research project is a project who people of differents laboratory can work, we have to manage a catalog for the project to know what is produce by the project.&lt;br /&gt;each people works for a laboratory and for one or more research project.&lt;/p&gt;
+
+
+	&lt;p&gt;En français&lt;/p&gt;
+
+
+	&lt;p&gt;Nous avons besoin de gérer différents catalogues de métadonnées (un par laboratoire, un par programme de recherche) comme si nous avions autant d'instance de geonetwork que de catalogue, mais dans un seul conteneur pour tous les catalogues, un seul utilisateur pour une personne et qu'un utilisateur puisse écrire dans plusieurs catalogues.&lt;br /&gt;En fait par rapport à ce que nous propose geonetwork (ou geosource) il nous manque un "niveau hierarchique supplémentaire" qui serait la possibilité d'avoir plusieurs catalogues, ensuite nous pourrions gérer nos utilisateurs en leur donnant le droit d'accès sur un ou plusieurs catalogues.&lt;/p&gt;
+
+
+	&lt;p&gt;Pour la différence entre un laboratoire et un projet de recherche&lt;br /&gt;Un laboratoire est une entité administrative dans lequel travail des gens, nous devons gérer un catalogue pour un laboratoire pour connaitre ce que produit le laboratoire&lt;br /&gt;Un projet de recherche est un projet dans lequel des gens de laboratoires différents peuvent travailler, nous devons gérer un catalogue pour un projet pour connaitre ce que produit le projet&lt;br /&gt;Chaque personne travaille pour un laboratoire et pour un ou plusieurs projet de recherche.&lt;/p&gt;
+
+
+	&lt;p&gt;En espérant que c'est un peu plus clair.&lt;/p&gt;
+
+
+	&lt;p&gt;Thanks all&lt;/p&gt;
+
+
+	&lt;p&gt;Ludovic&lt;/p&gt;    </content>
+  </entry>
+  <entry>
+    <title>CATALOG: RE: [CATALOG] MultiCatalogage</title>
+    <link rel="alternate" href="http://forge.easysdi.org/boards/16/topics/333?r=362#message-362"/>
+    <id>http://forge.easysdi.org/boards/16/topics/333?r=362#message-362</id>
+    <updated>2011-09-22T07:47:41Z</updated>
+    <author>
+      <name>Mérour Xavier</name>
+    </author>
+    <content type="html">
+&lt;p&gt;As I understand the need, a project or laboratory is like a "Furnisher".&lt;/p&gt;
+
+
+	&lt;p&gt;So with current EasySDI logic, a user belongs to one furnisher -&gt; it means a user cannot change metadata of two differents furnisher without having two accounts. Ludovic would like to offer the possibility for one user who belongs to two (or more) different projects to edit metadata with a single account.&lt;/p&gt;    </content>
+  </entry>
+  <entry>
+    <title>CATALOG: RE: [CATALOG] MultiCatalogage</title>
+    <link rel="alternate" href="http://forge.easysdi.org/boards/16/topics/333?r=361#message-361"/>
+    <id>http://forge.easysdi.org/boards/16/topics/333?r=361#message-361</id>
+    <updated>2011-09-22T07:40:31Z</updated>
+    <author>
+      <name>Magoni Bruno</name>
+      <email>bruno.magoni@iceng.ch</email>
+    </author>
+    <content type="html">
+&lt;p&gt;OK, maybe I was too far away with my thoughts :-)&lt;/p&gt;
+
+
+	&lt;p&gt;A context is based on object type and filter criterias, and for now there is no link with Furnisher.&lt;br /&gt;So context are driven by object type you want to search on and content of metadata.&lt;br /&gt;For now I don't understand clearly what is behind a laboratory or a research project and if there is some link between both of them. Are they object types or group of users ?&lt;br /&gt;Is there any search criteria to add on them in search pages?&lt;/p&gt;
+
+
+	&lt;p&gt;Thanks.&lt;br /&gt;Bruno&lt;/p&gt;    </content>
+  </entry>
+</feed>

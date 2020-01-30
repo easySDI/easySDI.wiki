@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>easySDI: DASHBOARD</title>
+  <link rel="self" href="http://forge.easysdi.org/projects/easysdi/boards/43.atom"/>
+  <link rel="alternate" href="http://forge.easysdi.org/projects/easysdi/boards/43"/>
+  <id>http://forge.easysdi.org/</id>
+  <icon>http://forge.easysdi.org/favicon.ico?1413918776</icon>
+  <updated>2020-01-29T12:23:56+01:00</updated>
+  <author>
+    <name>easySDI Forge</name>
+  </author>
+  <generator uri="http://www.redmine.org/">
+Redmine  </generator>
+</feed>

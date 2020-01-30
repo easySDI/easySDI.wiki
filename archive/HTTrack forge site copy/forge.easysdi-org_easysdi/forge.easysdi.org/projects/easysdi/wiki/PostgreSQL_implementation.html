@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<!-- Mirrored from forge.easysdi.org/projects/easysdi/wiki/PostgreSQL_implementation by HTTrack Website Copier/3.x [XR&CO'2014], Wed, 29 Jan 2020 11:24:06 GMT -->
+<!-- Added by HTTrack --><meta http-equiv="content-type" content="text/html;charset=utf-8" /><!-- /Added by HTTrack -->
+<head>
+<meta charset="utf-8" />
+<title>PostgreSQL implementation - easySDI - easySDI Forge</title>
+<meta name="description" content="Redmine" />
+<meta name="keywords" content="issue,bug,tracker" />
+<meta content="authenticity_token" name="csrf-param" />
+<meta content="KSbySdagXxOr/RIWnDaa7ws08VWjS/k1zNEJmufwces=" name="csrf-token" />
+<link rel='shortcut icon' href='https://forge.easysdi.org/favicon.ico?1413918776' />
+<link href="../../../stylesheets/jquery/jquery-ui-1.9.28dfc.css?1413918776" media="all" rel="stylesheet" type="text/css" />
+<link href="../../../themes/easysdi/stylesheets/applicationa60a.css?1406896293" media="all" rel="stylesheet" type="text/css" />
+
+<script src="../../../javascripts/jquery-1.8.3-ui-1.9.2-ujs-2.0.38dfc.js?1413918776" type="text/javascript"></script>
+<script src="../../../javascripts/application8dfc.js?1413918776" type="text/javascript"></script>
+<script type="text/javascript">
+//<![CDATA[
+$(window).load(function(){ warnLeavingUnsaved('Cette page contient du texte non sauvegardé qui sera perdu si vous quittez la page.'); });
+//]]>
+</script>
+
+
+<!-- page specific tags -->
+</head>
+<body class="theme-Easysdi project-easysdi controller-wiki action-show">
+<div id="wrapper">
+<div id="wrapper2">
+<div id="wrapper3">
+<div id="top-menu">
+    <div id="account">
+        <ul><li><a href="https://forge.easysdi.org/login" class="login">Connexion</a></li></ul>    </div>
+    
+    <ul><li><a href="https://forge.easysdi.org/" class="home">Accueil</a></li>
+<li><a href="https://forge.easysdi.org/projects" class="projects">Projets</a></li>
+<li><a href="http://www.redmine.org/guide" class="help">Aide</a></li></ul></div>
+
+<div id="header">
+    <div id="quick-search">
+        <form accept-charset="UTF-8" action="https://forge.easysdi.org/projects/easysdi/search" method="get"><div style="margin:0;padding:0;display:inline"><input name="utf8" type="hidden" value="&#x2713;" /></div>
+        <input name="wiki_pages" type="hidden" value="1" />
+        <label for='q'>
+          <a href="../search.html" accesskey="4">Recherche</a>:
+        </label>
+        <input accesskey="f" class="small" id="q" name="q" size="20" type="text" />
+</form>        
+    </div>
+
+    <h1>easySDI</h1>
+
+    <div id="main-menu">
+        <ul><li><a href="../../easysdi.html" class="overview">Aperçu</a></li>
+<li><a href="https://forge.easysdi.org/projects/easysdi/activity" class="activity">Activité</a></li>
+<li><a href="../roadmap.html" class="roadmap">Roadmap</a></li>
+<li><a href="https://forge.easysdi.org/projects/easysdi/issues" class="issues">Demandes</a></li>
+<li><a href="../news.html" class="news">Annonces</a></li>
+<li><a href="Documentation.html" class="wiki selected">Wiki</a></li>
+<li><a href="../boards.html" class="boards">Forums</a></li>
+<li><a href="../files.html" class="files">Fichiers</a></li>
+<li><a href="https://forge.easysdi.org/projects/easysdi/repository" class="repository">Dépôt</a></li></ul>
+    </div>
+</div>
+
+<div id="main" class="">
+    <div id="sidebar">
+          
+<h3>Wiki</h3>
+<ul>
+  <li><a href="Documentation.html">Page de démarrage</a></li>
+  <li><a href="index.html">Index par titre</a></li>
+  <li><a href="date_index.html">Index par date</a></li>
+</ul>
+
+
+        
+    </div>
+
+    <div id="content">
+        
+        <div class="contextual">
+  
+  
+  
+  
+  
+  
+
+</div>
+
+<p class="breadcrumb"><a href="Documentation.html">Documentation</a> » <a href="4.html">4</a> » </p>
+
+
+<div class="wiki wiki-page">
+  <a name="PostgreSQL-implementation"></a>
+<h1 >PostgreSQL implementation<a href="#PostgreSQL-implementation" class="wiki-anchor">&para;</a></h1>
+
+
+	<a name="PostgreSQL-is-not-supported-anymore-easySDI-440-this-article-is-kept-for-archive"></a>
+<h2 ><span style="color:red;">PostgreSQL is not supported anymore (easySDI >= 4.4.0), this article is kept for archive</span><a href="#PostgreSQL-is-not-supported-anymore-easySDI-440-this-article-is-kept-for-archive" class="wiki-anchor">&para;</a></h2>
+
+
+<hr />
+
+
+	<ul class="toc right"><li><a href="#PostgreSQL-implementation">PostgreSQL implementation</a><ul><li><a href="#PostgreSQL-is-not-supported-anymore-easySDI-440-this-article-is-kept-for-archive">PostgreSQL is not supported anymore (easySDI >= 4.4.0), this article is kept for archive</a></li><li><a href="#Preamble">Preamble</a></li><li><a href="#Installing-from-scratch">Installing from scratch</a></li></ul></li></ul>
+
+
+	<a name="Preamble"></a>
+<h2 >Preamble<a href="#Preamble" class="wiki-anchor">&para;</a></h2>
+
+
+	<ul>
+	<li>This page only covers installing from scratch ;</li>
+	</ul>
+
+
+	<a name="Installing-from-scratch"></a>
+<h2 >Installing from scratch<a href="#Installing-from-scratch" class="wiki-anchor">&para;</a></h2>
+
+
+	<ul>
+	<li>Download <a href="https://forge.easysdi.org/attachments/download/800/Joomla_3.3.6_pgsql.zip" class="attachment">Joomla_3.3.6_pgsql.zip</a> and unzip it in your web folder ;</li>
+		<li>Run the Joomla install 'normal' process ;</li>
+		<li>Download <a href="https://forge.easysdi.org/attachments/download/801/reset.sql" class="attachment">reset.sql</a> file, then open a console and run :<br /><pre><code class="C syntaxhl"><span class="CodeRay"><span class="comment">/**
+ - replace dbname and dbuser with your own
+ - you will be prompt for user's password
+*/</span>
+psql -Atq -d dbname -f reset.sql -U dbuser -o temp.sql
+psql -Atq -d dbname -f temp.sql -U dbuser
+</span></code></pre></li>
+		<li>When done, go to the backend and install the easySDI's package.</li>
+	</ul>
+</div>
+
+
+<div class="attachments">
+<p><a href="https://forge.easysdi.org/attachments/download/800/Joomla_3.3.6_pgsql.zip" class="icon icon-attachment">Joomla_3.3.6_pgsql.zip</a>   - Install Package for PostgreSQL - Joomla 3.3.6
+  <span class="size">(9,372 Mo)</span>
+    <span class="author">Villemagne Jérôme, 23/12/2014 12:29</span>
+  </p>
+<p><a href="https://forge.easysdi.org/attachments/download/801/reset.sql" class="icon icon-attachment">reset.sql</a>   - Reset sequences for PostgreSQL - Joomla 3.3.6
+  <span class="size">(568 octets)</span>
+    <span class="author">Villemagne Jérôme, 23/12/2014 12:30</span>
+  </p>
+</div>
+
+
+
+
+
+
+        
+        <div style="clear:both;"></div>
+    </div>
+</div>
+</div>
+
+<div id="ajax-indicator" style="display:none;"><span>Chargement...</span></div>
+<div id="ajax-modal" style="display:none;"></div>
+
+<div id="footer">
+  <div class="bgl"><div class="bgr">
+    Powered by <a href="http://www.redmine.org/">Redmine</a> &copy; 2006-2014 Jean-Philippe Lang
+  </div></div>
+</div>
+</div>
+</div>
+
+</body>
+
+<!-- Mirrored from forge.easysdi.org/projects/easysdi/wiki/PostgreSQL_implementation by HTTrack Website Copier/3.x [XR&CO'2014], Wed, 29 Jan 2020 11:24:06 GMT -->
+</html>

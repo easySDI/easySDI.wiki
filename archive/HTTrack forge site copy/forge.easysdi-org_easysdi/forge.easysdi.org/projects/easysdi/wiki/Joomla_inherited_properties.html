@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<!-- Mirrored from forge.easysdi.org/projects/easysdi/wiki/Joomla_inherited_properties by HTTrack Website Copier/3.x [XR&CO'2014], Wed, 29 Jan 2020 11:24:08 GMT -->
+<!-- Added by HTTrack --><meta http-equiv="content-type" content="text/html;charset=utf-8" /><!-- /Added by HTTrack -->
+<head>
+<meta charset="utf-8" />
+<title>Joomla inherited properties - easySDI - easySDI Forge</title>
+<meta name="description" content="Redmine" />
+<meta name="keywords" content="issue,bug,tracker" />
+<meta content="authenticity_token" name="csrf-param" />
+<meta content="KSbySdagXxOr/RIWnDaa7ws08VWjS/k1zNEJmufwces=" name="csrf-token" />
+<link rel='shortcut icon' href='https://forge.easysdi.org/favicon.ico?1413918776' />
+<link href="../../../stylesheets/jquery/jquery-ui-1.9.28dfc.css?1413918776" media="all" rel="stylesheet" type="text/css" />
+<link href="../../../themes/easysdi/stylesheets/applicationa60a.css?1406896293" media="all" rel="stylesheet" type="text/css" />
+
+<script src="../../../javascripts/jquery-1.8.3-ui-1.9.2-ujs-2.0.38dfc.js?1413918776" type="text/javascript"></script>
+<script src="../../../javascripts/application8dfc.js?1413918776" type="text/javascript"></script>
+<script type="text/javascript">
+//<![CDATA[
+$(window).load(function(){ warnLeavingUnsaved('Cette page contient du texte non sauvegardé qui sera perdu si vous quittez la page.'); });
+//]]>
+</script>
+
+
+<!-- page specific tags -->
+</head>
+<body class="theme-Easysdi project-easysdi controller-wiki action-show">
+<div id="wrapper">
+<div id="wrapper2">
+<div id="wrapper3">
+<div id="top-menu">
+    <div id="account">
+        <ul><li><a href="https://forge.easysdi.org/login" class="login">Connexion</a></li></ul>    </div>
+    
+    <ul><li><a href="https://forge.easysdi.org/" class="home">Accueil</a></li>
+<li><a href="https://forge.easysdi.org/projects" class="projects">Projets</a></li>
+<li><a href="http://www.redmine.org/guide" class="help">Aide</a></li></ul></div>
+
+<div id="header">
+    <div id="quick-search">
+        <form accept-charset="UTF-8" action="https://forge.easysdi.org/projects/easysdi/search" method="get"><div style="margin:0;padding:0;display:inline"><input name="utf8" type="hidden" value="&#x2713;" /></div>
+        <input name="wiki_pages" type="hidden" value="1" />
+        <label for='q'>
+          <a href="../search.html" accesskey="4">Recherche</a>:
+        </label>
+        <input accesskey="f" class="small" id="q" name="q" size="20" type="text" />
+</form>        
+    </div>
+
+    <h1>easySDI</h1>
+
+    <div id="main-menu">
+        <ul><li><a href="../../easysdi.html" class="overview">Aperçu</a></li>
+<li><a href="https://forge.easysdi.org/projects/easysdi/activity" class="activity">Activité</a></li>
+<li><a href="../roadmap.html" class="roadmap">Roadmap</a></li>
+<li><a href="https://forge.easysdi.org/projects/easysdi/issues" class="issues">Demandes</a></li>
+<li><a href="../news.html" class="news">Annonces</a></li>
+<li><a href="Documentation.html" class="wiki selected">Wiki</a></li>
+<li><a href="../boards.html" class="boards">Forums</a></li>
+<li><a href="../files.html" class="files">Fichiers</a></li>
+<li><a href="https://forge.easysdi.org/projects/easysdi/repository" class="repository">Dépôt</a></li></ul>
+    </div>
+</div>
+
+<div id="main" class="">
+    <div id="sidebar">
+          
+<h3>Wiki</h3>
+<ul>
+  <li><a href="Documentation.html">Page de démarrage</a></li>
+  <li><a href="index.html">Index par titre</a></li>
+  <li><a href="date_index.html">Index par date</a></li>
+</ul>
+
+
+        
+    </div>
+
+    <div id="content">
+        
+        <div class="contextual">
+  
+  
+  
+  
+  
+  
+
+</div>
+
+
+
+
+<div class="wiki wiki-page">
+  <a name="Joomla-inherited-properties"></a>
+<h1 >Joomla inherited properties<a href="#Joomla-inherited-properties" class="wiki-anchor">&para;</a></h1>
+
+
+	<p>Each item defined in the EasySDI Map component inherits of these 3 standard Joomla! properties :</p>
+
+
+	<a name="Access-level"></a>
+<h2 >Access level<a href="#Access-level" class="wiki-anchor">&para;</a></h2>
+
+
+<blockquote>
+
+	<p>From : <a class="external" href="http://docs.joomla.org/ACL_Tutorial_for_Joomla_1.6">http://docs.joomla.org/ACL_Tutorial_for_Joomla_1.6</a></p>
+
+
+	<p><strong>Controlling What Users Can See</strong></p>
+
+
+	<p>The setup for controlling what users can see is done as follows:</p>
+
+
+	<ol>
+	<li>Create the different User Groups required for the site. Each Group can be thought of as a role that a user will have for the site. Keep in mind that one User can be a member of one or more Groups. If desired, groups can have parent groups. In this case, they automatically inherit the Access Levels of the parent group.</li>
+		<li>Create the set of Access Levels required for the site. This could be a small number or a large number depending on the number of different groups and how many categories of items there are. Assign each Access Level to one or more of the User Groups created in step 1.</li>
+		<li>Assign each item to be viewed to one Access Level. Items include content items (articles, contacts, and so on), menu items, and modules.</li>
+	</ol>
+
+
+	<p>Any time a user is about to view an item on a Joomla page, the the program checks whether the user has access to the item, as follows:</p>
+
+
+	<ol>
+	<li>Creates a list of all the Access Levels that the User has access to, based on all Groups that the User belongs to. Also, if a group has a parent group, access levels for the parent group are also included in the list.</li>
+		<li>Checks whether the Access Level for the item (article, module, menu item, and so on) is on that list. If yes, then the item is displayed to the user. If no, then the item is not displayed.</li>
+		<li>Note that Access Levels are set separately for each Group and are not inherited from a group's parent group.</li>
+	</ol>
+
+
+	<p><em><strong>Access level checkin for map items is detailled in <a href="Loading_a_context.html" class="wiki-page">Loading a context</a></strong></em></p>
+
+
+</blockquote>
+
+	<a name="Permissions"></a>
+<h2 >Permissions<a href="#Permissions" class="wiki-anchor">&para;</a></h2>
+
+
+<blockquote>
+
+	<p>From : <a class="external" href="http://docs.joomla.org/ACL_Tutorial_for_Joomla_1.6">http://docs.joomla.org/ACL_Tutorial_for_Joomla_1.6</a></p>
+
+
+	<p><strong>Controlling What Users Can Do</strong></p>
+
+
+	<p>The system for setting up what users can do -- what actions they can take on a given item -- is set up with the Permissions tab of Global Configuration and the Permissions tab of the Options screen of each component. Permissions can also be set up at the Category level for core components and at the Article level for articles.</p>
+
+
+	<p>Note that this set up is independent of the setup for viewing.</p>
+
+
+	<p>When a user wants to initiate a specific action against a component item (for example, edit an article), the system checks the permission for this combination of user, item, and action. If it is allowed, then the user can proceed. Otherwise, the action is not allowed.</p>
+
+
+</blockquote>
+
+	<a name="Status"></a>
+<h2 >Status<a href="#Status" class="wiki-anchor">&para;</a></h2>
+
+
+<blockquote>
+
+	<p>An item can have one of the following status :<br />- published<br />- unpublished<br />- archived<br />- trashed</p>
+
+
+	<p>Only published items can be accessible on the site by users.<br />Other status are handle by administrators and allow them to manage life cyle of the items.</p>
+
+
+	<p>The usual life cycle of item in Joomla! is:</p>
+
+
+	<ol>
+	<li>unpublished : Item is editing/reviewing by an administrator and is not visible in the site.</li>
+		<li>published : Item is made available for the site. Users could see it according to their access level.</li>
+		<li>archived : Item are no more visible. </li>
+		<li>trashed : Item is place in the trash. It still exists and can be retrieved</li>
+	</ol>
+
+
+</blockquote>
+</div>
+
+
+
+
+
+
+
+
+        
+        <div style="clear:both;"></div>
+    </div>
+</div>
+</div>
+
+<div id="ajax-indicator" style="display:none;"><span>Chargement...</span></div>
+<div id="ajax-modal" style="display:none;"></div>
+
+<div id="footer">
+  <div class="bgl"><div class="bgr">
+    Powered by <a href="http://www.redmine.org/">Redmine</a> &copy; 2006-2014 Jean-Philippe Lang
+  </div></div>
+</div>
+</div>
+</div>
+
+</body>
+
+<!-- Mirrored from forge.easysdi.org/projects/easysdi/wiki/Joomla_inherited_properties by HTTrack Website Copier/3.x [XR&CO'2014], Wed, 29 Jan 2020 11:24:08 GMT -->
+</html>

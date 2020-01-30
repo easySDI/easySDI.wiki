@@ -1,0 +1,451 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>easySDI: MAP</title>
+  <link rel="self" href="http://forge.easysdi.org/projects/easysdi/boards/19.atom"/>
+  <link rel="alternate" href="http://forge.easysdi.org/projects/easysdi/boards/19"/>
+  <id>http://forge.easysdi.org/</id>
+  <icon>http://forge.easysdi.org/favicon.ico?1413918776</icon>
+  <updated>2015-08-20T09:57:00Z</updated>
+  <author>
+    <name>easySDI Forge</name>
+  </author>
+  <generator uri="http://www.redmine.org/">
+Redmine  </generator>
+  <entry>
+    <title>MAP: RE: Two questions in one (Autocomplete and background)</title>
+    <link rel="alternate" href="http://forge.easysdi.org/boards/19/topics/662?r=669#message-669"/>
+    <id>http://forge.easysdi.org/boards/19/topics/662?r=669#message-669</id>
+    <updated>2015-08-20T09:57:00Z</updated>
+    <author>
+      <name>Lasserre Mathieu</name>
+      <email>m.lasserre@cacg.fr</email>
+    </author>
+    <content type="html">
+&lt;p&gt;Hi Yves,&lt;br /&gt;ok thanks.&lt;br /&gt;Here the source code&lt;/p&gt;    </content>
+  </entry>
+  <entry>
+    <title>MAP: RE: Two questions in one (Autocomplete and background)</title>
+    <link rel="alternate" href="http://forge.easysdi.org/boards/19/topics/662?r=668#message-668"/>
+    <id>http://forge.easysdi.org/boards/19/topics/662?r=668#message-668</id>
+    <updated>2015-08-17T07:32:17Z</updated>
+    <author>
+      <name>Blatti Yves</name>
+    </author>
+    <content type="html">
+&lt;p&gt;Hi !&lt;/p&gt;
+
+
+	&lt;p&gt;&lt;ins&gt;&lt;strong&gt;WFS LOCATOR&lt;/strong&gt;&lt;/ins&gt;&lt;br /&gt;What people usually do is merge datasets in one table, or using a database view. This gives more flexibility for your search.&lt;br /&gt;This also gives the ability to search on a lot of featuretypes in the same box, and you can prefix the name shown to user in the results.&lt;/p&gt;
+
+
+	&lt;p&gt;If you search for "125", results can be:&lt;br /&gt;&lt;pre&gt;
+Postal code: 1254 La Ville
+Postal code: 1256 Le Bled
+Parcel : 12598-B
+Parcel : 12599-A
+Address : Rue de la gare 125, la Ville
+Address : Rue de la poste 125b, le Bled
+&lt;/pre&gt;&lt;/p&gt;
+
+
+	&lt;p&gt;&lt;ins&gt;&lt;strong&gt;MAP AND SRS&lt;/strong&gt;&lt;/ins&gt;&lt;br /&gt;The problem comes from the background tiles you use (and the projection they are restricted to).&lt;br /&gt;The WMS and WFS services normally support a lot of projections, and will be requested with the map projection (that has to match the background projection).&lt;br /&gt;You can post here you html output.&lt;/p&gt;    </content>
+  </entry>
+  <entry>
+    <title>MAP: RE: Two questions in one (Autocomplete and background)</title>
+    <link rel="alternate" href="http://forge.easysdi.org/boards/19/topics/662?r=667#message-667"/>
+    <id>http://forge.easysdi.org/boards/19/topics/662?r=667#message-667</id>
+    <updated>2015-08-11T10:15:39Z</updated>
+    <author>
+      <name>Lasserre Mathieu</name>
+      <email>m.lasserre@cacg.fr</email>
+    </author>
+    <content type="html">
+&lt;p&gt;Hi Yves,&lt;br /&gt;thank you again!&lt;/p&gt;
+
+
+	&lt;p&gt;&lt;ins&gt;&lt;strong&gt;WFS LOCATOR&lt;/strong&gt;&lt;/ins&gt;&lt;/p&gt;
+
+
+&lt;blockquote&gt;&lt;blockquote&gt;
+
+	&lt;p&gt;You know if it is possible to make multiple autocomplete on a map?&lt;/p&gt;
+
+
+&lt;/blockquote&gt;
+
+	&lt;p&gt;Do you mean multiple search fields ? If so, I don't think this is supported. (One instance of each tool per map, which seems to also be the most user friendly)&lt;/p&gt;
+
+
+&lt;/blockquote&gt;
+
+	&lt;p&gt;I mean multiple search data. I wish to propose two searsh on two different table. But ok, i have to create two map.&lt;/p&gt;
+
+
+&lt;blockquote&gt;
+
+	&lt;p&gt;It will zoom to the extent of the features. So it's good for polygons. But if the feature is a point, it will zoom, to map maxZoom I guess.&lt;br /&gt;This could be an easySDI enhancement. (Need a new parameter in config of WFS locator: "Max zoom on search", then propagate it to the whole JS app. Currently not planned).&lt;/p&gt;
+
+
+&lt;/blockquote&gt;
+
+	&lt;p&gt;Yes it could be an good enhancement, because when zoom is at the maximum on a point, it 's difficult to localise it and some background could not be displayed.&lt;br /&gt;Is it possible to change the listeners directly?&lt;/p&gt;
+
+
+	&lt;p&gt;&lt;ins&gt;&lt;strong&gt;MAP AND SRS&lt;/strong&gt;&lt;/ins&gt;&lt;/p&gt;
+
+
+&lt;blockquote&gt;
+
+	&lt;p&gt;I think this is some kind of conflict: easySDI's MAP doesn't have re-projection enabled. So having different projections on the map will be an issue (And OSM+Google are EPSG:3857 only)&lt;/p&gt;
+
+
+&lt;/blockquote&gt;
+
+	&lt;p&gt;I dont understand. Does it meen when i use a physical service (WMS) wich use EPSG 2154, i will necessarily have a projection problem? If yes, how can i connect my IDS (like geo17, or tigeo) on french geoservice which are not in 3857?&lt;br /&gt;In addition , some of my internal data is 3857 , and there is a projection problem with google background too.&lt;/p&gt;
+
+
+&lt;blockquote&gt;
+
+	&lt;p&gt;Is your map visible online ?&lt;/p&gt;
+
+
+&lt;/blockquote&gt;
+
+	&lt;p&gt;No, its for an intranet. but can i send you source code or print of my back end?&lt;/p&gt;    </content>
+  </entry>
+  <entry>
+    <title>MAP: RE: Two questions in one (Autocomplete and background)</title>
+    <link rel="alternate" href="http://forge.easysdi.org/boards/19/topics/662?r=666#message-666"/>
+    <id>http://forge.easysdi.org/boards/19/topics/662?r=666#message-666</id>
+    <updated>2015-08-11T08:47:12Z</updated>
+    <author>
+      <name>Blatti Yves</name>
+    </author>
+    <content type="html">
+&lt;p&gt;Hi,&lt;/p&gt;
+
+
+	&lt;p&gt;For the &lt;strong&gt;WFS locator&lt;/strong&gt;:&lt;/p&gt;
+
+
+&lt;blockquote&gt;
+
+	&lt;p&gt;You know if it is possible to make multiple autocomplete on a map?&lt;/p&gt;
+
+
+&lt;/blockquote&gt;
+
+	&lt;p&gt;Do you mean multiple search fields ? If so, I don't think this is supported. (One instance of each tool per map, which seems to also be the most user friendly)&lt;/p&gt;
+
+
+&lt;blockquote&gt;
+
+	&lt;p&gt;And is it possible to do a search on multiple fields (without having to create a concatenated ) ?&lt;/p&gt;
+
+
+&lt;/blockquote&gt;
+
+	&lt;p&gt;As the component comes from GXP unchanged, it does currently not support this.&lt;br /&gt;See : &lt;a class="external" href="http://gxp.opengeo.org/styler/src/script/widgets/form/AutoCompleteComboBox.js"&gt;http://gxp.opengeo.org/styler/src/script/widgets/form/AutoCompleteComboBox.js&lt;/a&gt;&lt;br /&gt;But having an aggregated dataset (and concatenate the fields we want to search on) makes sense, since most people want to search on multiple feature types (State, City, Parcel, Addresses...)&lt;/p&gt;
+
+
+&lt;blockquote&gt;
+
+	&lt;p&gt;Another problem is that the zoom is at maximum when the location is done. Can it be set?&lt;/p&gt;
+
+
+&lt;/blockquote&gt;
+
+	&lt;p&gt;Looking at the code:&lt;br /&gt;&lt;pre&gt;
+&lt;code class="js syntaxhl"&gt;&lt;span class="CodeRay"&gt;listeners: {
+    &lt;span class="function"&gt;select&lt;/span&gt;: &lt;span class="keyword"&gt;function&lt;/span&gt;(list, record) {
+        &lt;span class="keyword"&gt;var&lt;/span&gt; extent = &lt;span class="keyword"&gt;new&lt;/span&gt; OpenLayers.Bounds();
+        extent.extend(record.data.feature.geometry.getBounds());
+        window.appname.mapPanel.map.zoomToExtent(extent);
+    }
+},
+&lt;/span&gt;&lt;/code&gt;&lt;br /&gt;&lt;/pre&gt;&lt;/p&gt;
+
+
+	&lt;p&gt;It will zoom to the extent of the features. So it's good for polygons. But if the feature is a point, it will zoom, to map maxZoom I guess.&lt;br /&gt;This could be an easySDI enhancement. (Need a new parameter in config of WFS locator: "Max zoom on search", then propagate it to the whole JS app. Currently not planned).&lt;/p&gt;
+
+
+	&lt;p&gt;For the &lt;strong&gt;MAP and SRS&lt;/strong&gt; :&lt;/p&gt;
+
+
+&lt;blockquote&gt;
+
+	&lt;p&gt;In fact if i change the projection, my data are shifted but coordinated on the bottom right rest on 3857 (and the BING bacbkground is well projected).&lt;/p&gt;
+
+
+&lt;/blockquote&gt;
+
+	&lt;p&gt;I think this is some kind of conflict: easySDI's MAP doesn't have re-projection enabled. So having different projections on the map will be an issue (And OSM+Google are EPSG:3857 only)&lt;/p&gt;
+
+
+	&lt;p&gt;Is your map visible online ? (You can direct-mail me if the URL can't be public).&lt;/p&gt;
+
+
+	&lt;p&gt;Have a look at working map's codes to compare with your:&lt;br /&gt;&lt;a class="external" href="https://www.geoplateforme17.fr/nos-services/portail-carto"&gt;https://www.geoplateforme17.fr/nos-services/portail-carto&lt;/a&gt;&lt;br /&gt;&lt;a class="external" href="https://www.tigeo.fr/visualiser-des-geodonnees"&gt;https://www.tigeo.fr/visualiser-des-geodonnees&lt;/a&gt;&lt;br /&gt;(Minor changes may appear since they're on easySDI &lt; 4.3.0)&lt;/p&gt;
+
+
+	&lt;p&gt;Regards&lt;/p&gt;    </content>
+  </entry>
+  <entry>
+    <title>MAP: RE: Two questions in one (Autocomplete and background)</title>
+    <link rel="alternate" href="http://forge.easysdi.org/boards/19/topics/662?r=665#message-665"/>
+    <id>http://forge.easysdi.org/boards/19/topics/662?r=665#message-665</id>
+    <updated>2015-08-10T14:38:09Z</updated>
+    <author>
+      <name>Lasserre Mathieu</name>
+      <email>m.lasserre@cacg.fr</email>
+    </author>
+    <content type="html">
+&lt;p&gt;In fact if i change the projection, my data are shifted but coordinated on the bottom right rest on 3857 (and the BING bacbkground is well projected).&lt;/p&gt;    </content>
+  </entry>
+  <entry>
+    <title>MAP: RE: Two questions in one (Autocomplete and background)</title>
+    <link rel="alternate" href="http://forge.easysdi.org/boards/19/topics/662?r=664#message-664"/>
+    <id>http://forge.easysdi.org/boards/19/topics/662?r=664#message-664</id>
+    <updated>2015-08-10T14:29:51Z</updated>
+    <author>
+      <name>Lasserre Mathieu</name>
+      <email>m.lasserre@cacg.fr</email>
+    </author>
+    <content type="html">
+&lt;p&gt;Hi Yves,&lt;br /&gt;thank you for your held!&lt;/p&gt;
+
+
+	&lt;p&gt;first topic&lt;br /&gt;my map is in 3857. My statement in the WMS map is ok too.&lt;br /&gt;Everything seems te be ok , I do not understand ..&lt;/p&gt;
+
+
+	&lt;p&gt;Second topic:&lt;br /&gt;it works ok thank you !&lt;br /&gt;You know if it is possible to make multiple autocomplete on a map? And is it possible to do a search on multiple fields (without having to create a concatenated ) ?&lt;br /&gt;Another problem is that the zoom is at maximum when the location is done. Can it be set?&lt;/p&gt;
+
+
+	&lt;p&gt;thanks :)&lt;/p&gt;
+
+
+	&lt;p&gt;Mathieu&lt;/p&gt;    </content>
+  </entry>
+  <entry>
+    <title>MAP: RE: Two questions in one (Autocomplete and background)</title>
+    <link rel="alternate" href="http://forge.easysdi.org/boards/19/topics/662?r=663#message-663"/>
+    <id>http://forge.easysdi.org/boards/19/topics/662?r=663#message-663</id>
+    <updated>2015-08-10T11:40:36Z</updated>
+    <author>
+      <name>Blatti Yves</name>
+    </author>
+    <content type="html">
+&lt;p&gt;Hi Mathieu !&lt;/p&gt;
+
+
+	&lt;p&gt;&lt;strong&gt;First question:&lt;/strong&gt;&lt;/p&gt;
+
+
+I'm not a big user of MAP component, but there's a WFS location tool in MAP, and I think it does have the autocomplete feature.
+	&lt;ul&gt;
+	&lt;li&gt;In a MAP go to "tools" tab , you should find a sub-tab name "location" or "localisation" &lt;/li&gt;
+		&lt;li&gt;It needs a WFS service, + some config&lt;br /&gt;&lt;img src="http://forge.easysdi.org/attachments/download/924/WFS_search_admin.png" alt="" /&gt;&lt;/li&gt;
+		&lt;li&gt;Once activated and configured, it will display a new field on top of the MAP to search :&lt;br /&gt;&lt;img src="http://forge.easysdi.org/attachments/download/923/WFS_search.png" alt="" /&gt;&lt;/li&gt;
+	&lt;/ul&gt;
+
+
+	&lt;p&gt;&lt;strong&gt;Second question:&lt;/strong&gt;&lt;/p&gt;
+
+
+	&lt;p&gt;The problem my simply be the coordinate system, I think Google and OSM only support EPSG:3857.&lt;br /&gt;Can you check you map ? sample:&lt;br /&gt;&lt;img src="http://forge.easysdi.org/attachments/download/925/map.png" alt="" /&gt;&lt;/p&gt;
+
+
+	&lt;p&gt;The layer should be simple as this:&lt;br /&gt;&lt;img src="http://forge.easysdi.org/attachments/download/926/layer.png" alt="" /&gt;&lt;/p&gt;
+
+
+	&lt;p&gt;You can add the "Mouse position tool" (also available in the map tools), to ensure that the coordinates of your data and/or the background layers are good.&lt;/p&gt;
+
+
+	&lt;p&gt;HIH, Regards&lt;/p&gt;
+
+
+	&lt;p&gt;Yves&lt;/p&gt;    </content>
+  </entry>
+  <entry>
+    <title>MAP: Two questions in one (Autocomplete and background)</title>
+    <link rel="alternate" href="http://forge.easysdi.org/boards/19/topics/662"/>
+    <id>http://forge.easysdi.org/boards/19/topics/662</id>
+    <updated>2015-08-07T13:37:53Z</updated>
+    <author>
+      <name>Lasserre Mathieu</name>
+      <email>m.lasserre@cacg.fr</email>
+    </author>
+    <content type="html">
+&lt;p&gt;Hello&lt;br /&gt;First question:&lt;br /&gt;I would set up an auto completion system that would allow , for example, center the view of a map on a point ( a layer ) which could have informed the name in a text box .&lt;br /&gt;Is it possible with a getfeature?&lt;/p&gt;
+
+
+	&lt;p&gt;Second question:&lt;br /&gt;My background OSM fails, the tiles are pink.&lt;br /&gt;I have version 4.3 and visible link in the mysql database is:http://openstreetmap.org/&lt;br /&gt;My background Google fails too, by browsing the map , funds are shifted relative to the data.&lt;/p&gt;
+
+
+	&lt;p&gt;thanks for your help.&lt;/p&gt;
+
+
+	&lt;p&gt;Mathieu&lt;/p&gt;    </content>
+  </entry>
+  <entry>
+    <title>MAP: RE: MAP v4</title>
+    <link rel="alternate" href="http://forge.easysdi.org/boards/19/topics/553?r=555#message-555"/>
+    <id>http://forge.easysdi.org/boards/19/topics/553?r=555#message-555</id>
+    <updated>2014-09-06T12:57:56Z</updated>
+    <author>
+      <name>bad momo</name>
+      <email>bidandou@yahoo.fr</email>
+    </author>
+    <content type="html">
+&lt;p&gt;thank you for help.&lt;/p&gt;
+
+
+	&lt;p&gt;I vchecked the javascript console and i find and error "undefined default projection".&lt;/p&gt;
+
+
+	&lt;p&gt;the defaults for EasySDI do not include the projection of the layer i tried to display.&lt;/p&gt;
+
+
+	&lt;p&gt;i tried with a other layer that has EPSG:4326  projetction and all work nicely.&lt;/p&gt;
+
+
+	&lt;p&gt;best regards.&lt;/p&gt;    </content>
+  </entry>
+  <entry>
+    <title>MAP: RE: MAP v4</title>
+    <link rel="alternate" href="http://forge.easysdi.org/boards/19/topics/553?r=554#message-554"/>
+    <id>http://forge.easysdi.org/boards/19/topics/553?r=554#message-554</id>
+    <updated>2014-09-05T06:53:07Z</updated>
+    <author>
+      <name>Blatti Yves</name>
+    </author>
+    <content type="html">
+&lt;p&gt;Hi !&lt;/p&gt;
+
+
+	&lt;p&gt;I'm not expert in MAP component but, may be I can help you.&lt;br /&gt;First, I would advice to focus on v4, cause v3 will not evolve in the future.&lt;/p&gt;
+
+
+	&lt;p&gt;For your map:&lt;br /&gt;- Do you use physical services? Or virtual services (with easySDI java proxy + access policies) ?&lt;br /&gt;- Is your WMS secured ? If yes: By SSL (https) ? By authentication ?&lt;br /&gt;- Is your WMS local (same server) or remote ?&lt;br /&gt;- Have you tried a browser debugger (ctrl+shift+i or firebug) and looked at the network, it may show you errors from WMS (bad request, bad projection, authentication any thing like this...), or console (javascript) errors (misconfiguration, bug, something missing... )&lt;br /&gt;- Is your MAP visible online (and I could have a look at it), on only local?&lt;/p&gt;    </content>
+  </entry>
+  <entry>
+    <title>MAP: MAP v4</title>
+    <link rel="alternate" href="http://forge.easysdi.org/boards/19/topics/553"/>
+    <id>http://forge.easysdi.org/boards/19/topics/553</id>
+    <updated>2014-09-04T18:43:45Z</updated>
+    <author>
+      <name>bad momo</name>
+      <email>bidandou@yahoo.fr</email>
+    </author>
+    <content type="html">
+&lt;p&gt;I had installed easySDI 4 on joomla 3, but after configuring a new WMS service and a map  &lt;br /&gt;nothing is dislayed in the map view.&lt;/p&gt;
+
+
+	&lt;p&gt;the same problème occure when i tried EasySDI v3 with joomla 2.5.&lt;/p&gt;
+
+
+	&lt;p&gt;thank you for help&lt;/p&gt;    </content>
+  </entry>
+  <entry>
+    <title>MAP: Unable to use map with a different projection (EPSG:21781)</title>
+    <link rel="alternate" href="http://forge.easysdi.org/boards/19/topics/541"/>
+    <id>http://forge.easysdi.org/boards/19/topics/541</id>
+    <updated>2014-05-19T12:12:09Z</updated>
+    <author>
+      <name>Blatti Yves</name>
+    </author>
+    <content type="html">
+&lt;p&gt;I'm trying to configure EasySDI MAP (to use with SHOP component) in EPSG:21781 (Swiss CH1903 / LV03) but it fails (or.. I failed ;-) ).&lt;br /&gt;If I configure a map with "EPSH:21781", I got an error on map display: &lt;br /&gt;&lt;pre&gt;
+OpenLayers.Projection.defaults[projCode] is undefined
+&lt;/pre&gt;&lt;/p&gt;
+
+
+	&lt;p&gt;Thomas advised me to try inserting the proj4 definition in the srs field (see screenshot)&lt;br /&gt;(Something like: &lt;code&gt;+proj=somerc +lat_0=46.95240555555556 +lon_0=7.439583333333333 +k_0=1 +x_0=600000 +y_0=200000 +ellps=bessel +towgs84=674.374,15.056,405.346,0,0,0,0 +units=m +no_defs&lt;/code&gt;).&lt;br /&gt;I don't have this error with this config, but I'm unable to add a functional layer.&lt;/p&gt;
+
+
+	&lt;p&gt;&lt;strong&gt;Does anyone use EasySDI map with a projection different than WGS84 or Web Mercator?&lt;/strong&gt;&lt;br /&gt;I see that proj4js is bundled in EasySDI libraries but is not loaded in map, is that a way of fixing it...?&lt;/p&gt;    </content>
+  </entry>
+  <entry>
+    <title>MAP: XSLT GetFeatureInfo Structure</title>
+    <link rel="alternate" href="http://forge.easysdi.org/boards/19/topics/368"/>
+    <id>http://forge.easysdi.org/boards/19/topics/368</id>
+    <updated>2011-10-14T10:33:55Z</updated>
+    <author>
+      <name>BRUNET Clément</name>
+      <email>brunet@apem.asso.fr</email>
+    </author>
+    <content type="html">
+&lt;p&gt;Good morning,&lt;/p&gt;
+
+
+	&lt;p&gt;I'd like to know how the xslt GetFeatureInfo has been written or should be written to display my attribut data.&lt;/p&gt;
+
+
+	&lt;p&gt;In fact, using the GetFeatureInfo on a point from a WMS, I can't see the wms url in my WMS inspector.&lt;/p&gt;
+
+
+	&lt;p&gt;More over, using the network sniffer, i can find the url, asking it independently, but it is  encapsulated in a easysdi request like :&lt;/p&gt;
+
+
+	&lt;p&gt;[[&lt;a class="external" href="http://www.monsite.org/index.php?option=com_easysdi_map&amp;#38;view=getfeatureinfo&amp;#38;service=WMS&amp;#38;version=1.3.0&amp;#38;request=GetFeatureInfo"&gt;http://www.monsite.org/index.php?option=com_easysdi_map&amp;#38;view=getfeatureinfo&amp;#38;service=WMS&amp;#38;version=1.3.0&amp;#38;request=GetFeatureInfo&lt;/a&gt;.....]]&lt;/p&gt;
+
+
+	&lt;p&gt;So, I can't find anywhere an XML response to weelform my xslt file.&lt;/p&gt;
+
+
+	&lt;p&gt;Can you help me.&lt;/p&gt;
+
+
+	&lt;p&gt;Thanks by advance&lt;/p&gt;
+
+
+	&lt;p&gt;Clément.&lt;/p&gt;    </content>
+  </entry>
+  <entry>
+    <title>MAP: RE: [MAP v2] Core configuration</title>
+    <link rel="alternate" href="http://forge.easysdi.org/boards/19/topics/277?r=310#message-310"/>
+    <id>http://forge.easysdi.org/boards/19/topics/277?r=310#message-310</id>
+    <updated>2011-08-26T15:35:17Z</updated>
+    <author>
+      <name>Mérour Xavier</name>
+    </author>
+    <content type="html">
+&lt;p&gt;Well, my answer is maybne a bit late...  but if it can help.&lt;/p&gt;
+
+
+	&lt;p&gt;The PROXY message error "Version not supported. Only 1.0.0 supported" is sent back to the client because PROXY does not support WFS version 1.1.0 (see PROXY documentation here : &lt;a class="external" href="http://forge.easysdi.org/projects/proxy/wiki"&gt;http://forge.easysdi.org/projects/proxy/wiki&lt;/a&gt;).&lt;/p&gt;
+
+
+	&lt;p&gt;In your request, you should ask for version 1.0.0 (version supported by the PROXY) like this :&lt;br /&gt;&lt;a class="external" href="http://localhost:8080/proxy/ogc/localwfs?service=wfs&amp;#38;version=1.0.0&amp;#38;request=GetCapabilities"&gt;http://localhost:8080/proxy/ogc/localwfs?service=wfs&amp;#38;version=1.0.0&amp;#38;request=GetCapabilities&lt;/a&gt;&lt;/p&gt;
+
+
+	&lt;p&gt;It should work properly.&lt;/p&gt;
+
+
+	&lt;p&gt;Xavier&lt;/p&gt;    </content>
+  </entry>
+  <entry>
+    <title>MAP: RE: [MAP v2] Core configuration</title>
+    <link rel="alternate" href="http://forge.easysdi.org/boards/19/topics/277?r=291#message-291"/>
+    <id>http://forge.easysdi.org/boards/19/topics/277?r=291#message-291</id>
+    <updated>2011-06-29T10:07:08Z</updated>
+    <author>
+      <name>Delarue Stéphane</name>
+      <email>stephane.delarue62@gmail.com</email>
+    </author>
+    <content type="html">
+&lt;p&gt;Thanks for your responses. Now I understand why it isn't working.&lt;/p&gt;
+
+
+	&lt;p&gt;I created the two PROXY config for the WMS&amp;#38;WFS. No problem for the WMS but some weird staff for the WFS:&lt;br /&gt;When I don't use the proxy: &lt;a class="external" href="http://localhost:8080/geoserver/wfs?service=wfs&amp;#38;version=1.1.0&amp;#38;request=GetCapabilities"&gt;http://localhost:8080/geoserver/wfs?service=wfs&amp;#38;version=1.1.0&amp;#38;request=GetCapabilities&lt;/a&gt;&lt;br /&gt;No problem, I have the Capabilities.&lt;/p&gt;
+
+
+	&lt;p&gt;But by the proxy: &lt;a class="external" href="http://localhost:8080/proxy/ogc/localwfs?service=wfs&amp;#38;version=1.1.0&amp;#38;request=GetCapabilities"&gt;http://localhost:8080/proxy/ogc/localwfs?service=wfs&amp;#38;version=1.1.0&amp;#38;request=GetCapabilities&lt;/a&gt;&lt;br /&gt;I have this:&lt;/p&gt;
+
+
+	&lt;p&gt;&amp;lt;ServiceExceptionReport xsi:schemaLocation="http://www.opengis.net/ogc" version="1.2.0"&amp;gt;&lt;br /&gt;&amp;lt;ServiceException code="InvalidParameterValue " locator="version"&amp;gt;Version not supported. Only 1.0.0 supported.&amp;lt;/ServiceException&amp;gt;&lt;br /&gt;&amp;lt;/ServiceExceptionReport&amp;gt;&lt;/p&gt;
+
+
+	&lt;p&gt;Did I do something wrong ?&lt;/p&gt;    </content>
+  </entry>
+</feed>

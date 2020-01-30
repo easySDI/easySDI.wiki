@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<!-- Mirrored from forge.easysdi.org/projects/easysdi/wiki/Archive_of_shop_rest_specification_works by HTTrack Website Copier/3.x [XR&CO'2014], Wed, 29 Jan 2020 11:24:06 GMT -->
+<!-- Added by HTTrack --><meta http-equiv="content-type" content="text/html;charset=utf-8" /><!-- /Added by HTTrack -->
+<head>
+<meta charset="utf-8" />
+<title>Archive of shop rest specification works - easySDI - easySDI Forge</title>
+<meta name="description" content="Redmine" />
+<meta name="keywords" content="issue,bug,tracker" />
+<meta content="authenticity_token" name="csrf-param" />
+<meta content="KSbySdagXxOr/RIWnDaa7ws08VWjS/k1zNEJmufwces=" name="csrf-token" />
+<link rel='shortcut icon' href='https://forge.easysdi.org/favicon.ico?1413918776' />
+<link href="../../../stylesheets/jquery/jquery-ui-1.9.28dfc.css?1413918776" media="all" rel="stylesheet" type="text/css" />
+<link href="../../../themes/easysdi/stylesheets/applicationa60a.css?1406896293" media="all" rel="stylesheet" type="text/css" />
+
+<script src="../../../javascripts/jquery-1.8.3-ui-1.9.2-ujs-2.0.38dfc.js?1413918776" type="text/javascript"></script>
+<script src="../../../javascripts/application8dfc.js?1413918776" type="text/javascript"></script>
+<script type="text/javascript">
+//<![CDATA[
+$(window).load(function(){ warnLeavingUnsaved('Cette page contient du texte non sauvegardé qui sera perdu si vous quittez la page.'); });
+//]]>
+</script>
+
+
+<!-- page specific tags -->
+</head>
+<body class="theme-Easysdi project-easysdi controller-wiki action-show">
+<div id="wrapper">
+<div id="wrapper2">
+<div id="wrapper3">
+<div id="top-menu">
+    <div id="account">
+        <ul><li><a href="https://forge.easysdi.org/login" class="login">Connexion</a></li></ul>    </div>
+    
+    <ul><li><a href="https://forge.easysdi.org/" class="home">Accueil</a></li>
+<li><a href="https://forge.easysdi.org/projects" class="projects">Projets</a></li>
+<li><a href="http://www.redmine.org/guide" class="help">Aide</a></li></ul></div>
+
+<div id="header">
+    <div id="quick-search">
+        <form accept-charset="UTF-8" action="https://forge.easysdi.org/projects/easysdi/search" method="get"><div style="margin:0;padding:0;display:inline"><input name="utf8" type="hidden" value="&#x2713;" /></div>
+        <input name="wiki_pages" type="hidden" value="1" />
+        <label for='q'>
+          <a href="../search.html" accesskey="4">Recherche</a>:
+        </label>
+        <input accesskey="f" class="small" id="q" name="q" size="20" type="text" />
+</form>        
+    </div>
+
+    <h1>easySDI</h1>
+
+    <div id="main-menu">
+        <ul><li><a href="../../easysdi.html" class="overview">Aperçu</a></li>
+<li><a href="https://forge.easysdi.org/projects/easysdi/activity" class="activity">Activité</a></li>
+<li><a href="../roadmap.html" class="roadmap">Roadmap</a></li>
+<li><a href="https://forge.easysdi.org/projects/easysdi/issues" class="issues">Demandes</a></li>
+<li><a href="../news.html" class="news">Annonces</a></li>
+<li><a href="Documentation.html" class="wiki selected">Wiki</a></li>
+<li><a href="../boards.html" class="boards">Forums</a></li>
+<li><a href="../files.html" class="files">Fichiers</a></li>
+<li><a href="https://forge.easysdi.org/projects/easysdi/repository" class="repository">Dépôt</a></li></ul>
+    </div>
+</div>
+
+<div id="main" class="">
+    <div id="sidebar">
+          
+<h3>Wiki</h3>
+<ul>
+  <li><a href="Documentation.html">Page de démarrage</a></li>
+  <li><a href="index.html">Index par titre</a></li>
+  <li><a href="date_index.html">Index par date</a></li>
+</ul>
+
+
+        
+    </div>
+
+    <div id="content">
+        
+        <div class="contextual">
+  
+  
+  
+  
+  
+  
+
+</div>
+
+<p class="breadcrumb"><a href="Documentation.html">Documentation</a> » <a href="4.html">4</a> » <a href="4_shop_extraction_interface.html">4 shop extraction interface</a> » </p>
+
+
+<div class="wiki wiki-page">
+  <a name="Archive-of-shop-rest-specification-works"></a>
+<h1 >Archive of shop rest specification works<a href="#Archive-of-shop-rest-specification-works" class="wiki-anchor">&para;</a></h1>
+
+
+<strong>Warning</strong>:<br />this page was inteneded for specification works, the final documentation of each services can be found here:
+	<ul>
+	<li>REST service documentation here: <a href="4_shop_rest.html" class="wiki-page">4_shop_rest</a> (4.3+)</li>
+		<li>WPS service documentation here: <a href="4_shop_wps.html" class="wiki-page">4_shop_wps</a> (4.0+)</li>
+	</ul>
+
+
+	<a name="New-extraction-interface-specification-page"></a>
+<h2 >New extraction interface specification page<a href="#New-extraction-interface-specification-page" class="wiki-anchor">&para;</a></h2>
+
+
+	<p>Content:</p>
+
+
+	<ul class="toc"><li><a href="#Archive-of-shop-rest-specification-works">Archive of shop rest specification works</a><ul><li><a href="#New-extraction-interface-specification-page">New extraction interface specification page</a></li><li><a href="#Service-name-and-URL">Service name and URL</a></li><li><a href="#WPS-compliance">WPS compliance</a></li><li><a href="#Method-GetOrders">Method: GetOrders</a><ul><li><a href="#Parameters">Parameters:</a></li><li><a href="#Response-format">Response format:</a></li></ul>
+</li><li><a href="#Method-SetOrder">Method: SetOrder</a><ul><li><a href="#Parameters-2">Parameters:</a><ul><li><a href="#Parameters-rules">Parameters rules</a></li></ul>
+</li></ul>
+</li><li><a href="#Error-handling">Error handling</a></li></ul></li></ul>
+
+
+	<a name="Service-name-and-URL"></a>
+<h2 >Service name and URL<a href="#Service-name-and-URL" class="wiki-anchor">&para;</a></h2>
+
+
+	<p>TODO: Choose a name, and URL pattern for this new service.<br />For now, it is:<br /><code>index.php?option=com_easysdi_shop&#38;task=extractioninterface</code></p>
+
+
+	<a name="WPS-compliance"></a>
+<h2 >WPS compliance<a href="#WPS-compliance" class="wiki-anchor">&para;</a></h2>
+
+
+	<p>WPS compliance is not maintained for this service</p>
+
+
+	<a name="Method-GetOrders"></a>
+<h2 >Method: GetOrders<a href="#Method-GetOrders" class="wiki-anchor">&para;</a></h2>
+
+
+	<p>url : <code>index.php?option=com_easysdi_shop&#38;task=extractioninterface.getorders</code></p>
+
+
+This method lists the new ("sent" status) orders (of both orders and estimate types).<br />Response is sent in raw XML (without any envelope like SOAP or WPS, see Response format).<br />The service will expose orders of:
+	<ul>
+	<li>All providers (organisms) : when used with the "global extraction account" credentials</li>
+		<li>On provider : when used with the "exctraction account" set in an organism</li>
+	</ul>
+
+
+	<a name="Parameters"></a>
+<h3 >Parameters:<a href="#Parameters" class="wiki-anchor">&para;</a></h3>
+
+
+	<ul>
+	<li>none</li>
+	</ul>
+
+
+	<a name="Response-format"></a>
+<h3 >Response format:<a href="#Response-format" class="wiki-anchor">&para;</a></h3>
+
+
+	<p>In attachment:</p>
+
+
+	<ul>
+	<li>An example of XML response (sdi-getOrders-response-sample.xml)</li>
+		<li>The proposed XSD (sdi-getOrders.xsd)</li>
+	</ul>
+
+
+<pre>
+Remarks:
+Main differences between WPS and new service:
+- Products are under their supplier
+- Added easySDI version
+- Added id and guid when available
+- Supplier has been extended to been a full organism
+- Pricing added
+- Lower case
+- Use attributes instead of elements when logical (to me !)
+
+Questions:
+- Is XSD OK? (I'm not an XML schema king ;-) ):
+    Types used:
+    (http://www.w3.org/TR/xmlschema-2/#built-in-datatypes)
+    decimal: for money and percentages.
+    string: for guid, and text values
+    integer: for IDs
+    float: for surface
+    base64binary: for XML and PDF attachments
+    boolean: for ... booleans (and I suggest to store the as "true" or "false" and not 1 and 0 in XML output)
+- What was "SERVER 36" ? I dropped it...
+- Tarification profile doesn't have guid...
+
+</pre>
+
+	<p>Upgrades done into xsd (see attachment:getorders.xsd) :<br />- as an order can have no thirdparty, min/maxOccurs were added to the tierce organism<br />- guid attribute added to the tarification profile<br />- metadataId becomes guid and exposes the product guid<br />- product has a new children named metadata<br />- xml and pdf are moved into metadata<br />- metadata's id and guid are exposed as attributes<br />- name attribute added to the client</p>
+
+
+	<a name="Method-SetOrder"></a>
+<h2 >Method: SetOrder<a href="#Method-SetOrder" class="wiki-anchor">&para;</a></h2>
+
+
+	<p>url : <code>index.php?option=com_easysdi_shop&#38;task=extractioninterface.setorder</code></p>
+
+
+	<p>This method allows to set the response for an order.<br />It's not possible to respond to multiple products in one call. One call = on product of an order.</p>
+
+
+	<p>Only availlable thru POST method.<br />Use of "multipart/form-data" (see <a class="external" href="https://www.ietf.org/rfc/rfc1867.txt">https://www.ietf.org/rfc/rfc1867.txt</a>)</p>
+
+
+	<a name="Parameters-2"></a>
+<h3 >Parameters:<a href="#Parameters-2" class="wiki-anchor">&para;</a></h3>
+
+
+	<ul>
+	<li>datafile (Binary file)</li>
+		<li>remotedatafileurl (String: URL of remote file)</li>
+		<li>remotedatafilename (String: name remote file to display)</li>
+		<li>remotedatafilesize (Double: remote file size in bytes)</li>
+		<li>prodcutstate (String: product state code, see #_sdi_sys_productstate)</li>
+		<li>remark (Multi-line string: optional remark of provider. It is a remark on product, not on order!)</li>
+		<li>price (Decimal : price, taxes included, of the product)</li>
+	</ul>
+
+
+<pre>
+Remark and questions:
+ - For the datafile field, the field "filename" in content-disposition MUST be set
+   (php uses it to detect files! https://github.com/php/php-src/blob/833e4669832137edbc4526a0d7c10f16396554a0/main/rfc1867.c)
+   I suppose content disposition should looks like this (a little RFC reading will be needed here...):
+       Content-Disposition: form-data; name="datafile"; filename="fichierShapeCommune.zip" 
+ - remotefile* fields are new: it' s a proposal to enhance the current behavior which is
+   to put the url of remote file in remark field in case of the data is not sent to the easySDI platform
+   but kept on supplier's servers.
+ - prodcutstate (String: product state code, see #_sdi_sys_productstate,
+   this is a new field since there will be new states for order product #644 (like rejected) )
+ - Do we define an encoding for text fields? UTF-8 ?
+</pre>
+
+	<a name="Parameters-rules"></a>
+<h4 >Parameters rules<a href="#Parameters-rules" class="wiki-anchor">&para;</a></h4>
+
+
+	<p>Fields that MUST or CAN be set:</p>
+
+
+<pre>
++----------+---------------------------------------------------------------------------------------------------------------------------+
+|          |                         order response                                                                                    |
+|    **    |                            |    |                                                                                         |
+|          |                            |    |                                                                                         |
+|order type|     estimate&lt;--------------+    +-----------------&gt;order                                                                  |
+|----------|      |     |                                       |   |                                                                  |
+|          |      |     |                                       |   |                                                                  |
+|          |      |     |                                       |   |                                                                  |
+|          |      |     +---------+               +-------------+   +----------+                                                       |
+|          |      v               v               v                            v                                                       |
+|status    | rejected          available       rejected                     available                                                  |
+|------    |      ¦               ¦               ¦                           |   |                                                    |
+|          |      ¦               ¦               ¦                           |   |                                                    |
+|          |      ¦               ¦               ¦                           |   +--------------------------------+                   |
+|          |      ¦               ¦               ¦                           v                                    v                   |
+|storage   |      ¦               ¦               ¦                      local storage                       remote storage            |
+|-------   |      ¦               ¦               ¦                      (on easySDI                           (provider's             |
+|          |      ¦               ¦               ¦                        platform)                             servers)              |
+|          |      ¦               ¦               ¦                         |  |                                  |  |                 |
+|          |      ¦               ¦               ¦                         |  |                                  |  |                 |
+|          |      ¦               ¦               ¦                +--------+  +---+                  +-----------+  +------+          |
+|          |      ¦               ¦               ¦                v               v                  v                     v          |
+|pricing   |      ¦               ¦               ¦        predefined in sdi   to be defined    predefined in sdi    to be defined     |
+|-------   |      ¦               ¦               ¦        (profile or free)      (fee)        (profile or free)          (fee)        |
+|          |      ¦               ¦               ¦                ¦               ¦                  ¦                     ¦          |
+|          |      ¦               ¦               ¦                ¦               ¦                  ¦                     ¦          |
+|          |      ¦               ¦               ¦                ¦               ¦                  ¦                     ¦          |
+|          |      ¦               ¦               ¦                ¦               ¦                  ¦                     ¦          |
+|          |      v               v               v                v               v                  v                     v          |
+|          |               |               |               |               |               |                     |                     |
+|          |               |               |               |               |               |                     |                     |
+|          |productstate[1]|productstate[1]|productstate[1]|productstate[1]|productstate[1]|productstate[1]      |productstate[1]|     |
+|          |remark[1]      |remark[0-1]    |remark[1]      |remark[0-1]    |remark[0-1]    |remark[0-1]          |remark[0-1]          |
+|resulting |               |price[1]       |               |datafile[1]    |price[1]       |remotedatafileurl[1] |price[1]             |
+|attributes|               |               |               |               |datafile[1]    |remotedatafilename[1]|remotedatafileurl[1] |
+|----------|               |               |               |               |               |remotedatafilesize[1]|remotedatafilename[1]|
+|          |               |               |               |               |               |                     |remotedatafilesize[1]|
+|          |               |               |               |               |               |                     |                     |
++----------+---------------+---------------+---------------+---------------+---------------+---------------------+---------------------+
+
+** Note: "order type" and "pricing" depends of values given by getOrders method
+         "status" and "storage" depends of provider choices
+</pre>
+
+	<a name="Error-handling"></a>
+<h2 >Error handling<a href="#Error-handling" class="wiki-anchor">&para;</a></h2>
+
+
+	<p>On error, service responds with HTTP error code + explanation</p>
+
+
+	<p>Examples:</p>
+
+
+	<table>
+		<tr>
+			<th>Error</th>
+			<th>HTTP Code          </th>
+			<th>HTTP Message     </th>
+			<th>Remark   </th>
+		</tr>
+		<tr>
+			<td>Accessing the service without credential, or incorrect credentials </td>
+			<td>401 Unauthorized </td>
+			<td>Unauthorized  </td>
+			<td>--</td>
+		</tr>
+		<tr>
+			<td>setOrder with incoherent fields in POST </td>
+			<td>400 Bad Request </td>
+			<td>[Explain missing or extra fields, for example, a file on an "estimate" order] </td>
+			<td>see parameters rules of setOrder method</td>
+		</tr>
+		<tr>
+			<td>setOrder on a product of another supplier </td>
+			<td>403 Forbidden </td>
+			<td>You cannot update this product  </td>
+			<td>--</td>
+		</tr>
+		<tr>
+			<td>setOrder on an inexistent product </td>
+			<td>404 Not found </td>
+			<td>The product you try to update does not exists</td>
+			<td>--</td>
+		</tr>
+		<tr>
+			<td>setOrder on a state the avoids update (available state) </td>
+			<td>409 Resource Conflict </td>
+			<td>The product you try to update is already available to client</td>
+			<td>Do we decide that we can "re-update" a product from service?</td>
+		</tr>
+		<tr>
+			<td style="text-align:center;" colspan="4">Not an error</td>
+		</tr>
+		<tr>
+			<td>No order  for this provider </td>
+			<td>200 Ok </td>
+			<td>[Empty Orders XML element] </td>
+			<td>This is not an error, there is no "new" orders for this provider</td>
+		</tr>
+	</table>
+</div>
+
+
+
+
+
+
+
+
+        
+        <div style="clear:both;"></div>
+    </div>
+</div>
+</div>
+
+<div id="ajax-indicator" style="display:none;"><span>Chargement...</span></div>
+<div id="ajax-modal" style="display:none;"></div>
+
+<div id="footer">
+  <div class="bgl"><div class="bgr">
+    Powered by <a href="http://www.redmine.org/">Redmine</a> &copy; 2006-2014 Jean-Philippe Lang
+  </div></div>
+</div>
+</div>
+</div>
+
+</body>
+
+<!-- Mirrored from forge.easysdi.org/projects/easysdi/wiki/Archive_of_shop_rest_specification_works by HTTrack Website Copier/3.x [XR&CO'2014], Wed, 29 Jan 2020 11:24:06 GMT -->
+</html>

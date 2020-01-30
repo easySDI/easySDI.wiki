@@ -1,0 +1,403 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>easySDI: Installation</title>
+  <link rel="self" href="http://forge.easysdi.org/projects/easysdi/boards/34.atom"/>
+  <link rel="alternate" href="http://forge.easysdi.org/projects/easysdi/boards/34"/>
+  <id>http://forge.easysdi.org/</id>
+  <icon>http://forge.easysdi.org/favicon.ico?1413918776</icon>
+  <updated>2015-12-09T14:47:42Z</updated>
+  <author>
+    <name>easySDI Forge</name>
+  </author>
+  <generator uri="http://www.redmine.org/">
+Redmine  </generator>
+  <entry>
+    <title>Installation: RE: problem front-end catalog display after install (among others)</title>
+    <link rel="alternate" href="http://forge.easysdi.org/boards/34/topics/653?r=682#message-682"/>
+    <id>http://forge.easysdi.org/boards/34/topics/653?r=682#message-682</id>
+    <updated>2015-12-09T14:47:42Z</updated>
+    <author>
+      <name>BRUNET Clément</name>
+      <email>brunet@apem.asso.fr</email>
+    </author>
+    <content type="html">
+&lt;p&gt;Hello,&lt;/p&gt;
+
+
+	&lt;p&gt;Thank you Thomas for your answer.&lt;/p&gt;
+
+
+	&lt;p&gt;I came back at the office on monday and  my catalog was up ! I can't explain why but maybe a sunday server reboot made the config straigth...&lt;/p&gt;
+
+
+	&lt;p&gt;I don't really like the mystic dimension of computing..&lt;/p&gt;
+
+
+	&lt;p&gt;I stay have a mistake on the display of the logo and the link download. &lt;br /&gt;What I can see in the xsl is that this fields are expected from a rubric named : /sdi:ExtendedMetadata/....&lt;/p&gt;
+
+
+	&lt;p&gt;I can't see this rubric in my metadatas, where should it be?&lt;br /&gt;Indeed, I think, a bad geonetwork configuration file stay deployed... Do you have an idea ?&lt;/p&gt;
+
+
+	&lt;p&gt;Thank you.&lt;br /&gt;Clément.&lt;/p&gt;    </content>
+  </entry>
+  <entry>
+    <title>Installation: RE: problem front-end catalog display after install (among others)</title>
+    <link rel="alternate" href="http://forge.easysdi.org/boards/34/topics/653?r=681#message-681"/>
+    <id>http://forge.easysdi.org/boards/34/topics/653?r=681#message-681</id>
+    <updated>2015-12-04T14:24:50Z</updated>
+    <author>
+      <name>Portier Thomas</name>
+      <email>portier@datakode.fr</email>
+    </author>
+    <content type="html">
+&lt;p&gt;Did you fill the service, default, invited accounts in the options of the contact component?&lt;/p&gt;    </content>
+  </entry>
+  <entry>
+    <title>Installation: RE: new installation, problem at catalog configuration</title>
+    <link rel="alternate" href="http://forge.easysdi.org/boards/34/topics/674?r=680#message-680"/>
+    <id>http://forge.easysdi.org/boards/34/topics/674?r=680#message-680</id>
+    <updated>2015-12-04T11:07:12Z</updated>
+    <author>
+      <name>Tschampa Georg</name>
+      <email>g.tschampa@student.tugraz.at</email>
+    </author>
+    <content type="html">
+&lt;p&gt;Hallo,&lt;br /&gt;so another problem during my installation occured. I created a menu entry to manage resources. I can create resources, i can view metadata ,even if there is not much data to see (see picture) and the menu is french and not english(?), but when i try to edit the metadata i get the following error message:&lt;/p&gt;
+
+
+&lt;blockquote&gt;
+
+	&lt;p&gt;Catchable fatal error: Argument 1 passed to DOMNode::appendChild() must be an instance of DOMNode, null given, called in C:\xampp\htdocs\Joomla30\components\com_easysdi_catalog\libraries\easysdi\FormGenerator.php on line 239 and defined in C:\xampp\htdocs\Joomla30\components\com_easysdi_catalog\libraries\easysdi\FormGenerator.php on line 734&lt;/p&gt;
+
+
+&lt;/blockquote&gt;
+
+	&lt;p&gt;Because i think it is related, also the message from the CSW log:&lt;/p&gt;
+
+
+&lt;blockquote&gt;
+
+	&lt;p&gt;04/12/2015 11:51:54:213 [http-apr-8080-exec-19]  INFO ProxyLogger:377 - ----------------------------------------------------------------------------------&lt;br /&gt;04/12/2015 11:52:38:768 [http-apr-8080-exec-15]  INFO ProxyLogger:188 - Virtualservice=easyvise&lt;br /&gt;04/12/2015 11:52:38:768 [http-apr-8080-exec-15]  INFO ProxyLogger:358 - user=georg&lt;br /&gt;04/12/2015 11:52:38:768 [http-apr-8080-exec-15]  INFO ProxyLogger:359 - requestTime=04/12/2015 11:52:38:768&lt;br /&gt;04/12/2015 11:52:38:768 [http-apr-8080-exec-15]  INFO ProxyLogger:360 - RemoteAddr=127.0.0.1&lt;br /&gt;04/12/2015 11:52:38:768 [http-apr-8080-exec-15]  INFO ProxyLogger:361 - RemoteUser=georg&lt;br /&gt;04/12/2015 11:52:38:768 [http-apr-8080-exec-15]  INFO ProxyLogger:362 - QueryString=request=GetRecordById&amp;#38;service=CSW&amp;#38;version=2.0.2&amp;#38;elementSetName=full&amp;#38;outputschema=csw:IsoRecord&amp;#38;content=complete&amp;#38;id=e506be08-df77-8c44-29bf-8e27ac19be0a&lt;br /&gt;04/12/2015 11:52:38:768 [http-apr-8080-exec-15]  INFO ProxyLogger:363 - RequestURL=http://localhost:8080/proxy/easyvise&lt;br /&gt;04/12/2015 11:52:38:768 [http-apr-8080-exec-15]  INFO ProxyLogger:627 - Request=request=GetRecordById&amp;#38;service=CSW&amp;#38;version=2.0.2&amp;#38;elementSetName=full&amp;#38;outputschema=csw:IsoRecord&amp;#38;content=complete&amp;#38;id=e506be08-df77-8c44-29bf-8e27ac19be0a&lt;br /&gt;04/12/2015 11:52:38:768 [http-apr-8080-exec-15]  INFO ProxyLogger:628 - RequestOperation=GetRecordById&lt;br /&gt;04/12/2015 11:52:38:768 [http-apr-8080-exec-15] TRACE ProxyLogger:640 - GetRecordById with a harvester virtual service.&lt;br /&gt;04/12/2015 11:52:38:784 [http-apr-8080-exec-15]  INFO ProxyLogger:585 - RemoteRequestUrl=http://localhost:8080/geonetwork/srv/en/csw&lt;br /&gt;04/12/2015 11:52:38:784 [http-apr-8080-exec-15]  INFO ProxyLogger:586 - RemoteRequest=request=GetRecordById&amp;#38;service=CSW&amp;#38;version=2.0.2&amp;#38;elementSetName=full&amp;#38;outputschema=csw%3AIsoRecord&amp;#38;content=complete&amp;#38;id=e506be08-df77-8c44-29bf-8e27ac19be0a&amp;#38;constraintLanguage=null&amp;#38;&lt;br /&gt;04/12/2015 11:52:38:784 [http-apr-8080-exec-15]  INFO ProxyLogger:587 - RemoteRequestLength=178&lt;br /&gt;04/12/2015 11:52:38:784 [http-apr-8080-exec-15]  INFO ProxyLogger:588 - RemoteRequestDateTime=04/12/2015 11:52:38:784&lt;br /&gt;04/12/2015 11:52:38:831 [http-apr-8080-exec-15] DEBUG ProxyLogger:491 -  tmpDir :  C:\xampp\tomcat\temp&lt;br /&gt;04/12/2015 11:52:38:831 [http-apr-8080-exec-15]  INFO ProxyLogger:503 - RemoteResponseToRequestUrl=http://localhost:8080/geonetwork/srv/en/csw&lt;br /&gt;04/12/2015 11:52:38:831 [http-apr-8080-exec-15]  INFO ProxyLogger:504 - RemoteResponseLength=1226&lt;br /&gt;04/12/2015 11:52:38:831 [http-apr-8080-exec-15]  INFO ProxyLogger:506 - RemoteResponseDateTime=04/12/2015 11:52:38:831&lt;br /&gt;04/12/2015 11:52:38:831 [http-apr-8080-exec-15] TRACE ProxyLogger:295 - Postreatment file \georg\202\GetRecordById.xsldoes not exist&lt;br /&gt;04/12/2015 11:52:38:831 [http-apr-8080-exec-15] TRACE ProxyLogger:300 - Postreatment file \georg\202\GetRecordById.xsl\202\GetRecordById.xsldoes not exist&lt;br /&gt;04/12/2015 11:52:38:862 [http-apr-8080-exec-15]  INFO ProxyLogger:539 - ClientResponseDateTime=04/12/2015 11:52:38:862&lt;br /&gt;04/12/2015 11:52:38:862 [http-apr-8080-exec-15]  INFO ProxyLogger:541 - ClientResponseLength=1225&lt;br /&gt;04/12/2015 11:52:38:878 [http-apr-8080-exec-15]  INFO ProxyLogger:377 - ----------------------------------------------------------------------------------&lt;/p&gt;
+
+
+&lt;/blockquote&gt;
+
+	&lt;p&gt;Has anyone an idea?&lt;/p&gt;
+
+
+	&lt;p&gt;Best regards,&lt;br /&gt;Georg&lt;/p&gt;    </content>
+  </entry>
+  <entry>
+    <title>Installation: RE: problem front-end catalog display after install (among others)</title>
+    <link rel="alternate" href="http://forge.easysdi.org/boards/34/topics/653?r=679#message-679"/>
+    <id>http://forge.easysdi.org/boards/34/topics/653?r=679#message-679</id>
+    <updated>2015-12-04T10:06:09Z</updated>
+    <author>
+      <name>BRUNET Clément</name>
+      <email>brunet@apem.asso.fr</email>
+    </author>
+    <content type="html">
+&lt;p&gt;Hi, thomas.&lt;/p&gt;
+
+
+	&lt;p&gt;Here is the answer.&lt;/p&gt;
+
+
+	&lt;p&gt;{'status': 'KO','message': 'Cache invalidation requires an authentication.'}&lt;/p&gt;
+
+
+	&lt;p&gt;can you explain it to me ?&lt;/p&gt;    </content>
+  </entry>
+  <entry>
+    <title>Installation: RE: problem front-end catalog display after install (among others)</title>
+    <link rel="alternate" href="http://forge.easysdi.org/boards/34/topics/653?r=678#message-678"/>
+    <id>http://forge.easysdi.org/boards/34/topics/653?r=678#message-678</id>
+    <updated>2015-12-04T09:45:46Z</updated>
+    <author>
+      <name>Portier Thomas</name>
+      <email>portier@datakode.fr</email>
+    </author>
+    <content type="html">
+&lt;p&gt;Try a &lt;a class="external" href="http://myadress/proxy/cache?complete=TRUE"&gt;http://myadress/proxy/cache?complete=TRUE&lt;/a&gt; and tell me?&lt;/p&gt;    </content>
+  </entry>
+  <entry>
+    <title>Installation: RE: problem front-end catalog display after install (among others)</title>
+    <link rel="alternate" href="http://forge.easysdi.org/boards/34/topics/653?r=677#message-677"/>
+    <id>http://forge.easysdi.org/boards/34/topics/653?r=677#message-677</id>
+    <updated>2015-12-03T16:41:22Z</updated>
+    <author>
+      <name>BRUNET Clément</name>
+      <email>brunet@apem.asso.fr</email>
+    </author>
+    <content type="html">
+&lt;p&gt;Hi,&lt;/p&gt;
+
+
+	&lt;p&gt;I reopen this topic, because, I've exactly the same pb.&lt;/p&gt;
+
+
+	&lt;p&gt;My catalog was almost finished and full, I've update my security and softwares patch on my ubuntu server and until the restart of my services, I can not edit or see the metadatas.&lt;/p&gt;
+
+
+	&lt;p&gt;In the logs after a long list of my metadata in xml format, I see this exception : net.sf.json.JSONException: JSONObject["infrastructureID"] not found.&lt;/p&gt;
+
+
+	&lt;p&gt;I've played the update on the jos_extension table to add the UUID to complete a possible lack...Nothing.&lt;/p&gt;
+
+
+	&lt;p&gt;I've search in the geonetwork interface for a "bad metadata not at the easysdi's format", nothing else..&lt;/p&gt;
+
+
+	&lt;p&gt;My question is : you, who know well the behavior system, what an simple update could had been broke in my configuration ?&lt;/p&gt;
+
+
+	&lt;p&gt;I want to say, which configuration file of tomcat or geonetwork  or other could had been crashed and put my catalog down ?&lt;/p&gt;
+
+
+	&lt;p&gt;Thank you.&lt;br /&gt;Clément.&lt;/p&gt;    </content>
+  </entry>
+  <entry>
+    <title>Installation: RE: new installation, problem at catalog configuration</title>
+    <link rel="alternate" href="http://forge.easysdi.org/boards/34/topics/674?r=676#message-676"/>
+    <id>http://forge.easysdi.org/boards/34/topics/674?r=676#message-676</id>
+    <updated>2015-11-27T15:26:29Z</updated>
+    <author>
+      <name>Tschampa Georg</name>
+      <email>g.tschampa@student.tugraz.at</email>
+    </author>
+    <content type="html">
+&lt;p&gt;OK, thank you! I hoped to get an easy solution. :)&lt;/p&gt;    </content>
+  </entry>
+  <entry>
+    <title>Installation: RE: new installation, problem at catalog configuration</title>
+    <link rel="alternate" href="http://forge.easysdi.org/boards/34/topics/674?r=675#message-675"/>
+    <id>http://forge.easysdi.org/boards/34/topics/674?r=675#message-675</id>
+    <updated>2015-11-27T13:28:40Z</updated>
+    <author>
+      <name>Blatti Yves</name>
+    </author>
+    <content type="html">
+&lt;p&gt;Hi Georg, and welcome here.&lt;/p&gt;
+
+
+If I understand, 
+	&lt;ul&gt;
+	&lt;li&gt;your geonetwork CSW service is : &lt;a class="external" href="http://127.0.0.1:8080/geonetwork/srv/en/csw"&gt;http://127.0.0.1:8080/geonetwork/srv/en/csw&lt;/a&gt;&lt;/li&gt;
+		&lt;li&gt;you have created a physical service named : easyphyse&lt;/li&gt;
+		&lt;li&gt;you have created a virtual service named : easyvise&lt;/li&gt;
+	&lt;/ul&gt;
+
+
+	&lt;p&gt;That mean that you 'proxified' CSW service (used by the catalog) is located at 'http://127.0.0.1:8080/proxy/easyvise' (you can check it)&lt;br /&gt;(http(s)://&amp;lt;server:port&amp;gt;/proxy/&amp;lt;virtualservicename&amp;gt;)&lt;/p&gt;
+
+
+	&lt;p&gt;In your log I see : &lt;code&gt;Error occurred during geonetwork service initialization : service does not exist.&lt;/code&gt; , it means that your instal is looking for a proxified service named 'geonetwork' (the default value).&lt;/p&gt;
+
+
+	&lt;p&gt;In backend, you should should go in easySDI catalog, settings (or options, in the top right corner) : &lt;img src="http://forge.easysdi.org/attachments/download/962/catalog_setting.png" alt="" /&gt;&lt;/p&gt;
+
+
+	&lt;p&gt;and set the catalog service URL to your virtual service :&lt;br /&gt;&lt;img src="http://forge.easysdi.org/attachments/download/963/catalog_service_url.png" alt="" /&gt;&lt;/p&gt;
+
+
+	&lt;p&gt;I admit that this is unclear in documentation (will change that).&lt;/p&gt;
+
+
+	&lt;p&gt;HIH, regards,&lt;/p&gt;
+
+
+	&lt;p&gt;Yves&lt;/p&gt;    </content>
+  </entry>
+  <entry>
+    <title>Installation: new installation, problem at catalog configuration</title>
+    <link rel="alternate" href="http://forge.easysdi.org/boards/34/topics/674"/>
+    <id>http://forge.easysdi.org/boards/34/topics/674</id>
+    <updated>2015-11-27T13:04:24Z</updated>
+    <author>
+      <name>Tschampa Georg</name>
+      <email>g.tschampa@student.tugraz.at</email>
+    </author>
+    <content type="html">
+&lt;p&gt;Hi everyone,&lt;/p&gt;
+
+
+	&lt;p&gt;I'm trying to install easySDI an all the components needed for it.&lt;br /&gt;For the start my used software versions:&lt;br /&gt;Xampp 3.2.1&lt;br /&gt;Joomla 3.3.6&lt;br /&gt;easySDI 4.3.1&lt;br /&gt;Geonetwork 2.6.2&lt;br /&gt;Geoserver 2.7.2&lt;br /&gt;Windows 10&lt;/p&gt;
+
+
+	&lt;p&gt;I followed the installation instructions, now im at the catalog configuration (&lt;a class="external" href="https://forge.easysdi.org/projects/easysdi/wiki/4_catalog_configuration"&gt;https://forge.easysdi.org/projects/easysdi/wiki/4_catalog_configuration&lt;/a&gt;)&lt;/p&gt;
+
+
+	&lt;p&gt;I configured physical and virtual service and created an access policy, but for some reason I get this answer if I try the GetCapabilities request:&lt;/p&gt;
+
+
+&lt;blockquote&gt;
+
+	&lt;p&gt;&amp;lt;ExceptionReport xsi:schemaLocation="http://www.opengis.net/ows/2.0 owsExceptionReport.xsd" version="1.0.0"&amp;gt;&amp;lt;Exception exceptionCode="NoApplicableCode" locator="SERVICE"&amp;gt;&amp;lt;ExceptionText&amp;gt;Invalid service name given in the SERVICE parameter.&amp;lt;/ExceptionText&amp;gt;&amp;lt;/Exception&amp;gt;&amp;lt;/ExceptionReport&amp;gt;&lt;/p&gt;
+
+
+&lt;/blockquote&gt;
+
+	&lt;p&gt;I get the answer I expected if I send the request directly to geonetwork (&lt;a class="external" href="http://localhost:8080/geonetwork/srv/en/csw?service=CSW&amp;#38;request=GetCapabilities"&gt;http://localhost:8080/geonetwork/srv/en/csw?service=CSW&amp;#38;request=GetCapabilities&lt;/a&gt;)&lt;br /&gt;and the proxy works as described in the Proxy configuration entry in the Dokumentation, so I suppose there must be some communication problem between geonetwork and the proxy.&lt;/p&gt;
+
+
+	&lt;p&gt;I also get an error in the proxy log:&lt;/p&gt;
+
+
+&lt;blockquote&gt;
+
+	&lt;p&gt;27 Nov 2015 10:04:46,008 DEBUG SQL:104 - select sdivirtual0_.id as id1_58_, sdivirtual0_.access as access2_58_, sdivirtual0_.alias as alias3_58_, sdivirtual0_.asset_id as asset_id4_58_, sdivirtual0_.checked_out as checked_5_58_, sdivirtual0_.checked_out_time as checked_6_58_, sdivirtual0_.created as created7_58_, sdivirtual0_.created_by as created_8_58_, sdivirtual0_.guid as guid9_58_, sdivirtual0_.harvester as harvest10_58_, sdivirtual0_.identifiersearchattribute as identif11_58_, sdivirtual0_.logpath as logpath12_58_, sdivirtual0_.maximumrecords as maximum13_58_, sdivirtual0_.modified as modifie14_58_, sdivirtual0_.modified_by as modifie15_58_, sdivirtual0_.name as name16_58_, sdivirtual0_.ordering as orderin17_58_, sdivirtual0_.params as params18_58_, sdivirtual0_.reflectedmetadata as reflect19_58_, sdivirtual0_.reflectedurl as reflect20_58_, sdivirtual0_.exceptionlevel_id as excepti24_58_, sdivirtual0_.loglevel_id as logleve25_58_, sdivirtual0_.logroll_id as logroll26_58_, sdivirtual0_.proxytype_id as proxyty27_58_, sdivirtual0_.serviceconnector_id as service28_58_, sdivirtual0_.servicescope_id as service29_58_, sdivirtual0_.state as state21_58_, sdivirtual0_.url as url22_58_, sdivirtual0_.xsltfilename as xsltfil23_58_ from asagr_sdi_virtualservice sdivirtual0_ where sdivirtual0_.State = 1 and sdivirtual0_.alias=?&lt;br /&gt;27 Nov 2015 10:04:46,008 DEBUG SQL:104 - select sdivirtual0_.id as id1_58_, sdivirtual0_.access as access2_58_, sdivirtual0_.alias as alias3_58_, sdivirtual0_.asset_id as asset_id4_58_, sdivirtual0_.checked_out as checked_5_58_, sdivirtual0_.checked_out_time as checked_6_58_, sdivirtual0_.created as created7_58_, sdivirtual0_.created_by as created_8_58_, sdivirtual0_.guid as guid9_58_, sdivirtual0_.harvester as harvest10_58_, sdivirtual0_.identifiersearchattribute as identif11_58_, sdivirtual0_.logpath as logpath12_58_, sdivirtual0_.maximumrecords as maximum13_58_, sdivirtual0_.modified as modifie14_58_, sdivirtual0_.modified_by as modifie15_58_, sdivirtual0_.name as name16_58_, sdivirtual0_.ordering as orderin17_58_, sdivirtual0_.params as params18_58_, sdivirtual0_.reflectedmetadata as reflect19_58_, sdivirtual0_.reflectedurl as reflect20_58_, sdivirtual0_.exceptionlevel_id as excepti24_58_, sdivirtual0_.loglevel_id as logleve25_58_, sdivirtual0_.logroll_id as logroll26_58_, sdivirtual0_.proxytype_id as proxyty27_58_, sdivirtual0_.serviceconnector_id as service28_58_, sdivirtual0_.servicescope_id as service29_58_, sdivirtual0_.state as state21_58_, sdivirtual0_.url as url22_58_, sdivirtual0_.xsltfilename as xsltfil23_58_ from asagr_sdi_virtualservice sdivirtual0_ where sdivirtual0_.State = 1 and sdivirtual0_.alias=?&lt;br /&gt;27 Nov 2015 10:04:46,105 ERROR OgcProxyServlet:184 - Error occurred during geonetwork service initialization : service does not exist.&lt;br /&gt;27 Nov 2015 10:04:46,111 ERROR OgcProxyServlet:399 - OgcProxyServlet sends exception&lt;/p&gt;
+
+
+&lt;/blockquote&gt;
+
+	&lt;p&gt;I added some screenshots of my configuration.&lt;/p&gt;
+
+
+	&lt;p&gt;Thanks for your help!&lt;br /&gt;Georg&lt;/p&gt;    </content>
+  </entry>
+  <entry>
+    <title>Installation: RE: problem front-end catalog display after install (among others)</title>
+    <link rel="alternate" href="http://forge.easysdi.org/boards/34/topics/653?r=671#message-671"/>
+    <id>http://forge.easysdi.org/boards/34/topics/653?r=671#message-671</id>
+    <updated>2015-09-10T09:49:44Z</updated>
+    <author>
+      <name>Kazmierski Mathieu</name>
+      <email>mathieu.kazmierski@crige-paca.org</email>
+    </author>
+    <content type="html">
+&lt;p&gt;Hi,&lt;/p&gt;
+
+
+	&lt;p&gt;I don't remember accurately, but I reckon I did copy an URL from your website at some point to install it...if it helps.&lt;/p&gt;
+
+
+	&lt;p&gt;As I told to Thomas, I'll get back to my test installation in the very next weeks.&lt;br /&gt;Plus, I'll share with you my install process from the start in a doc or smg.&lt;/p&gt;
+
+
+	&lt;p&gt;Best regards,&lt;br /&gt;Mathieu&lt;/p&gt;    </content>
+  </entry>
+  <entry>
+    <title>Installation: RE: problem front-end catalog display after install (among others)</title>
+    <link rel="alternate" href="http://forge.easysdi.org/boards/34/topics/653?r=670#message-670"/>
+    <id>http://forge.easysdi.org/boards/34/topics/653?r=670#message-670</id>
+    <updated>2015-09-10T08:14:32Z</updated>
+    <author>
+      <name>Blatti Yves</name>
+    </author>
+    <content type="html">
+&lt;p&gt;Hi Mathieu,&lt;/p&gt;
+
+
+	&lt;p&gt;I was having a look at your past issues (missing configurations etc...).&lt;/p&gt;
+
+
+My question is: How did you install easySDI on Joomla ? 
+	&lt;ul&gt;
+	&lt;li&gt;By using the "upload" feature ?&lt;/li&gt;
+		&lt;li&gt;Local folder install ?&lt;/li&gt;
+		&lt;li&gt;Web URL install ?&lt;/li&gt;
+		&lt;li&gt;By "discovery" having unzipped it before ?&lt;/li&gt;
+		&lt;li&gt;Or... any other way ?&lt;/li&gt;
+	&lt;/ul&gt;
+
+
+	&lt;p&gt;The reason is is by using the default upload mechanism we couldn't reproduce your problems.&lt;/p&gt;
+
+
+	&lt;p&gt;Thanks for you reply !&lt;/p&gt;    </content>
+  </entry>
+  <entry>
+    <title>Installation: RE: problem front-end catalog display after install (among others)</title>
+    <link rel="alternate" href="http://forge.easysdi.org/boards/34/topics/653?r=661#message-661"/>
+    <id>http://forge.easysdi.org/boards/34/topics/653?r=661#message-661</id>
+    <updated>2015-07-28T14:59:36Z</updated>
+    <author>
+      <name>Portier Thomas</name>
+      <email>portier@datakode.fr</email>
+    </author>
+    <content type="html">
+&lt;p&gt;Ok, to edit resources, your joomla account must be associated to an EasySDI contact and an organisation. This is in this EasySDI contact that you fix user rules.&lt;/p&gt;
+
+
+	&lt;p&gt;So you have to go to Component -&gt; EasySDI -&gt; Organisation -&gt; create your organisation&lt;/p&gt;
+
+
+	&lt;p&gt;Then Component -&gt; EasySDI -&gt; Contact -&gt; create your EasySDI contact from your Joomla account and give rules to this user&lt;/p&gt;
+
+
+	&lt;p&gt;You'll be able to edit some resources.&lt;/p&gt;
+
+
+	&lt;p&gt;For the harvesting, now that you configured your virtual service, you have to harvest it from geonetwork. Did you create a new virtual service or updated the one you use for the catalog?&lt;/p&gt;    </content>
+  </entry>
+  <entry>
+    <title>Installation: RE: problem front-end catalog display after install (among others)</title>
+    <link rel="alternate" href="http://forge.easysdi.org/boards/34/topics/653?r=660#message-660"/>
+    <id>http://forge.easysdi.org/boards/34/topics/653?r=660#message-660</id>
+    <updated>2015-07-28T13:44:09Z</updated>
+    <author>
+      <name>Kazmierski Mathieu</name>
+      <email>mathieu.kazmierski@crige-paca.org</email>
+    </author>
+    <content type="html">
+&lt;p&gt;Hi,&lt;/p&gt;
+
+
+	&lt;p&gt;OK, first, I've tried to add a Resource menu on my website, but it seems that I can't do anything as super user. The interface throws me a "You are not authorised to view this resource." error. I checked the rights on this module ; I'm supposed to have access to it as a super user, so I don't get the problem. Sorry, it's probably because I'm not really used to Joomla CMS.&lt;/p&gt;
+
+
+	&lt;p&gt;About your other point, I'm not really sure of the configuration I set up.&lt;br /&gt;I've created a physical service (see physical_service.png)&lt;br /&gt;Then I've set up a virtual service (see virtual_service.png)...In which, the "harvester" option is checked and can't be unchecked. Is that normal?&lt;/p&gt;
+
+
+	&lt;p&gt;Best regards,&lt;br /&gt;mathieu&lt;/p&gt;    </content>
+  </entry>
+  <entry>
+    <title>Installation: RE: problem front-end catalog display after install (among others)</title>
+    <link rel="alternate" href="http://forge.easysdi.org/boards/34/topics/653?r=659#message-659"/>
+    <id>http://forge.easysdi.org/boards/34/topics/653?r=659#message-659</id>
+    <updated>2015-07-27T15:15:01Z</updated>
+    <author>
+      <name>Portier Thomas</name>
+      <email>portier@datakode.fr</email>
+    </author>
+    <content type="html">
+&lt;p&gt;You have to harvest and edit your metadata in EasySDI, not in Geonetwork. EasySDI adds some topics in the metadata in order to manage rights and metadata status. (cf metadata_EasySDI.png)&lt;/p&gt;
+
+
+	&lt;p&gt;To edit resources and metadata, you have to create a new menu element in joomla : EasySDI CORE -&gt; Resources. This will let you create resources, metadata and other stuff as diffusion paramters.&lt;/p&gt;
+
+
+	&lt;p&gt;To harvest metadata, you have to configure a new CSW virtual service for the service you want to harvest and check "Harvesting". This will be this virtual service that you have to harvest with your geonetwork. The proxy adds some extra content to the metadata during the harvesting.&lt;/p&gt;
+
+
+	&lt;p&gt;So it was logical that the result returns nothing.&lt;/p&gt;    </content>
+  </entry>
+  <entry>
+    <title>Installation: RE: problem front-end catalog display after install (among others)</title>
+    <link rel="alternate" href="http://forge.easysdi.org/boards/34/topics/653?r=658#message-658"/>
+    <id>http://forge.easysdi.org/boards/34/topics/653?r=658#message-658</id>
+    <updated>2015-07-27T14:19:46Z</updated>
+    <author>
+      <name>Kazmierski Mathieu</name>
+      <email>mathieu.kazmierski@crige-paca.org</email>
+    </author>
+    <content type="html">
+&lt;p&gt;Hi,&lt;/p&gt;
+
+
+	&lt;p&gt;OK, so, on Yves' advices, I've succeeded in showing the search form (see ihm_joomla_catalog.png).&lt;br /&gt;Even if I experienced some error in joomla administration while I was trying to publish/unpublish fields (see error.png)&lt;/p&gt;
+
+
+	&lt;p&gt;Still the search action ends in no results. :-(&lt;/p&gt;
+
+
+	&lt;p&gt;Thomas, what panel are you refering to? The geonetwork panel? In this case, yes, I've harvested some metadata and created/validated/published a "test metadata" as well (see geonetwork_cat.png)...&lt;/p&gt;
+
+
+	&lt;p&gt;I add that the geonetwork log highlights some odd lines about "SAXParser Exception", even when I try to send a request through the search button.Perhaps it's just because of empty fields when sending the form, but still...intriguing! :-)&lt;/p&gt;
+
+
+	&lt;p&gt;Thanks,&lt;br /&gt;Mathieu&lt;/p&gt;    </content>
+  </entry>
+</feed>

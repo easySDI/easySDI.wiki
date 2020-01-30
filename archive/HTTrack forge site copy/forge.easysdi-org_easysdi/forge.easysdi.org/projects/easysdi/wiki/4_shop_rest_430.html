@@ -1,0 +1,1088 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<!-- Mirrored from forge.easysdi.org/projects/easysdi/wiki/4_shop_rest_430 by HTTrack Website Copier/3.x [XR&CO'2014], Wed, 29 Jan 2020 11:24:04 GMT -->
+<!-- Added by HTTrack --><meta http-equiv="content-type" content="text/html;charset=utf-8" /><!-- /Added by HTTrack -->
+<head>
+<meta charset="utf-8" />
+<title>4 shop rest 430 - easySDI - easySDI Forge</title>
+<meta name="description" content="Redmine" />
+<meta name="keywords" content="issue,bug,tracker" />
+<meta content="authenticity_token" name="csrf-param" />
+<meta content="KSbySdagXxOr/RIWnDaa7ws08VWjS/k1zNEJmufwces=" name="csrf-token" />
+<link rel='shortcut icon' href='https://forge.easysdi.org/favicon.ico?1413918776' />
+<link href="../../../stylesheets/jquery/jquery-ui-1.9.28dfc.css?1413918776" media="all" rel="stylesheet" type="text/css" />
+<link href="../../../themes/easysdi/stylesheets/applicationa60a.css?1406896293" media="all" rel="stylesheet" type="text/css" />
+
+<script src="../../../javascripts/jquery-1.8.3-ui-1.9.2-ujs-2.0.38dfc.js?1413918776" type="text/javascript"></script>
+<script src="../../../javascripts/application8dfc.js?1413918776" type="text/javascript"></script>
+<script type="text/javascript">
+//<![CDATA[
+$(window).load(function(){ warnLeavingUnsaved('Cette page contient du texte non sauvegardé qui sera perdu si vous quittez la page.'); });
+//]]>
+</script>
+
+
+<!-- page specific tags -->
+</head>
+<body class="theme-Easysdi project-easysdi controller-wiki action-show">
+<div id="wrapper">
+<div id="wrapper2">
+<div id="wrapper3">
+<div id="top-menu">
+    <div id="account">
+        <ul><li><a href="https://forge.easysdi.org/login" class="login">Connexion</a></li></ul>    </div>
+    
+    <ul><li><a href="https://forge.easysdi.org/" class="home">Accueil</a></li>
+<li><a href="https://forge.easysdi.org/projects" class="projects">Projets</a></li>
+<li><a href="http://www.redmine.org/guide" class="help">Aide</a></li></ul></div>
+
+<div id="header">
+    <div id="quick-search">
+        <form accept-charset="UTF-8" action="https://forge.easysdi.org/projects/easysdi/search" method="get"><div style="margin:0;padding:0;display:inline"><input name="utf8" type="hidden" value="&#x2713;" /></div>
+        <input name="wiki_pages" type="hidden" value="1" />
+        <label for='q'>
+          <a href="../search.html" accesskey="4">Recherche</a>:
+        </label>
+        <input accesskey="f" class="small" id="q" name="q" size="20" type="text" />
+</form>        
+    </div>
+
+    <h1>easySDI</h1>
+
+    <div id="main-menu">
+        <ul><li><a href="../../easysdi.html" class="overview">Aperçu</a></li>
+<li><a href="https://forge.easysdi.org/projects/easysdi/activity" class="activity">Activité</a></li>
+<li><a href="../roadmap.html" class="roadmap">Roadmap</a></li>
+<li><a href="https://forge.easysdi.org/projects/easysdi/issues" class="issues">Demandes</a></li>
+<li><a href="../news.html" class="news">Annonces</a></li>
+<li><a href="Documentation.html" class="wiki selected">Wiki</a></li>
+<li><a href="../boards.html" class="boards">Forums</a></li>
+<li><a href="../files.html" class="files">Fichiers</a></li>
+<li><a href="https://forge.easysdi.org/projects/easysdi/repository" class="repository">Dépôt</a></li></ul>
+    </div>
+</div>
+
+<div id="main" class="">
+    <div id="sidebar">
+          
+<h3>Wiki</h3>
+<ul>
+  <li><a href="Documentation.html">Page de démarrage</a></li>
+  <li><a href="index.html">Index par titre</a></li>
+  <li><a href="date_index.html">Index par date</a></li>
+</ul>
+
+
+        
+    </div>
+
+    <div id="content">
+        
+        <div class="contextual">
+  
+  
+  
+  
+  
+  
+
+</div>
+
+<p class="breadcrumb"><a href="Documentation.html">Documentation</a> » <a href="4.html">4</a> » <a href="4_shop_rest.html">4 shop rest</a> » </p>
+
+
+<div class="wiki wiki-page">
+  <a name="Shop-REST-Service-Documentation-version-430-443"></a>
+<h1 >Shop REST Service Documentation - version 4.3.0-4.4.3<a href="#Shop-REST-Service-Documentation-version-430-443" class="wiki-anchor">&para;</a></h1>
+
+
+	<p><a href="4_shop_rest.html" class="wiki-page">Access current version of this documentation</a></p>
+
+
+	<a name="Preamble"></a>
+<h2 >Preamble<a href="#Preamble" class="wiki-anchor">&para;</a></h2>
+
+
+The Shop REST Service is available since easySDI v4.3.0 ; it integrates pricing data (since the pricing is on).<br />The service exposes two methods:
+	<ul>
+	<li>getOrders</li>
+		<li>setProduct</li>
+	</ul>
+
+
+	<p>This methods are only availlable thru POST method in "multipart/form-data" when inputs are given.<br />The getOrders, if called without any parameter, can be accessed thru GET method.</p>
+
+
+	<a name="Authentication"></a>
+<h2 >Authentication<a href="#Authentication" class="wiki-anchor">&para;</a></h2>
+
+
+	<p>The authentication is done via the HTTP Basic Authentication header.</p>
+
+
+	<a name="HTTP-methods"></a>
+<h2 >HTTP methods<a href="#HTTP-methods" class="wiki-anchor">&para;</a></h2>
+
+
+	<p><code>getOrders</code> without restrictions (all new products/diffusions) can be called by GET or POST method.</p>
+
+
+	<p><code>getOrders</code> with parameters and <code>setProduct</code> have to use POST method.</p>
+
+
+	<p>When using POST, the data has to be sent using <code>Content-Type: application/x-www-form-urlencoded</code></p>
+
+
+Fields are:
+	<ul>
+	<li>"xml" for all XML inputs (optionnal for getOrders, mandatory for setProduct)</li>
+		<li>"file" for binary data file (not used for getOrders, mandatory for setProduct using local storage)</li>
+	</ul>
+
+
+	<a name="Method-getOrders"></a>
+<h2 >Method getOrders<a href="#Method-getOrders" class="wiki-anchor">&para;</a></h2>
+
+
+	<p>URL: /index.php?option=com_easysdi_shop&#38;task=extract.getOrders</p>
+
+
+The getOrders method is designed to perform three kind of search:
+	<ul>
+	<li>unrestricted search (default)</li>
+		<li>search restricted by product's guids</li>
+		<li>search restricted by product's ids</li>
+	</ul>
+
+
+	<p>For each kind of search, a restriction by product's state can be added (default to state 'SENT').</p>
+
+
+	<a name="Inputs"></a>
+<h3 >Inputs<a href="#Inputs" class="wiki-anchor">&para;</a></h3>
+
+
+	<p style="padding-left:1em;"><strong>XSD</strong><br />The 'xml' input is <strong>optional</strong> ; then, search is unrestricted.<br />If present, it must validate the xsd : <a class="external" href="http://www.easysdi.org/2011/sdi/getordersparameters.xsd">http://www.easysdi.org/2011/sdi/getordersparameters.xsd</a><br />Thus, parameters are:
+	<ul>
+	<li>unrestricted search:
+	<ul>
+	<li><strong>states</strong>: an array of states ids - optionnal</li>
+	</ul></li>
+	</ul></p>
+
+
+	<ul>
+	<li>search restricted by guids:
+	<ul>
+	<li><strong>states</strong>: an array of states ids - optionnal</li>
+		<li><strong>guids</strong>: an array of product's guids - mandatory</li>
+	</ul></li>
+	</ul>
+
+
+	<ul>
+	<li>search restricted by ids:
+	<ul>
+	<li><strong>states</strong>: an array of states ids - optionnal</li>
+		<li><strong>ids</strong>: an array of product's ids - mandatory</li>
+	</ul></li>
+	</ul>
+
+
+	<p style="padding-left:1em;"><strong>Sample</strong></p>
+
+
+	<p style="padding-left:1em;"><a class="collapsible collapsed" href="#" id="collapse-c5022a8f-show" onclick="$(&#x27;#collapse-c5022a8f-show, #collapse-c5022a8f-hide&#x27;).toggle(); $(&#x27;#collapse-c5022a8f&#x27;).fadeToggle(150);; return false;">Display the xml sample</a><a class="collapsible" href="#" id="collapse-c5022a8f-hide" onclick="$(&#x27;#collapse-c5022a8f-show, #collapse-c5022a8f-hide&#x27;).toggle(); $(&#x27;#collapse-c5022a8f&#x27;).fadeToggle(150);; return false;" style="display:none;">Display the xml sample</a><div class="collapsed-text" id="collapse-c5022a8f" style="display:none;"><pre><code class="XML syntaxhl"><span class="CodeRay"><span class="comment">&lt;!-- getOrders without parameters : the 'xml' input is optionnal --&gt;</span>
+<span class="preprocessor">&lt;?xml version=&quot;1.0&quot;?&gt;</span>
+<span class="tag">&lt;sdi:parameters</span> <span class="attribute-name">xmlns:sdi</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">http://www.easysdi.org/2011/sdi</span><span class="delimiter">&quot;</span></span> 
+            <span class="attribute-name">xmlns:xsi</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">http://www.w3.org/2001/XMLSchema-instance</span><span class="delimiter">&quot;</span></span> 
+            <span class="attribute-name">xsi:schemaLocation</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">http://www.easysdi.org/2011/sdi/getordersparameters.xsd</span><span class="delimiter">&quot;</span></span> 
+            <span class="attribute-name">xsi:type</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">sdi:getOrders</span><span class="delimiter">&quot;</span></span><span class="tag">&gt;</span>
+<span class="tag">&lt;/sdi:parameters&gt;</span>
+
+<span class="comment">&lt;!-- getOrders with parameter states --&gt;</span>
+<span class="preprocessor">&lt;?xml version=&quot;1.0&quot;?&gt;</span>
+<span class="tag">&lt;sdi:parameters</span> <span class="attribute-name">xmlns:sdi</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">http://www.easysdi.org/2011/sdi</span><span class="delimiter">&quot;</span></span> 
+            <span class="attribute-name">xmlns:xsi</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">http://www.w3.org/2001/XMLSchema-instance</span><span class="delimiter">&quot;</span></span> 
+            <span class="attribute-name">xsi:schemaLocation</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">http://www.easysdi.org/2011/sdi/getordersparameters.xsd</span><span class="delimiter">&quot;</span></span> 
+            <span class="attribute-name">xsi:type</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">sdi:getOrders</span><span class="delimiter">&quot;</span></span><span class="tag">&gt;</span>
+
+    <span class="tag">&lt;sdi:states&gt;</span>
+        <span class="tag">&lt;sdi:state&gt;</span>2<span class="tag">&lt;/sdi:state&gt;</span>
+        <span class="tag">&lt;sdi:state&gt;</span>3<span class="tag">&lt;/sdi:state&gt;</span>
+    <span class="tag">&lt;/sdi:states&gt;</span>
+
+<span class="tag">&lt;/sdi:parameters&gt;</span>
+
+<span class="comment">&lt;!-- getOrdersByGuids without parameters : should result in exception --&gt;</span>
+<span class="preprocessor">&lt;?xml version=&quot;1.0&quot;?&gt;</span>
+<span class="tag">&lt;sdi:parameters</span> <span class="attribute-name">xmlns:sdi</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">http://www.easysdi.org/2011/sdi</span><span class="delimiter">&quot;</span></span> 
+            <span class="attribute-name">xmlns:xsi</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">http://www.w3.org/2001/XMLSchema-instance</span><span class="delimiter">&quot;</span></span> 
+            <span class="attribute-name">xsi:schemaLocation</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">http://www.easysdi.org/2011/sdi/getordersparameters.xsd</span><span class="delimiter">&quot;</span></span> 
+            <span class="attribute-name">xsi:type</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">sdi:getOrdersByGuids</span><span class="delimiter">&quot;</span></span><span class="tag">&gt;</span>
+<span class="tag">&lt;/sdi:parameters&gt;</span>
+
+<span class="comment">&lt;!-- getOrdersByGuids with parameter states : should result in exception --&gt;</span>
+<span class="preprocessor">&lt;?xml version=&quot;1.0&quot;?&gt;</span>
+<span class="tag">&lt;sdi:parameters</span> <span class="attribute-name">xmlns:sdi</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">http://www.easysdi.org/2011/sdi</span><span class="delimiter">&quot;</span></span> 
+            <span class="attribute-name">xmlns:xsi</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">http://www.w3.org/2001/XMLSchema-instance</span><span class="delimiter">&quot;</span></span> 
+            <span class="attribute-name">xsi:schemaLocation</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">http://www.easysdi.org/2011/sdi/getordersparameters.xsd</span><span class="delimiter">&quot;</span></span> 
+            <span class="attribute-name">xsi:type</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">sdi:getOrdersByGuids</span><span class="delimiter">&quot;</span></span><span class="tag">&gt;</span>
+
+    <span class="tag">&lt;sdi:states&gt;</span>
+        <span class="tag">&lt;sdi:state&gt;</span>2<span class="tag">&lt;/sdi:state&gt;</span>
+        <span class="tag">&lt;sdi:state&gt;</span>3<span class="tag">&lt;/sdi:state&gt;</span>
+    <span class="tag">&lt;/sdi:states&gt;</span>
+
+<span class="tag">&lt;/sdi:parameters&gt;</span>
+
+<span class="comment">&lt;!-- getOrdersByGuids with parameter guids --&gt;</span>
+<span class="preprocessor">&lt;?xml version=&quot;1.0&quot;?&gt;</span>
+<span class="tag">&lt;sdi:parameters</span> <span class="attribute-name">xmlns:sdi</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">http://www.easysdi.org/2011/sdi</span><span class="delimiter">&quot;</span></span> 
+            <span class="attribute-name">xmlns:xsi</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">http://www.w3.org/2001/XMLSchema-instance</span><span class="delimiter">&quot;</span></span> 
+            <span class="attribute-name">xsi:schemaLocation</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">http://www.easysdi.org/2011/sdi/getordersparameters.xsd</span><span class="delimiter">&quot;</span></span> 
+            <span class="attribute-name">xsi:type</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">sdi:getOrdersByGuids</span><span class="delimiter">&quot;</span></span><span class="tag">&gt;</span>
+
+    <span class="tag">&lt;sdi:guids&gt;</span>
+        <span class="tag">&lt;sdi:guid&gt;</span>f655e481-39d1-3224-1db5-665c402b2869<span class="tag">&lt;/sdi:guid&gt;</span>
+        <span class="tag">&lt;sdi:guid&gt;</span>d8d903d2-8117-89c4-bd9d-6c00e137ba44<span class="tag">&lt;/sdi:guid&gt;</span>
+    <span class="tag">&lt;/sdi:guids&gt;</span>
+
+<span class="tag">&lt;/sdi:parameters&gt;</span>
+
+<span class="comment">&lt;!-- getOrdersByGuids with parameters guids and states --&gt;</span>
+<span class="preprocessor">&lt;?xml version=&quot;1.0&quot;?&gt;</span>
+<span class="tag">&lt;sdi:parameters</span> <span class="attribute-name">xmlns:sdi</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">http://www.easysdi.org/2011/sdi</span><span class="delimiter">&quot;</span></span> 
+            <span class="attribute-name">xmlns:xsi</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">http://www.w3.org/2001/XMLSchema-instance</span><span class="delimiter">&quot;</span></span> 
+            <span class="attribute-name">xsi:schemaLocation</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">http://www.easysdi.org/2011/sdi/getordersparameters.xsd</span><span class="delimiter">&quot;</span></span> 
+            <span class="attribute-name">xsi:type</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">sdi:getOrdersByGuids</span><span class="delimiter">&quot;</span></span><span class="tag">&gt;</span>
+
+    <span class="tag">&lt;sdi:states&gt;</span>
+        <span class="tag">&lt;sdi:state&gt;</span>2<span class="tag">&lt;/sdi:state&gt;</span>
+        <span class="tag">&lt;sdi:state&gt;</span>3<span class="tag">&lt;/sdi:state&gt;</span>
+    <span class="tag">&lt;/sdi:states&gt;</span>
+    <span class="tag">&lt;sdi:guids&gt;</span>
+        <span class="tag">&lt;sdi:guid&gt;</span>f655e481-39d1-3224-1db5-665c402b2869<span class="tag">&lt;/sdi:guid&gt;</span>
+        <span class="tag">&lt;sdi:guid&gt;</span>d8d903d2-8117-89c4-bd9d-6c00e137ba44<span class="tag">&lt;/sdi:guid&gt;</span>
+    <span class="tag">&lt;/sdi:guids&gt;</span>
+
+<span class="tag">&lt;/sdi:parameters&gt;</span>
+
+<span class="comment">&lt;!-- getOrdersByIds without parameters : should result in exception --&gt;</span>
+<span class="preprocessor">&lt;?xml version=&quot;1.0&quot;?&gt;</span>
+<span class="tag">&lt;sdi:parameters</span> <span class="attribute-name">xmlns:sdi</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">http://www.easysdi.org/2011/sdi</span><span class="delimiter">&quot;</span></span> 
+            <span class="attribute-name">xmlns:xsi</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">http://www.w3.org/2001/XMLSchema-instance</span><span class="delimiter">&quot;</span></span> 
+            <span class="attribute-name">xsi:schemaLocation</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">http://www.easysdi.org/2011/sdi/getordersparameters.xsd</span><span class="delimiter">&quot;</span></span> 
+            <span class="attribute-name">xsi:type</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">sdi:getOrdersByIds</span><span class="delimiter">&quot;</span></span><span class="tag">&gt;</span>
+<span class="tag">&lt;/sdi:parameters&gt;</span>
+
+<span class="comment">&lt;!-- getOrdersByIds with parameter states : should result in exception --&gt;</span>
+<span class="preprocessor">&lt;?xml version=&quot;1.0&quot;?&gt;</span>
+<span class="tag">&lt;sdi:parameters</span> <span class="attribute-name">xmlns:sdi</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">http://www.easysdi.org/2011/sdi</span><span class="delimiter">&quot;</span></span> 
+            <span class="attribute-name">xmlns:xsi</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">http://www.w3.org/2001/XMLSchema-instance</span><span class="delimiter">&quot;</span></span> 
+            <span class="attribute-name">xsi:schemaLocation</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">http://www.easysdi.org/2011/sdi/getordersparameters.xsd</span><span class="delimiter">&quot;</span></span> 
+            <span class="attribute-name">xsi:type</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">sdi:getOrdersByIds</span><span class="delimiter">&quot;</span></span><span class="tag">&gt;</span>
+
+    <span class="tag">&lt;sdi:states&gt;</span>
+        <span class="tag">&lt;sdi:state&gt;</span>2<span class="tag">&lt;/sdi:state&gt;</span>
+        <span class="tag">&lt;sdi:state&gt;</span>3<span class="tag">&lt;/sdi:state&gt;</span>
+    <span class="tag">&lt;/sdi:states&gt;</span>
+
+<span class="tag">&lt;/sdi:parameters&gt;</span>
+
+<span class="comment">&lt;!-- getOrdersByIds with parameter ids --&gt;</span>
+<span class="preprocessor">&lt;?xml version=&quot;1.0&quot;?&gt;</span>
+<span class="tag">&lt;sdi:parameters</span> <span class="attribute-name">xmlns:sdi</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">http://www.easysdi.org/2011/sdi</span><span class="delimiter">&quot;</span></span> 
+            <span class="attribute-name">xmlns:xsi</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">http://www.w3.org/2001/XMLSchema-instance</span><span class="delimiter">&quot;</span></span> 
+            <span class="attribute-name">xsi:schemaLocation</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">http://www.easysdi.org/2011/sdi/getordersparameters.xsd</span><span class="delimiter">&quot;</span></span> 
+            <span class="attribute-name">xsi:type</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">sdi:getOrdersByIds</span><span class="delimiter">&quot;</span></span><span class="tag">&gt;</span>
+
+    <span class="tag">&lt;sdi:ids&gt;</span>
+        <span class="tag">&lt;sdi:id&gt;</span>73<span class="tag">&lt;/sdi:id&gt;</span>
+        <span class="tag">&lt;sdi:id&gt;</span>74<span class="tag">&lt;/sdi:id&gt;</span>
+    <span class="tag">&lt;/sdi:ids&gt;</span>
+
+<span class="tag">&lt;/sdi:parameters&gt;</span>
+
+<span class="comment">&lt;!-- getOrdersByIds with parameters ids and states --&gt;</span>
+<span class="preprocessor">&lt;?xml version=&quot;1.0&quot;?&gt;</span>
+<span class="tag">&lt;sdi:parameters</span> <span class="attribute-name">xmlns:sdi</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">http://www.easysdi.org/2011/sdi</span><span class="delimiter">&quot;</span></span> 
+            <span class="attribute-name">xmlns:xsi</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">http://www.w3.org/2001/XMLSchema-instance</span><span class="delimiter">&quot;</span></span> 
+            <span class="attribute-name">xsi:schemaLocation</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">http://www.easysdi.org/2011/sdi/getordersparameters.xsd</span><span class="delimiter">&quot;</span></span> 
+            <span class="attribute-name">xsi:type</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">sdi:getOrdersByIds</span><span class="delimiter">&quot;</span></span><span class="tag">&gt;</span>
+
+    <span class="tag">&lt;sdi:states&gt;</span>
+        <span class="tag">&lt;sdi:state&gt;</span>2<span class="tag">&lt;/sdi:state&gt;</span>
+        <span class="tag">&lt;sdi:state&gt;</span>3<span class="tag">&lt;/sdi:state&gt;</span>
+    <span class="tag">&lt;/sdi:states&gt;</span>
+    <span class="tag">&lt;sdi:ids&gt;</span>
+        <span class="tag">&lt;sdi:id&gt;</span>73<span class="tag">&lt;/sdi:id&gt;</span>
+        <span class="tag">&lt;sdi:id&gt;</span>74<span class="tag">&lt;/sdi:id&gt;</span>
+    <span class="tag">&lt;/sdi:ids&gt;</span>
+
+<span class="tag">&lt;/sdi:parameters&gt;</span>
+</span></code></pre></div></p>
+
+
+	<a name="Outputs"></a>
+<h3 >Outputs<a href="#Outputs" class="wiki-anchor">&para;</a></h3>
+
+
+	<p style="padding-left:1em;"><strong>XSD</strong><br />The getOrders output validate the xsd: <a class="external" href="http://www.easysdi.org/2011/sdi/getorders.xsd">http://www.easysdi.org/2011/sdi/getorders.xsd</a></p>
+
+
+	<p style="padding-left:1em;"><strong>Sample</strong><br />The following sample is a resultset of two orders : the first one without pricing data, the second with.</p>
+
+
+	<p style="padding-left:1em;"><a class="collapsible collapsed" href="#" id="collapse-a1708959-show" onclick="$(&#x27;#collapse-a1708959-show, #collapse-a1708959-hide&#x27;).toggle(); $(&#x27;#collapse-a1708959&#x27;).fadeToggle(150);; return false;">Display the xml sample</a><a class="collapsible" href="#" id="collapse-a1708959-hide" onclick="$(&#x27;#collapse-a1708959-show, #collapse-a1708959-hide&#x27;).toggle(); $(&#x27;#collapse-a1708959&#x27;).fadeToggle(150);; return false;" style="display:none;">Display the xml sample</a><div class="collapsed-text" id="collapse-a1708959" style="display:none;"><pre><code class="XML syntaxhl"><span class="CodeRay"><span class="preprocessor">&lt;?xml version=&quot;1.0&quot; encoding=&quot;utf-8&quot;?&gt;</span>
+<span class="tag">&lt;sdi:orders</span> 
+    <span class="attribute-name">xmlns:sdi</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">http://www.easysdi.org/2011/sdi</span><span class="delimiter">&quot;</span></span> 
+    <span class="attribute-name">xmlns:xsi</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">http://www.w3.org/2001/XMLSchema-instance</span><span class="delimiter">&quot;</span></span> <span class="attribute-name">xsi:schemaLocation</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">http://www.easysdi.org/2011/sdi/getorders.xsd</span><span class="delimiter">&quot;</span></span><span class="tag">&gt;</span>
+    <span class="tag">&lt;sdi:platform</span> <span class="attribute-name">name</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">easySDI</span><span class="delimiter">&quot;</span></span> <span class="attribute-name">version</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">4.3.0</span><span class="delimiter">&quot;</span></span> <span class="attribute-name">serviceversion</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">4.0</span><span class="delimiter">&quot;</span></span><span class="tag">/&gt;</span>
+    <span class="tag">&lt;sdi:order</span> <span class="attribute-name">id</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">72</span><span class="delimiter">&quot;</span></span> <span class="attribute-name">type</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">order</span><span class="delimiter">&quot;</span></span> <span class="attribute-name">guid</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">e228fcc0-ff76-8a14-f5f5-bfc2a231c3b4</span><span class="delimiter">&quot;</span></span> <span class="attribute-name">datetimesent</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">2015-02-23T16:50:38</span><span class="delimiter">&quot;</span></span><span class="tag">&gt;</span>
+        <span class="tag">&lt;sdi:name&gt;</span>order name<span class="tag">&lt;/sdi:name&gt;</span>
+        <span class="tag">&lt;sdi:client</span> <span class="attribute-name">id</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">1</span><span class="delimiter">&quot;</span></span> <span class="attribute-name">guid</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">069bbff8-00fb-51b4-6104-d8c375d3201c</span><span class="delimiter">&quot;</span></span><span class="tag">&gt;</span>
+            <span class="tag">&lt;sdi:name&gt;</span><span class="tag">&lt;/sdi:name&gt;</span>
+            <span class="tag">&lt;sdi:contact&gt;</span>
+                <span class="tag">&lt;sdi:address&gt;</span>
+                    <span class="tag">&lt;sdi:organismacronym&gt;</span><span class="tag">&lt;/sdi:organismacronym&gt;</span>
+                    <span class="tag">&lt;sdi:organismname&gt;</span><span class="tag">&lt;/sdi:organismname&gt;</span>
+                    <span class="tag">&lt;sdi:agentfirstname&gt;</span><span class="tag">&lt;/sdi:agentfirstname&gt;</span>
+                    <span class="tag">&lt;sdi:agentlastname&gt;</span><span class="tag">&lt;/sdi:agentlastname&gt;</span>
+                    <span class="tag">&lt;sdi:addressstreet1&gt;</span><span class="tag">&lt;/sdi:addressstreet1&gt;</span>
+                    <span class="tag">&lt;sdi:addressstreet2&gt;</span><span class="tag">&lt;/sdi:addressstreet2&gt;</span>
+                    <span class="tag">&lt;sdi:zip&gt;</span><span class="tag">&lt;/sdi:zip&gt;</span>
+                    <span class="tag">&lt;sdi:pobox&gt;</span><span class="tag">&lt;/sdi:pobox&gt;</span>
+                    <span class="tag">&lt;sdi:locality&gt;</span><span class="tag">&lt;/sdi:locality&gt;</span>
+                    <span class="tag">&lt;sdi:country&gt;</span><span class="tag">&lt;/sdi:country&gt;</span>
+                    <span class="tag">&lt;sdi:email&gt;</span><span class="tag">&lt;/sdi:email&gt;</span>
+                    <span class="tag">&lt;sdi:mobile&gt;</span><span class="tag">&lt;/sdi:mobile&gt;</span>
+                    <span class="tag">&lt;sdi:phone&gt;</span><span class="tag">&lt;/sdi:phone&gt;</span>
+                    <span class="tag">&lt;sdi:fax&gt;</span><span class="tag">&lt;/sdi:fax&gt;</span>
+                <span class="tag">&lt;/sdi:address&gt;</span>
+            <span class="tag">&lt;/sdi:contact&gt;</span>
+            <span class="tag">&lt;sdi:invoice&gt;</span>
+                <span class="tag">&lt;sdi:address&gt;</span>
+                    <span class="tag">&lt;sdi:organismacronym&gt;</span><span class="tag">&lt;/sdi:organismacronym&gt;</span>
+                    <span class="tag">&lt;sdi:organismname&gt;</span><span class="tag">&lt;/sdi:organismname&gt;</span>
+                    <span class="tag">&lt;sdi:agentfirstname&gt;</span><span class="tag">&lt;/sdi:agentfirstname&gt;</span>
+                    <span class="tag">&lt;sdi:agentlastname&gt;</span><span class="tag">&lt;/sdi:agentlastname&gt;</span>
+                    <span class="tag">&lt;sdi:addressstreet1&gt;</span><span class="tag">&lt;/sdi:addressstreet1&gt;</span>
+                    <span class="tag">&lt;sdi:addressstreet2&gt;</span><span class="tag">&lt;/sdi:addressstreet2&gt;</span>
+                    <span class="tag">&lt;sdi:zip&gt;</span><span class="tag">&lt;/sdi:zip&gt;</span>
+                    <span class="tag">&lt;sdi:pobox&gt;</span><span class="tag">&lt;/sdi:pobox&gt;</span>
+                    <span class="tag">&lt;sdi:locality&gt;</span><span class="tag">&lt;/sdi:locality&gt;</span>
+                    <span class="tag">&lt;sdi:country&gt;</span><span class="tag">&lt;/sdi:country&gt;</span>
+                    <span class="tag">&lt;sdi:email&gt;</span><span class="tag">&lt;/sdi:email&gt;</span>
+                    <span class="tag">&lt;sdi:mobile&gt;</span><span class="tag">&lt;/sdi:mobile&gt;</span>
+                    <span class="tag">&lt;sdi:phone&gt;</span><span class="tag">&lt;/sdi:phone&gt;</span>
+                    <span class="tag">&lt;sdi:fax&gt;</span><span class="tag">&lt;/sdi:fax&gt;</span>
+                <span class="tag">&lt;/sdi:address&gt;</span>
+            <span class="tag">&lt;/sdi:invoice&gt;</span>
+            <span class="tag">&lt;sdi:delivery&gt;</span>
+                <span class="tag">&lt;sdi:address&gt;</span>
+                    <span class="tag">&lt;sdi:organismacronym&gt;</span><span class="tag">&lt;/sdi:organismacronym&gt;</span>
+                    <span class="tag">&lt;sdi:organismname&gt;</span><span class="tag">&lt;/sdi:organismname&gt;</span>
+                    <span class="tag">&lt;sdi:agentfirstname&gt;</span><span class="tag">&lt;/sdi:agentfirstname&gt;</span>
+                    <span class="tag">&lt;sdi:agentlastname&gt;</span><span class="tag">&lt;/sdi:agentlastname&gt;</span>
+                    <span class="tag">&lt;sdi:addressstreet1&gt;</span><span class="tag">&lt;/sdi:addressstreet1&gt;</span>
+                    <span class="tag">&lt;sdi:addressstreet2&gt;</span><span class="tag">&lt;/sdi:addressstreet2&gt;</span>
+                    <span class="tag">&lt;sdi:zip&gt;</span><span class="tag">&lt;/sdi:zip&gt;</span>
+                    <span class="tag">&lt;sdi:pobox&gt;</span><span class="tag">&lt;/sdi:pobox&gt;</span>
+                    <span class="tag">&lt;sdi:locality&gt;</span><span class="tag">&lt;/sdi:locality&gt;</span>
+                    <span class="tag">&lt;sdi:country&gt;</span><span class="tag">&lt;/sdi:country&gt;</span>
+                    <span class="tag">&lt;sdi:email&gt;</span><span class="tag">&lt;/sdi:email&gt;</span>
+                    <span class="tag">&lt;sdi:mobile&gt;</span><span class="tag">&lt;/sdi:mobile&gt;</span>
+                    <span class="tag">&lt;sdi:phone&gt;</span><span class="tag">&lt;/sdi:phone&gt;</span>
+                    <span class="tag">&lt;sdi:fax&gt;</span><span class="tag">&lt;/sdi:fax&gt;</span>
+                <span class="tag">&lt;/sdi:address&gt;</span>
+            <span class="tag">&lt;/sdi:delivery&gt;</span>
+            <span class="tag">&lt;sdi:organism</span> <span class="attribute-name">id</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">1</span><span class="delimiter">&quot;</span></span> <span class="attribute-name">guid</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">36293445-4bd3-02d4-cd67-ff3d2052ac17</span><span class="delimiter">&quot;</span></span><span class="tag">&gt;</span>
+                <span class="tag">&lt;sdi:name&gt;</span><span class="tag">&lt;/sdi:name&gt;</span>
+                <span class="tag">&lt;sdi:acronym&gt;</span><span class="tag">&lt;/sdi:acronym&gt;</span>
+                <span class="tag">&lt;sdi:website&gt;</span><span class="tag">&lt;/sdi:website&gt;</span>
+                <span class="tag">&lt;sdi:categories</span><span class="tag">/&gt;</span>
+                <span class="tag">&lt;sdi:contact&gt;</span>
+                    <span class="tag">&lt;sdi:address&gt;</span>
+                        <span class="tag">&lt;sdi:organismacronym&gt;</span><span class="tag">&lt;/sdi:organismacronym&gt;</span>
+                        <span class="tag">&lt;sdi:organismname&gt;</span><span class="tag">&lt;/sdi:organismname&gt;</span>
+                        <span class="tag">&lt;sdi:agentfirstname&gt;</span><span class="tag">&lt;/sdi:agentfirstname&gt;</span>
+                        <span class="tag">&lt;sdi:agentlastname&gt;</span><span class="tag">&lt;/sdi:agentlastname&gt;</span>
+                        <span class="tag">&lt;sdi:addressstreet1&gt;</span><span class="tag">&lt;/sdi:addressstreet1&gt;</span>
+                        <span class="tag">&lt;sdi:addressstreet2&gt;</span><span class="tag">&lt;/sdi:addressstreet2&gt;</span>
+                        <span class="tag">&lt;sdi:zip&gt;</span><span class="tag">&lt;/sdi:zip&gt;</span>
+                        <span class="tag">&lt;sdi:pobox&gt;</span><span class="tag">&lt;/sdi:pobox&gt;</span>
+                        <span class="tag">&lt;sdi:locality&gt;</span><span class="tag">&lt;/sdi:locality&gt;</span>
+                        <span class="tag">&lt;sdi:country&gt;</span><span class="tag">&lt;/sdi:country&gt;</span>
+                        <span class="tag">&lt;sdi:email&gt;</span><span class="tag">&lt;/sdi:email&gt;</span>
+                        <span class="tag">&lt;sdi:mobile&gt;</span><span class="tag">&lt;/sdi:mobile&gt;</span>
+                        <span class="tag">&lt;sdi:phone&gt;</span><span class="tag">&lt;/sdi:phone&gt;</span>
+                        <span class="tag">&lt;sdi:fax&gt;</span><span class="tag">&lt;/sdi:fax&gt;</span>
+                    <span class="tag">&lt;/sdi:address&gt;</span>
+                <span class="tag">&lt;/sdi:contact&gt;</span>
+                <span class="tag">&lt;sdi:invoice&gt;</span>
+                    <span class="tag">&lt;sdi:address&gt;</span>
+                        <span class="tag">&lt;sdi:organismacronym&gt;</span><span class="tag">&lt;/sdi:organismacronym&gt;</span>
+                        <span class="tag">&lt;sdi:organismname&gt;</span><span class="tag">&lt;/sdi:organismname&gt;</span>
+                        <span class="tag">&lt;sdi:agentfirstname&gt;</span><span class="tag">&lt;/sdi:agentfirstname&gt;</span>
+                        <span class="tag">&lt;sdi:agentlastname&gt;</span><span class="tag">&lt;/sdi:agentlastname&gt;</span>
+                        <span class="tag">&lt;sdi:addressstreet1&gt;</span><span class="tag">&lt;/sdi:addressstreet1&gt;</span>
+                        <span class="tag">&lt;sdi:addressstreet2&gt;</span><span class="tag">&lt;/sdi:addressstreet2&gt;</span>
+                        <span class="tag">&lt;sdi:zip&gt;</span><span class="tag">&lt;/sdi:zip&gt;</span>
+                        <span class="tag">&lt;sdi:pobox&gt;</span><span class="tag">&lt;/sdi:pobox&gt;</span>
+                        <span class="tag">&lt;sdi:locality&gt;</span><span class="tag">&lt;/sdi:locality&gt;</span>
+                        <span class="tag">&lt;sdi:country&gt;</span><span class="tag">&lt;/sdi:country&gt;</span>
+                        <span class="tag">&lt;sdi:email&gt;</span><span class="tag">&lt;/sdi:email&gt;</span>
+                        <span class="tag">&lt;sdi:mobile&gt;</span><span class="tag">&lt;/sdi:mobile&gt;</span>
+                        <span class="tag">&lt;sdi:phone&gt;</span><span class="tag">&lt;/sdi:phone&gt;</span>
+                        <span class="tag">&lt;sdi:fax&gt;</span><span class="tag">&lt;/sdi:fax&gt;</span>
+                    <span class="tag">&lt;/sdi:address&gt;</span>
+                <span class="tag">&lt;/sdi:invoice&gt;</span>
+                <span class="tag">&lt;sdi:delivery&gt;</span>
+                    <span class="tag">&lt;sdi:address&gt;</span>
+                        <span class="tag">&lt;sdi:organismacronym&gt;</span><span class="tag">&lt;/sdi:organismacronym&gt;</span>
+                        <span class="tag">&lt;sdi:organismname&gt;</span><span class="tag">&lt;/sdi:organismname&gt;</span>
+                        <span class="tag">&lt;sdi:agentfirstname&gt;</span><span class="tag">&lt;/sdi:agentfirstname&gt;</span>
+                        <span class="tag">&lt;sdi:agentlastname&gt;</span><span class="tag">&lt;/sdi:agentlastname&gt;</span>
+                        <span class="tag">&lt;sdi:addressstreet1&gt;</span><span class="tag">&lt;/sdi:addressstreet1&gt;</span>
+                        <span class="tag">&lt;sdi:addressstreet2&gt;</span><span class="tag">&lt;/sdi:addressstreet2&gt;</span>
+                        <span class="tag">&lt;sdi:zip&gt;</span><span class="tag">&lt;/sdi:zip&gt;</span>
+                        <span class="tag">&lt;sdi:pobox&gt;</span><span class="tag">&lt;/sdi:pobox&gt;</span>
+                        <span class="tag">&lt;sdi:locality&gt;</span><span class="tag">&lt;/sdi:locality&gt;</span>
+                        <span class="tag">&lt;sdi:country&gt;</span><span class="tag">&lt;/sdi:country&gt;</span>
+                        <span class="tag">&lt;sdi:email&gt;</span><span class="tag">&lt;/sdi:email&gt;</span>
+                        <span class="tag">&lt;sdi:mobile&gt;</span><span class="tag">&lt;/sdi:mobile&gt;</span>
+                        <span class="tag">&lt;sdi:phone&gt;</span><span class="tag">&lt;/sdi:phone&gt;</span>
+                        <span class="tag">&lt;sdi:fax&gt;</span><span class="tag">&lt;/sdi:fax&gt;</span>
+                    <span class="tag">&lt;/sdi:address&gt;</span>
+                <span class="tag">&lt;/sdi:delivery&gt;</span>
+            <span class="tag">&lt;/sdi:organism&gt;</span>
+        <span class="tag">&lt;/sdi:client&gt;</span>
+        <span class="tag">&lt;sdi:tierce</span><span class="tag">/&gt;</span>
+        <span class="tag">&lt;sdi:perimeter</span> <span class="attribute-name">type</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">coordinates</span><span class="delimiter">&quot;</span></span> <span class="attribute-name">id</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">1</span><span class="delimiter">&quot;</span></span> <span class="attribute-name">alias</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">freeperimeter</span><span class="delimiter">&quot;</span></span> <span class="attribute-name">guid</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">f9305ed9-0d24-b5f4-c537-fbc3895a50de</span><span class="delimiter">&quot;</span></span><span class="tag">&gt;</span>
+            <span class="tag">&lt;sdi:surface</span> <span class="attribute-name">unit</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">m2</span><span class="delimiter">&quot;</span></span><span class="tag">&gt;</span>60679380.00000000000000000000<span class="tag">&lt;/sdi:surface&gt;</span>
+            <span class="tag">&lt;sdi:content&gt;</span>POLYGON((7.020950316405379 46.11584768943855,7.020950316405379 46.16128545024617,7.176475523903331 46.16128545024617,7.176475523903331 46.11584768943855,7.020950316405379 46.11584768943855))<span class="tag">&lt;/sdi:content&gt;</span>
+        <span class="tag">&lt;/sdi:perimeter&gt;</span>
+        <span class="tag">&lt;sdi:suppliers&gt;</span>
+            <span class="tag">&lt;sdi:supplier&gt;</span>
+                <span class="tag">&lt;sdi:organism</span> <span class="attribute-name">id</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">2</span><span class="delimiter">&quot;</span></span> <span class="attribute-name">guid</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">16498811-2ecf-7454-d1b0-69074ef9486c</span><span class="delimiter">&quot;</span></span><span class="tag">&gt;</span>
+                    <span class="tag">&lt;sdi:name&gt;</span><span class="tag">&lt;/sdi:name&gt;</span>
+                    <span class="tag">&lt;sdi:acronym&gt;</span><span class="tag">&lt;/sdi:acronym&gt;</span>
+                    <span class="tag">&lt;sdi:website&gt;</span><span class="tag">&lt;/sdi:website&gt;</span>
+                    <span class="tag">&lt;sdi:categories</span><span class="tag">/&gt;</span>
+                    <span class="tag">&lt;sdi:contact&gt;</span>
+                        <span class="tag">&lt;sdi:address&gt;</span>
+                            <span class="tag">&lt;sdi:organismacronym&gt;</span><span class="tag">&lt;/sdi:organismacronym&gt;</span>
+                            <span class="tag">&lt;sdi:organismname&gt;</span><span class="tag">&lt;/sdi:organismname&gt;</span>
+                            <span class="tag">&lt;sdi:agentfirstname&gt;</span><span class="tag">&lt;/sdi:agentfirstname&gt;</span>
+                            <span class="tag">&lt;sdi:agentlastname&gt;</span><span class="tag">&lt;/sdi:agentlastname&gt;</span>
+                            <span class="tag">&lt;sdi:addressstreet1&gt;</span><span class="tag">&lt;/sdi:addressstreet1&gt;</span>
+                            <span class="tag">&lt;sdi:addressstreet2&gt;</span><span class="tag">&lt;/sdi:addressstreet2&gt;</span>
+                            <span class="tag">&lt;sdi:zip&gt;</span><span class="tag">&lt;/sdi:zip&gt;</span>
+                            <span class="tag">&lt;sdi:pobox&gt;</span><span class="tag">&lt;/sdi:pobox&gt;</span>
+                            <span class="tag">&lt;sdi:locality&gt;</span><span class="tag">&lt;/sdi:locality&gt;</span>
+                            <span class="tag">&lt;sdi:country&gt;</span><span class="tag">&lt;/sdi:country&gt;</span>
+                            <span class="tag">&lt;sdi:email&gt;</span><span class="tag">&lt;/sdi:email&gt;</span>
+                            <span class="tag">&lt;sdi:mobile&gt;</span><span class="tag">&lt;/sdi:mobile&gt;</span>
+                            <span class="tag">&lt;sdi:phone&gt;</span><span class="tag">&lt;/sdi:phone&gt;</span>
+                            <span class="tag">&lt;sdi:fax&gt;</span><span class="tag">&lt;/sdi:fax&gt;</span>
+                        <span class="tag">&lt;/sdi:address&gt;</span>
+                    <span class="tag">&lt;/sdi:contact&gt;</span>
+                    <span class="tag">&lt;sdi:invoice&gt;</span>
+                        <span class="tag">&lt;sdi:address&gt;</span>
+                            <span class="tag">&lt;sdi:organismacronym&gt;</span><span class="tag">&lt;/sdi:organismacronym&gt;</span>
+                            <span class="tag">&lt;sdi:organismname&gt;</span><span class="tag">&lt;/sdi:organismname&gt;</span>
+                            <span class="tag">&lt;sdi:agentfirstname&gt;</span><span class="tag">&lt;/sdi:agentfirstname&gt;</span>
+                            <span class="tag">&lt;sdi:agentlastname&gt;</span><span class="tag">&lt;/sdi:agentlastname&gt;</span>
+                            <span class="tag">&lt;sdi:addressstreet1&gt;</span><span class="tag">&lt;/sdi:addressstreet1&gt;</span>
+                            <span class="tag">&lt;sdi:addressstreet2&gt;</span><span class="tag">&lt;/sdi:addressstreet2&gt;</span>
+                            <span class="tag">&lt;sdi:zip&gt;</span><span class="tag">&lt;/sdi:zip&gt;</span>
+                            <span class="tag">&lt;sdi:pobox&gt;</span><span class="tag">&lt;/sdi:pobox&gt;</span>
+                            <span class="tag">&lt;sdi:locality&gt;</span><span class="tag">&lt;/sdi:locality&gt;</span>
+                            <span class="tag">&lt;sdi:country&gt;</span><span class="tag">&lt;/sdi:country&gt;</span>
+                            <span class="tag">&lt;sdi:email&gt;</span><span class="tag">&lt;/sdi:email&gt;</span>
+                            <span class="tag">&lt;sdi:mobile&gt;</span><span class="tag">&lt;/sdi:mobile&gt;</span>
+                            <span class="tag">&lt;sdi:phone&gt;</span><span class="tag">&lt;/sdi:phone&gt;</span>
+                            <span class="tag">&lt;sdi:fax&gt;</span><span class="tag">&lt;/sdi:fax&gt;</span>
+                        <span class="tag">&lt;/sdi:address&gt;</span>
+                    <span class="tag">&lt;/sdi:invoice&gt;</span>
+                    <span class="tag">&lt;sdi:delivery&gt;</span>
+                        <span class="tag">&lt;sdi:address&gt;</span>
+                            <span class="tag">&lt;sdi:organismacronym&gt;</span><span class="tag">&lt;/sdi:organismacronym&gt;</span>
+                            <span class="tag">&lt;sdi:organismname&gt;</span><span class="tag">&lt;/sdi:organismname&gt;</span>
+                            <span class="tag">&lt;sdi:agentfirstname&gt;</span><span class="tag">&lt;/sdi:agentfirstname&gt;</span>
+                            <span class="tag">&lt;sdi:agentlastname&gt;</span><span class="tag">&lt;/sdi:agentlastname&gt;</span>
+                            <span class="tag">&lt;sdi:addressstreet1&gt;</span><span class="tag">&lt;/sdi:addressstreet1&gt;</span>
+                            <span class="tag">&lt;sdi:addressstreet2&gt;</span><span class="tag">&lt;/sdi:addressstreet2&gt;</span>
+                            <span class="tag">&lt;sdi:zip&gt;</span><span class="tag">&lt;/sdi:zip&gt;</span>
+                            <span class="tag">&lt;sdi:pobox&gt;</span><span class="tag">&lt;/sdi:pobox&gt;</span>
+                            <span class="tag">&lt;sdi:locality&gt;</span><span class="tag">&lt;/sdi:locality&gt;</span>
+                            <span class="tag">&lt;sdi:country&gt;</span><span class="tag">&lt;/sdi:country&gt;</span>
+                            <span class="tag">&lt;sdi:email&gt;</span><span class="tag">&lt;/sdi:email&gt;</span>
+                            <span class="tag">&lt;sdi:mobile&gt;</span><span class="tag">&lt;/sdi:mobile&gt;</span>
+                            <span class="tag">&lt;sdi:phone&gt;</span><span class="tag">&lt;/sdi:phone&gt;</span>
+                            <span class="tag">&lt;sdi:fax&gt;</span><span class="tag">&lt;/sdi:fax&gt;</span>
+                        <span class="tag">&lt;/sdi:address&gt;</span>
+                    <span class="tag">&lt;/sdi:delivery&gt;</span>
+                <span class="tag">&lt;/sdi:organism&gt;</span>
+                <span class="tag">&lt;sdi:products&gt;</span>
+                    <span class="tag">&lt;sdi:product</span> <span class="attribute-name">id</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">1</span><span class="delimiter">&quot;</span></span> <span class="attribute-name">guid</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">708e932b-81c3-2ce4-b907-ed07e61ac5f9</span><span class="delimiter">&quot;</span></span><span class="tag">&gt;</span>
+                        <span class="tag">&lt;sdi:name&gt;</span>product name<span class="tag">&lt;/sdi:name&gt;</span>
+                        <span class="tag">&lt;sdi:properties</span><span class="tag">/&gt;</span>
+                        <span class="tag">&lt;sdi:metadata</span> <span class="attribute-name">id</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">3</span><span class="delimiter">&quot;</span></span> <span class="attribute-name">guid</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">aac65c9f-1895-ab24-053a-d91908aa9886</span><span class="delimiter">&quot;</span></span><span class="tag">&gt;</span>
+                            <span class="tag">&lt;sdi:xml&gt;</span><span class="tag">&lt;/sdi:xml&gt;</span>
+                            <span class="tag">&lt;sdi:pdf&gt;</span><span class="tag">&lt;/sdi:pdf&gt;</span>
+                        <span class="tag">&lt;/sdi:metadata&gt;</span>
+                    <span class="tag">&lt;/sdi:product&gt;</span>
+                <span class="tag">&lt;/sdi:products&gt;</span>
+            <span class="tag">&lt;/sdi:supplier&gt;</span>
+        <span class="tag">&lt;/sdi:suppliers&gt;</span>
+    <span class="tag">&lt;/sdi:order&gt;</span>
+    <span class="tag">&lt;sdi:order</span> <span class="attribute-name">id</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">75</span><span class="delimiter">&quot;</span></span> <span class="attribute-name">type</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">order</span><span class="delimiter">&quot;</span></span> <span class="attribute-name">guid</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">677587e2-057f-0144-ddc1-9feca766448f</span><span class="delimiter">&quot;</span></span> <span class="attribute-name">datetimesent</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">2015-02-24T17:13:44</span><span class="delimiter">&quot;</span></span><span class="tag">&gt;</span>
+        <span class="tag">&lt;sdi:name&gt;</span>order Name<span class="tag">&lt;/sdi:name&gt;</span>
+        <span class="tag">&lt;sdi:client</span> <span class="attribute-name">id</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">4</span><span class="delimiter">&quot;</span></span> <span class="attribute-name">guid</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">5818c1ca-f03e-eb34-55b5-2ea28ccd65a2</span><span class="delimiter">&quot;</span></span><span class="tag">&gt;</span>
+            <span class="tag">&lt;sdi:name&gt;</span><span class="tag">&lt;/sdi:name&gt;</span>
+            <span class="tag">&lt;sdi:contact&gt;</span>
+                <span class="tag">&lt;sdi:address&gt;</span>
+                    <span class="tag">&lt;sdi:organismacronym&gt;</span><span class="tag">&lt;/sdi:organismacronym&gt;</span>
+                    <span class="tag">&lt;sdi:organismname&gt;</span><span class="tag">&lt;/sdi:organismname&gt;</span>
+                    <span class="tag">&lt;sdi:agentfirstname&gt;</span><span class="tag">&lt;/sdi:agentfirstname&gt;</span>
+                    <span class="tag">&lt;sdi:agentlastname&gt;</span><span class="tag">&lt;/sdi:agentlastname&gt;</span>
+                    <span class="tag">&lt;sdi:addressstreet1&gt;</span><span class="tag">&lt;/sdi:addressstreet1&gt;</span>
+                    <span class="tag">&lt;sdi:addressstreet2&gt;</span><span class="tag">&lt;/sdi:addressstreet2&gt;</span>
+                    <span class="tag">&lt;sdi:zip&gt;</span><span class="tag">&lt;/sdi:zip&gt;</span>
+                    <span class="tag">&lt;sdi:pobox&gt;</span><span class="tag">&lt;/sdi:pobox&gt;</span>
+                    <span class="tag">&lt;sdi:locality&gt;</span><span class="tag">&lt;/sdi:locality&gt;</span>
+                    <span class="tag">&lt;sdi:country&gt;</span><span class="tag">&lt;/sdi:country&gt;</span>
+                    <span class="tag">&lt;sdi:email&gt;</span><span class="tag">&lt;/sdi:email&gt;</span>
+                    <span class="tag">&lt;sdi:mobile&gt;</span><span class="tag">&lt;/sdi:mobile&gt;</span>
+                    <span class="tag">&lt;sdi:phone&gt;</span><span class="tag">&lt;/sdi:phone&gt;</span>
+                    <span class="tag">&lt;sdi:fax&gt;</span><span class="tag">&lt;/sdi:fax&gt;</span>
+                <span class="tag">&lt;/sdi:address&gt;</span>
+            <span class="tag">&lt;/sdi:contact&gt;</span>
+            <span class="tag">&lt;sdi:invoice&gt;</span>
+                <span class="tag">&lt;sdi:address&gt;</span>
+                    <span class="tag">&lt;sdi:organismacronym&gt;</span><span class="tag">&lt;/sdi:organismacronym&gt;</span>
+                    <span class="tag">&lt;sdi:organismname&gt;</span><span class="tag">&lt;/sdi:organismname&gt;</span>
+                    <span class="tag">&lt;sdi:agentfirstname&gt;</span><span class="tag">&lt;/sdi:agentfirstname&gt;</span>
+                    <span class="tag">&lt;sdi:agentlastname&gt;</span><span class="tag">&lt;/sdi:agentlastname&gt;</span>
+                    <span class="tag">&lt;sdi:addressstreet1&gt;</span><span class="tag">&lt;/sdi:addressstreet1&gt;</span>
+                    <span class="tag">&lt;sdi:addressstreet2&gt;</span><span class="tag">&lt;/sdi:addressstreet2&gt;</span>
+                    <span class="tag">&lt;sdi:zip&gt;</span><span class="tag">&lt;/sdi:zip&gt;</span>
+                    <span class="tag">&lt;sdi:pobox&gt;</span><span class="tag">&lt;/sdi:pobox&gt;</span>
+                    <span class="tag">&lt;sdi:locality&gt;</span><span class="tag">&lt;/sdi:locality&gt;</span>
+                    <span class="tag">&lt;sdi:country&gt;</span><span class="tag">&lt;/sdi:country&gt;</span>
+                    <span class="tag">&lt;sdi:email&gt;</span><span class="tag">&lt;/sdi:email&gt;</span>
+                    <span class="tag">&lt;sdi:mobile&gt;</span><span class="tag">&lt;/sdi:mobile&gt;</span>
+                    <span class="tag">&lt;sdi:phone&gt;</span><span class="tag">&lt;/sdi:phone&gt;</span>
+                    <span class="tag">&lt;sdi:fax&gt;</span><span class="tag">&lt;/sdi:fax&gt;</span>
+                <span class="tag">&lt;/sdi:address&gt;</span>
+            <span class="tag">&lt;/sdi:invoice&gt;</span>
+            <span class="tag">&lt;sdi:delivery&gt;</span>
+                <span class="tag">&lt;sdi:address&gt;</span>
+                    <span class="tag">&lt;sdi:organismacronym&gt;</span><span class="tag">&lt;/sdi:organismacronym&gt;</span>
+                    <span class="tag">&lt;sdi:organismname&gt;</span><span class="tag">&lt;/sdi:organismname&gt;</span>
+                    <span class="tag">&lt;sdi:agentfirstname&gt;</span><span class="tag">&lt;/sdi:agentfirstname&gt;</span>
+                    <span class="tag">&lt;sdi:agentlastname&gt;</span><span class="tag">&lt;/sdi:agentlastname&gt;</span>
+                    <span class="tag">&lt;sdi:addressstreet1&gt;</span><span class="tag">&lt;/sdi:addressstreet1&gt;</span>
+                    <span class="tag">&lt;sdi:addressstreet2&gt;</span><span class="tag">&lt;/sdi:addressstreet2&gt;</span>
+                    <span class="tag">&lt;sdi:zip&gt;</span><span class="tag">&lt;/sdi:zip&gt;</span>
+                    <span class="tag">&lt;sdi:pobox&gt;</span><span class="tag">&lt;/sdi:pobox&gt;</span>
+                    <span class="tag">&lt;sdi:locality&gt;</span><span class="tag">&lt;/sdi:locality&gt;</span>
+                    <span class="tag">&lt;sdi:country&gt;</span><span class="tag">&lt;/sdi:country&gt;</span>
+                    <span class="tag">&lt;sdi:email&gt;</span><span class="tag">&lt;/sdi:email&gt;</span>
+                    <span class="tag">&lt;sdi:mobile&gt;</span><span class="tag">&lt;/sdi:mobile&gt;</span>
+                    <span class="tag">&lt;sdi:phone&gt;</span><span class="tag">&lt;/sdi:phone&gt;</span>
+                    <span class="tag">&lt;sdi:fax&gt;</span><span class="tag">&lt;/sdi:fax&gt;</span>
+                <span class="tag">&lt;/sdi:address&gt;</span>
+            <span class="tag">&lt;/sdi:delivery&gt;</span>
+            <span class="tag">&lt;sdi:organism</span> <span class="attribute-name">id</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">4</span><span class="delimiter">&quot;</span></span> <span class="attribute-name">guid</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">ec7a9b32-a98a-8494-65a6-90c98c68ce96</span><span class="delimiter">&quot;</span></span><span class="tag">&gt;</span>
+                <span class="tag">&lt;sdi:name&gt;</span><span class="tag">&lt;/sdi:name&gt;</span>
+                <span class="tag">&lt;sdi:acronym&gt;</span><span class="tag">&lt;/sdi:acronym&gt;</span>
+                <span class="tag">&lt;sdi:website&gt;</span><span class="tag">&lt;/sdi:website&gt;</span>
+                <span class="tag">&lt;sdi:categories&gt;</span>
+                    <span class="tag">&lt;sdi:category</span> <span class="attribute-name">id</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">2</span><span class="delimiter">&quot;</span></span> <span class="attribute-name">guid</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">960defb9-338a-c5f4-0def-399e3a13b2d2</span><span class="delimiter">&quot;</span></span> <span class="attribute-name">alias</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">cat-alias</span><span class="delimiter">&quot;</span></span><span class="tag">&gt;</span>
+                        <span class="tag">&lt;sdi:name&gt;</span>Category Name<span class="tag">&lt;/sdi:name&gt;</span>
+                    <span class="tag">&lt;/sdi:category&gt;</span>
+                <span class="tag">&lt;/sdi:categories&gt;</span>
+                <span class="tag">&lt;sdi:contact&gt;</span>
+                    <span class="tag">&lt;sdi:address&gt;</span>
+                        <span class="tag">&lt;sdi:organismacronym&gt;</span><span class="tag">&lt;/sdi:organismacronym&gt;</span>
+                        <span class="tag">&lt;sdi:organismname&gt;</span><span class="tag">&lt;/sdi:organismname&gt;</span>
+                        <span class="tag">&lt;sdi:agentfirstname&gt;</span><span class="tag">&lt;/sdi:agentfirstname&gt;</span>
+                        <span class="tag">&lt;sdi:agentlastname&gt;</span><span class="tag">&lt;/sdi:agentlastname&gt;</span>
+                        <span class="tag">&lt;sdi:addressstreet1&gt;</span><span class="tag">&lt;/sdi:addressstreet1&gt;</span>
+                        <span class="tag">&lt;sdi:addressstreet2&gt;</span><span class="tag">&lt;/sdi:addressstreet2&gt;</span>
+                        <span class="tag">&lt;sdi:zip&gt;</span><span class="tag">&lt;/sdi:zip&gt;</span>
+                        <span class="tag">&lt;sdi:pobox&gt;</span><span class="tag">&lt;/sdi:pobox&gt;</span>
+                        <span class="tag">&lt;sdi:locality&gt;</span><span class="tag">&lt;/sdi:locality&gt;</span>
+                        <span class="tag">&lt;sdi:country&gt;</span><span class="tag">&lt;/sdi:country&gt;</span>
+                        <span class="tag">&lt;sdi:email&gt;</span><span class="tag">&lt;/sdi:email&gt;</span>
+                        <span class="tag">&lt;sdi:mobile&gt;</span><span class="tag">&lt;/sdi:mobile&gt;</span>
+                        <span class="tag">&lt;sdi:phone&gt;</span><span class="tag">&lt;/sdi:phone&gt;</span>
+                        <span class="tag">&lt;sdi:fax&gt;</span><span class="tag">&lt;/sdi:fax&gt;</span>
+                    <span class="tag">&lt;/sdi:address&gt;</span>
+                <span class="tag">&lt;/sdi:contact&gt;</span>
+                <span class="tag">&lt;sdi:invoice&gt;</span>
+                    <span class="tag">&lt;sdi:address&gt;</span>
+                        <span class="tag">&lt;sdi:organismacronym&gt;</span><span class="tag">&lt;/sdi:organismacronym&gt;</span>
+                        <span class="tag">&lt;sdi:organismname&gt;</span><span class="tag">&lt;/sdi:organismname&gt;</span>
+                        <span class="tag">&lt;sdi:agentfirstname&gt;</span><span class="tag">&lt;/sdi:agentfirstname&gt;</span>
+                        <span class="tag">&lt;sdi:agentlastname&gt;</span><span class="tag">&lt;/sdi:agentlastname&gt;</span>
+                        <span class="tag">&lt;sdi:addressstreet1&gt;</span><span class="tag">&lt;/sdi:addressstreet1&gt;</span>
+                        <span class="tag">&lt;sdi:addressstreet2&gt;</span><span class="tag">&lt;/sdi:addressstreet2&gt;</span>
+                        <span class="tag">&lt;sdi:zip&gt;</span><span class="tag">&lt;/sdi:zip&gt;</span>
+                        <span class="tag">&lt;sdi:pobox&gt;</span><span class="tag">&lt;/sdi:pobox&gt;</span>
+                        <span class="tag">&lt;sdi:locality&gt;</span><span class="tag">&lt;/sdi:locality&gt;</span>
+                        <span class="tag">&lt;sdi:country&gt;</span><span class="tag">&lt;/sdi:country&gt;</span>
+                        <span class="tag">&lt;sdi:email&gt;</span><span class="tag">&lt;/sdi:email&gt;</span>
+                        <span class="tag">&lt;sdi:mobile&gt;</span><span class="tag">&lt;/sdi:mobile&gt;</span>
+                        <span class="tag">&lt;sdi:phone&gt;</span><span class="tag">&lt;/sdi:phone&gt;</span>
+                        <span class="tag">&lt;sdi:fax&gt;</span><span class="tag">&lt;/sdi:fax&gt;</span>
+                    <span class="tag">&lt;/sdi:address&gt;</span>
+                <span class="tag">&lt;/sdi:invoice&gt;</span>
+                <span class="tag">&lt;sdi:delivery&gt;</span>
+                    <span class="tag">&lt;sdi:address&gt;</span>
+                        <span class="tag">&lt;sdi:organismacronym&gt;</span><span class="tag">&lt;/sdi:organismacronym&gt;</span>
+                        <span class="tag">&lt;sdi:organismname&gt;</span><span class="tag">&lt;/sdi:organismname&gt;</span>
+                        <span class="tag">&lt;sdi:agentfirstname&gt;</span><span class="tag">&lt;/sdi:agentfirstname&gt;</span>
+                        <span class="tag">&lt;sdi:agentlastname&gt;</span><span class="tag">&lt;/sdi:agentlastname&gt;</span>
+                        <span class="tag">&lt;sdi:addressstreet1&gt;</span><span class="tag">&lt;/sdi:addressstreet1&gt;</span>
+                        <span class="tag">&lt;sdi:addressstreet2&gt;</span><span class="tag">&lt;/sdi:addressstreet2&gt;</span>
+                        <span class="tag">&lt;sdi:zip&gt;</span><span class="tag">&lt;/sdi:zip&gt;</span>
+                        <span class="tag">&lt;sdi:pobox&gt;</span><span class="tag">&lt;/sdi:pobox&gt;</span>
+                        <span class="tag">&lt;sdi:locality&gt;</span><span class="tag">&lt;/sdi:locality&gt;</span>
+                        <span class="tag">&lt;sdi:country&gt;</span><span class="tag">&lt;/sdi:country&gt;</span>
+                        <span class="tag">&lt;sdi:email&gt;</span><span class="tag">&lt;/sdi:email&gt;</span>
+                        <span class="tag">&lt;sdi:mobile&gt;</span><span class="tag">&lt;/sdi:mobile&gt;</span>
+                        <span class="tag">&lt;sdi:phone&gt;</span><span class="tag">&lt;/sdi:phone&gt;</span>
+                        <span class="tag">&lt;sdi:fax&gt;</span><span class="tag">&lt;/sdi:fax&gt;</span>
+                    <span class="tag">&lt;/sdi:address&gt;</span>
+                <span class="tag">&lt;/sdi:delivery&gt;</span>
+            <span class="tag">&lt;/sdi:organism&gt;</span>
+        <span class="tag">&lt;/sdi:client&gt;</span>
+        <span class="tag">&lt;sdi:tierce</span><span class="tag">/&gt;</span>
+        <span class="tag">&lt;sdi:perimeter</span> <span class="attribute-name">type</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">coordinates</span><span class="delimiter">&quot;</span></span> <span class="attribute-name">id</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">1</span><span class="delimiter">&quot;</span></span> <span class="attribute-name">alias</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">freeperimeter</span><span class="delimiter">&quot;</span></span> <span class="attribute-name">guid</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">f9305ed9-0d24-b5f4-c537-fbc3895a50de</span><span class="delimiter">&quot;</span></span><span class="tag">&gt;</span>
+            <span class="tag">&lt;sdi:surface</span> <span class="attribute-name">unit</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">m2</span><span class="delimiter">&quot;</span></span><span class="tag">&gt;</span>561385600.00000000000000000000<span class="tag">&lt;/sdi:surface&gt;</span>
+            <span class="tag">&lt;sdi:content&gt;</span>POLYGON((6.937866209971804 46.10561307495666,6.937866209971804 46.24824990785818,7.396545409126703 46.248249907858195,7.396545409126703 46.10561307495666,6.937866209971804 46.10561307495666))<span class="tag">&lt;/sdi:content&gt;</span>
+        <span class="tag">&lt;/sdi:perimeter&gt;</span>
+        <span class="tag">&lt;sdi:suppliers&gt;</span>
+            <span class="tag">&lt;sdi:supplier&gt;</span>
+                <span class="tag">&lt;sdi:organism</span> <span class="attribute-name">id</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">2</span><span class="delimiter">&quot;</span></span> <span class="attribute-name">guid</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">16498811-2ecf-7454-d1b0-69074ef9486c</span><span class="delimiter">&quot;</span></span><span class="tag">&gt;</span>
+                    <span class="tag">&lt;sdi:name&gt;</span><span class="tag">&lt;/sdi:name&gt;</span>
+                    <span class="tag">&lt;sdi:acronym&gt;</span><span class="tag">&lt;/sdi:acronym&gt;</span>
+                    <span class="tag">&lt;sdi:website&gt;</span><span class="tag">&lt;/sdi:website&gt;</span>
+                    <span class="tag">&lt;sdi:categories</span><span class="tag">/&gt;</span>
+                    <span class="tag">&lt;sdi:contact&gt;</span>
+                        <span class="tag">&lt;sdi:address&gt;</span>
+                            <span class="tag">&lt;sdi:organismacronym&gt;</span><span class="tag">&lt;/sdi:organismacronym&gt;</span>
+                            <span class="tag">&lt;sdi:organismname&gt;</span><span class="tag">&lt;/sdi:organismname&gt;</span>
+                            <span class="tag">&lt;sdi:agentfirstname&gt;</span><span class="tag">&lt;/sdi:agentfirstname&gt;</span>
+                            <span class="tag">&lt;sdi:agentlastname&gt;</span><span class="tag">&lt;/sdi:agentlastname&gt;</span>
+                            <span class="tag">&lt;sdi:addressstreet1&gt;</span><span class="tag">&lt;/sdi:addressstreet1&gt;</span>
+                            <span class="tag">&lt;sdi:addressstreet2&gt;</span><span class="tag">&lt;/sdi:addressstreet2&gt;</span>
+                            <span class="tag">&lt;sdi:zip&gt;</span><span class="tag">&lt;/sdi:zip&gt;</span>
+                            <span class="tag">&lt;sdi:pobox&gt;</span><span class="tag">&lt;/sdi:pobox&gt;</span>
+                            <span class="tag">&lt;sdi:locality&gt;</span><span class="tag">&lt;/sdi:locality&gt;</span>
+                            <span class="tag">&lt;sdi:country&gt;</span><span class="tag">&lt;/sdi:country&gt;</span>
+                            <span class="tag">&lt;sdi:email&gt;</span><span class="tag">&lt;/sdi:email&gt;</span>
+                            <span class="tag">&lt;sdi:mobile&gt;</span><span class="tag">&lt;/sdi:mobile&gt;</span>
+                            <span class="tag">&lt;sdi:phone&gt;</span><span class="tag">&lt;/sdi:phone&gt;</span>
+                            <span class="tag">&lt;sdi:fax&gt;</span><span class="tag">&lt;/sdi:fax&gt;</span>
+                        <span class="tag">&lt;/sdi:address&gt;</span>
+                    <span class="tag">&lt;/sdi:contact&gt;</span>
+                    <span class="tag">&lt;sdi:invoice&gt;</span>
+                        <span class="tag">&lt;sdi:address&gt;</span>
+                            <span class="tag">&lt;sdi:organismacronym&gt;</span><span class="tag">&lt;/sdi:organismacronym&gt;</span>
+                            <span class="tag">&lt;sdi:organismname&gt;</span><span class="tag">&lt;/sdi:organismname&gt;</span>
+                            <span class="tag">&lt;sdi:agentfirstname&gt;</span><span class="tag">&lt;/sdi:agentfirstname&gt;</span>
+                            <span class="tag">&lt;sdi:agentlastname&gt;</span><span class="tag">&lt;/sdi:agentlastname&gt;</span>
+                            <span class="tag">&lt;sdi:addressstreet1&gt;</span><span class="tag">&lt;/sdi:addressstreet1&gt;</span>
+                            <span class="tag">&lt;sdi:addressstreet2&gt;</span><span class="tag">&lt;/sdi:addressstreet2&gt;</span>
+                            <span class="tag">&lt;sdi:zip&gt;</span><span class="tag">&lt;/sdi:zip&gt;</span>
+                            <span class="tag">&lt;sdi:pobox&gt;</span><span class="tag">&lt;/sdi:pobox&gt;</span>
+                            <span class="tag">&lt;sdi:locality&gt;</span><span class="tag">&lt;/sdi:locality&gt;</span>
+                            <span class="tag">&lt;sdi:country&gt;</span><span class="tag">&lt;/sdi:country&gt;</span>
+                            <span class="tag">&lt;sdi:email&gt;</span><span class="tag">&lt;/sdi:email&gt;</span>
+                            <span class="tag">&lt;sdi:mobile&gt;</span><span class="tag">&lt;/sdi:mobile&gt;</span>
+                            <span class="tag">&lt;sdi:phone&gt;</span><span class="tag">&lt;/sdi:phone&gt;</span>
+                            <span class="tag">&lt;sdi:fax&gt;</span><span class="tag">&lt;/sdi:fax&gt;</span>
+                        <span class="tag">&lt;/sdi:address&gt;</span>
+                    <span class="tag">&lt;/sdi:invoice&gt;</span>
+                    <span class="tag">&lt;sdi:delivery&gt;</span>
+                        <span class="tag">&lt;sdi:address&gt;</span>
+                            <span class="tag">&lt;sdi:organismacronym&gt;</span><span class="tag">&lt;/sdi:organismacronym&gt;</span>
+                            <span class="tag">&lt;sdi:organismname&gt;</span><span class="tag">&lt;/sdi:organismname&gt;</span>
+                            <span class="tag">&lt;sdi:agentfirstname&gt;</span><span class="tag">&lt;/sdi:agentfirstname&gt;</span>
+                            <span class="tag">&lt;sdi:agentlastname&gt;</span><span class="tag">&lt;/sdi:agentlastname&gt;</span>
+                            <span class="tag">&lt;sdi:addressstreet1&gt;</span><span class="tag">&lt;/sdi:addressstreet1&gt;</span>
+                            <span class="tag">&lt;sdi:addressstreet2&gt;</span><span class="tag">&lt;/sdi:addressstreet2&gt;</span>
+                            <span class="tag">&lt;sdi:zip&gt;</span><span class="tag">&lt;/sdi:zip&gt;</span>
+                            <span class="tag">&lt;sdi:pobox&gt;</span><span class="tag">&lt;/sdi:pobox&gt;</span>
+                            <span class="tag">&lt;sdi:locality&gt;</span><span class="tag">&lt;/sdi:locality&gt;</span>
+                            <span class="tag">&lt;sdi:country&gt;</span><span class="tag">&lt;/sdi:country&gt;</span>
+                            <span class="tag">&lt;sdi:email&gt;</span><span class="tag">&lt;/sdi:email&gt;</span>
+                            <span class="tag">&lt;sdi:mobile&gt;</span><span class="tag">&lt;/sdi:mobile&gt;</span>
+                            <span class="tag">&lt;sdi:phone&gt;</span><span class="tag">&lt;/sdi:phone&gt;</span>
+                            <span class="tag">&lt;sdi:fax&gt;</span><span class="tag">&lt;/sdi:fax&gt;</span>
+                        <span class="tag">&lt;/sdi:address&gt;</span>
+                    <span class="tag">&lt;/sdi:delivery&gt;</span>
+                <span class="tag">&lt;/sdi:organism&gt;</span>
+                <span class="tag">&lt;sdi:pricing&gt;</span>
+                    <span class="tag">&lt;sdi:cfg_internal_free&gt;</span>false<span class="tag">&lt;/sdi:cfg_internal_free&gt;</span>
+                    <span class="tag">&lt;sdi:cfg_fixed_fee_ti&gt;</span>10.00<span class="tag">&lt;/sdi:cfg_fixed_fee_ti&gt;</span>
+                    <span class="tag">&lt;sdi:cfg_data_free_fixed_fee&gt;</span>false<span class="tag">&lt;/sdi:cfg_data_free_fixed_fee&gt;</span>
+                    <span class="tag">&lt;sdi:cal_fee_ti&gt;</span>10.00<span class="tag">&lt;/sdi:cal_fee_ti&gt;</span>
+                <span class="tag">&lt;/sdi:pricing&gt;</span>
+                <span class="tag">&lt;sdi:products&gt;</span>
+                    <span class="tag">&lt;sdi:product</span> <span class="attribute-name">id</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">1</span><span class="delimiter">&quot;</span></span> <span class="attribute-name">guid</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">708e932b-81c3-2ce4-b907-ed07e61ac5f9</span><span class="delimiter">&quot;</span></span><span class="tag">&gt;</span>
+                        <span class="tag">&lt;sdi:name&gt;</span>product name<span class="tag">&lt;/sdi:name&gt;</span>
+                        <span class="tag">&lt;sdi:pricing&gt;</span>
+                            <span class="tag">&lt;sdi:cfg_type&gt;</span>profile<span class="tag">&lt;/sdi:cfg_type&gt;</span>
+                            <span class="tag">&lt;sdi:profile</span> <span class="attribute-name">id</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">1</span><span class="delimiter">&quot;</span></span> <span class="attribute-name">guid</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">288584e9-2013-6e64-c5b8-2011b78270bb</span><span class="delimiter">&quot;</span></span><span class="tag">&gt;</span>
+                                <span class="tag">&lt;sdi:name&gt;</span>test<span class="tag">&lt;/sdi:name&gt;</span>
+                                <span class="tag">&lt;sdi:cfg_fixed_fee&gt;</span>0.00<span class="tag">&lt;/sdi:cfg_fixed_fee&gt;</span>
+                                <span class="tag">&lt;sdi:cfg_surface_rate</span> <span class="attribute-name">unit</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">currency per km2</span><span class="delimiter">&quot;</span></span><span class="tag">&gt;</span>10.00<span class="tag">&lt;/sdi:cfg_surface_rate&gt;</span>
+                                <span class="tag">&lt;sdi:cfg_min_fee&gt;</span>10.00<span class="tag">&lt;/sdi:cfg_min_fee&gt;</span>
+                                <span class="tag">&lt;sdi:cfg_max_fee&gt;</span>1000.00<span class="tag">&lt;/sdi:cfg_max_fee&gt;</span>
+                            <span class="tag">&lt;/sdi:profile&gt;</span>
+                            <span class="tag">&lt;sdi:cal_amount_data_te&gt;</span>1000<span class="tag">&lt;/sdi:cal_amount_data_te&gt;</span>
+                            <span class="tag">&lt;sdi:cfg_pct_category_profile_discount&gt;</span>0.00<span class="tag">&lt;/sdi:cfg_pct_category_profile_discount&gt;</span>
+                            <span class="tag">&lt;sdi:ind_lbl_category_profile_discount&gt;</span><span class="tag">&lt;/sdi:ind_lbl_category_profile_discount&gt;</span>
+                            <span class="tag">&lt;sdi:cfg_pct_category_supplier_discount&gt;</span>0.00<span class="tag">&lt;/sdi:cfg_pct_category_supplier_discount&gt;</span>
+                            <span class="tag">&lt;sdi:ind_lbl_category_supplier_discount&gt;</span><span class="tag">&lt;/sdi:ind_lbl_category_supplier_discount&gt;</span>
+                            <span class="tag">&lt;sdi:cal_total_amount_te&gt;</span>1000<span class="tag">&lt;/sdi:cal_total_amount_te&gt;</span>
+                            <span class="tag">&lt;sdi:cal_total_amount_ti&gt;</span>1080<span class="tag">&lt;/sdi:cal_total_amount_ti&gt;</span>
+                        <span class="tag">&lt;/sdi:pricing&gt;</span>
+                        <span class="tag">&lt;sdi:properties</span><span class="tag">/&gt;</span>
+                        <span class="tag">&lt;sdi:metadata</span> <span class="attribute-name">id</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">3</span><span class="delimiter">&quot;</span></span> <span class="attribute-name">guid</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">aac65c9f-1895-ab24-053a-d91908aa9886</span><span class="delimiter">&quot;</span></span><span class="tag">&gt;</span>
+                            <span class="tag">&lt;sdi:xml&gt;</span><span class="tag">&lt;/sdi:xml&gt;</span>
+                            <span class="tag">&lt;sdi:pdf&gt;</span><span class="tag">&lt;/sdi:pdf&gt;</span>
+                        <span class="tag">&lt;/sdi:metadata&gt;</span>
+                    <span class="tag">&lt;/sdi:product&gt;</span>
+                <span class="tag">&lt;/sdi:products&gt;</span>
+            <span class="tag">&lt;/sdi:supplier&gt;</span>
+        <span class="tag">&lt;/sdi:suppliers&gt;</span>
+        <span class="tag">&lt;sdi:pricing&gt;</span>
+            <span class="tag">&lt;sdi:cfg_vat&gt;</span>8.00<span class="tag">&lt;/sdi:cfg_vat&gt;</span>
+            <span class="tag">&lt;sdi:cfg_currency&gt;</span>CHF<span class="tag">&lt;/sdi:cfg_currency&gt;</span>
+            <span class="tag">&lt;sdi:cfg_rounding&gt;</span>0.05<span class="tag">&lt;/sdi:cfg_rounding&gt;</span>
+            <span class="tag">&lt;sdi:cfg_overall_default_fee&gt;</span>50.00<span class="tag">&lt;/sdi:cfg_overall_default_fee&gt;</span>
+            <span class="tag">&lt;sdi:cfg_free_data_fee&gt;</span>true<span class="tag">&lt;/sdi:cfg_free_data_fee&gt;</span>
+            <span class="tag">&lt;sdi:cal_fee_ti&gt;</span>50.00<span class="tag">&lt;/sdi:cal_fee_ti&gt;</span>
+            <span class="tag">&lt;sdi:ind_lbl_category_order_fee&gt;</span><span class="tag">&lt;/sdi:ind_lbl_category_order_fee&gt;</span>
+        <span class="tag">&lt;/sdi:pricing&gt;</span>
+    <span class="tag">&lt;/sdi:order&gt;</span>
+<span class="tag">&lt;/sdi:orders&gt;</span>
+</span></code></pre></div></p>
+
+
+	<a name="Method-setProduct"></a>
+<h2 >Method setProduct<a href="#Method-setProduct" class="wiki-anchor">&para;</a></h2>
+
+
+	<p>URL: /index.php?option=com_easysdi_shop&#38;task=extract.setProduct</p>
+
+
+	<a name="Inputs-2"></a>
+<h3 >Inputs<a href="#Inputs-2" class="wiki-anchor">&para;</a></h3>
+
+
+	<p style="padding-left:1em;"><strong>XSD</strong><br />The 'xml' input is <strong>mandatory</strong>, it must validate the xsd: <a class="external" href="http://www.easysdi.org/2011/sdi/setproductparameters.xsd">http://www.easysdi.org/2011/sdi/setproductparameters.xsd</a></p>
+
+
+	<p style="padding-left:1em;"><strong>Extra</strong><br />In case of a local storage, you have to send the extraction file side of the xml. <br />The file input name is 'file' and must contain the binary's content of the file.</p>
+
+
+	<p style="padding-left:1em;"><strong>Sample</strong></p>
+
+
+	<p style="padding-left:1em;"><a class="collapsible collapsed" href="#" id="collapse-f318c5d2-show" onclick="$(&#x27;#collapse-f318c5d2-show, #collapse-f318c5d2-hide&#x27;).toggle(); $(&#x27;#collapse-f318c5d2&#x27;).fadeToggle(150);; return false;">Display the xml sample</a><a class="collapsible" href="#" id="collapse-f318c5d2-hide" onclick="$(&#x27;#collapse-f318c5d2-show, #collapse-f318c5d2-hide&#x27;).toggle(); $(&#x27;#collapse-f318c5d2&#x27;).fadeToggle(150);; return false;" style="display:none;">Display the xml sample</a><div class="collapsed-text" id="collapse-f318c5d2" style="display:none;"><pre><code class="XML syntaxhl"><span class="CodeRay"><span class="comment">&lt;!-- Rejection case --&gt;</span>
+<span class="preprocessor">&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?&gt;</span>
+<span class="tag">&lt;sdi:product</span> <span class="attribute-name">xmlns:sdi</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">http://www.easysdi.org/2011/sdi</span><span class="delimiter">&quot;</span></span> 
+            <span class="attribute-name">xmlns:xsi</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">http://www.w3.org/2001/XMLSchema-instance</span><span class="delimiter">&quot;</span></span> 
+            <span class="attribute-name">xsi:schemaLocation</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">http://www.easysdi.org/2011/sdi/setproductparameters.xsd</span><span class="delimiter">&quot;</span></span> 
+            <span class="attribute-name">guid</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">708e932b-81c3-2ce4-b907-ed07e61ac5f9</span><span class="delimiter">&quot;</span></span> 
+            <span class="attribute-name">xsi:type</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">sdi:rejection</span><span class="delimiter">&quot;</span></span><span class="tag">&gt;</span>
+    <span class="tag">&lt;sdi:order&gt;</span>677587e2-057f-0144-ddc1-9feca766448f<span class="tag">&lt;/sdi:order&gt;</span>
+    <span class="tag">&lt;sdi:state&gt;</span>rejected<span class="tag">&lt;/sdi:state&gt;</span>
+    <span class="comment">&lt;!-- remark is mandatory --&gt;</span>
+    <span class="tag">&lt;sdi:remark&gt;</span>the reason why the supplier reject this product<span class="tag">&lt;/sdi:remark&gt;</span>
+<span class="tag">&lt;/sdi:product&gt;</span>
+
+<span class="comment">&lt;!-- Estimation available case --&gt;</span>
+<span class="preprocessor">&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?&gt;</span>
+<span class="tag">&lt;sdi:product</span> <span class="attribute-name">xmlns:sdi</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">http://www.easysdi.org/2011/sdi</span><span class="delimiter">&quot;</span></span> 
+            <span class="attribute-name">xmlns:xsi</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">http://www.w3.org/2001/XMLSchema-instance</span><span class="delimiter">&quot;</span></span> 
+            <span class="attribute-name">xsi:schemaLocation</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">http://www.easysdi.org/2011/sdi/setproductparameters.xsd</span><span class="delimiter">&quot;</span></span> 
+            <span class="attribute-name">guid</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">5d23c0a1-3ea7-5ef4-d582-8cfbdf360fd8</span><span class="delimiter">&quot;</span></span> 
+            <span class="attribute-name">xsi:type</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">sdi:estimation</span><span class="delimiter">&quot;</span></span><span class="tag">&gt;</span>
+    <span class="tag">&lt;sdi:order&gt;</span>00fb3f71-e85a-4b62-86f9-982d978b0ca6<span class="tag">&lt;/sdi:order&gt;</span>
+    <span class="tag">&lt;sdi:state&gt;</span>available<span class="tag">&lt;/sdi:state&gt;</span>
+    <span class="comment">&lt;!-- remark is not mandatory --&gt;</span>
+    <span class="tag">&lt;sdi:remark&gt;</span>the supplier can add a remark<span class="tag">&lt;/sdi:remark&gt;</span>
+    <span class="comment">&lt;!-- price given in TTC - the rounding rule will be applied - currency is defined at platform level and mentionned in getOrders --&gt;</span>
+    <span class="tag">&lt;sdi:fee&gt;</span>12.91<span class="tag">&lt;/sdi:fee&gt;</span>
+<span class="tag">&lt;/sdi:product&gt;</span>
+
+<span class="comment">&lt;!-- Order available with local storage and predefined price case --&gt;</span>
+<span class="preprocessor">&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?&gt;</span>
+<span class="tag">&lt;sdi:product</span> <span class="attribute-name">xmlns:sdi</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">http://www.easysdi.org/2011/sdi</span><span class="delimiter">&quot;</span></span> 
+            <span class="attribute-name">xmlns:xsi</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">http://www.w3.org/2001/XMLSchema-instance</span><span class="delimiter">&quot;</span></span> 
+            <span class="attribute-name">xsi:schemaLocation</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">http://www.easysdi.org/2011/sdi/setproductparameters.xsd</span><span class="delimiter">&quot;</span></span> 
+            <span class="attribute-name">guid</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">5d23c0a1-3ea7-5ef4-d582-8cfbdf360fd8</span><span class="delimiter">&quot;</span></span> 
+            <span class="attribute-name">xsi:type</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">sdi:localAndPredefined</span><span class="delimiter">&quot;</span></span><span class="tag">&gt;</span>
+    <span class="tag">&lt;sdi:order&gt;</span>00fb3f71-e85a-4b62-86f9-982d978b0ca6<span class="tag">&lt;/sdi:order&gt;</span>
+    <span class="tag">&lt;sdi:state&gt;</span>available<span class="tag">&lt;/sdi:state&gt;</span>
+    <span class="comment">&lt;!-- remark is not mandatory --&gt;</span>
+    <span class="tag">&lt;sdi:remark&gt;</span>the supplier can add a remark<span class="tag">&lt;/sdi:remark&gt;</span>
+    <span class="comment">&lt;!-- file is posted at same time as XML --&gt;</span>
+    <span class="tag">&lt;sdi:storage&gt;</span>local<span class="tag">&lt;/sdi:storage&gt;</span>
+    <span class="tag">&lt;sdi:filename&gt;</span>archive.zip<span class="tag">&lt;/sdi:filename&gt;</span>
+<span class="tag">&lt;/sdi:product&gt;</span>
+
+<span class="comment">&lt;!-- Order available with remote storage and predefined price case --&gt;</span>
+<span class="preprocessor">&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?&gt;</span>
+<span class="tag">&lt;sdi:product</span> <span class="attribute-name">xmlns:sdi</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">http://www.easysdi.org/2011/sdi</span><span class="delimiter">&quot;</span></span> 
+            <span class="attribute-name">xmlns:xsi</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">http://www.w3.org/2001/XMLSchema-instance</span><span class="delimiter">&quot;</span></span> 
+            <span class="attribute-name">xsi:schemaLocation</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">http://www.easysdi.org/2011/sdi/setproductparameters.xsd</span><span class="delimiter">&quot;</span></span> 
+            <span class="attribute-name">guid</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">5d23c0a1-3ea7-5ef4-d582-8cfbdf360fd8</span><span class="delimiter">&quot;</span></span> 
+            <span class="attribute-name">xsi:type</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">sdi:remoteAndPredefined</span><span class="delimiter">&quot;</span></span> <span class="tag">&gt;</span>
+    <span class="tag">&lt;sdi:order&gt;</span>00fb3f71-e85a-4b62-86f9-982d978b0ca6<span class="tag">&lt;/sdi:order&gt;</span>
+    <span class="tag">&lt;sdi:state</span> <span class="tag">&gt;</span>available<span class="tag">&lt;/sdi:state&gt;</span>
+    <span class="comment">&lt;!-- remark is not mandatory --&gt;</span>
+    <span class="tag">&lt;sdi:remark&gt;</span>the supplier can add a remark<span class="tag">&lt;/sdi:remark&gt;</span>
+    <span class="comment">&lt;!-- file is posted at same time as XML --&gt;</span>
+    <span class="tag">&lt;sdi:storage</span> <span class="tag">&gt;</span>remote<span class="tag">&lt;/sdi:storage&gt;</span>
+    <span class="tag">&lt;sdi:filename&gt;</span>archive.zip<span class="tag">&lt;/sdi:filename&gt;</span>
+    <span class="tag">&lt;sdi:fileurl&gt;</span>url_to_the_file<span class="tag">&lt;/sdi:fileurl&gt;</span>
+    <span class="tag">&lt;sdi:filesize</span> <span class="attribute-name">unit</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">o</span><span class="delimiter">&quot;</span></span><span class="tag">&gt;</span>42<span class="tag">&lt;/sdi:filesize&gt;</span>
+<span class="tag">&lt;/sdi:product&gt;</span>
+
+<span class="comment">&lt;!-- Order available with local storage and fee without profile case --&gt;</span>
+<span class="preprocessor">&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?&gt;</span>
+<span class="tag">&lt;sdi:product</span> <span class="attribute-name">xmlns:sdi</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">http://www.easysdi.org/2011/sdi</span><span class="delimiter">&quot;</span></span> 
+            <span class="attribute-name">xmlns:xsi</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">http://www.w3.org/2001/XMLSchema-instance</span><span class="delimiter">&quot;</span></span> 
+            <span class="attribute-name">xsi:schemaLocation</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">http://www.easysdi.org/2011/sdi/setproductparameters.xsd</span><span class="delimiter">&quot;</span></span> 
+            <span class="attribute-name">guid</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">5d23c0a1-3ea7-5ef4-d582-8cfbdf360fd8</span><span class="delimiter">&quot;</span></span> 
+            <span class="attribute-name">xsi:type</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">sdi:localAndFee</span><span class="delimiter">&quot;</span></span>  <span class="tag">&gt;</span>
+    <span class="tag">&lt;sdi:order&gt;</span>00fb3f71-e85a-4b62-86f9-982d978b0ca6<span class="tag">&lt;/sdi:order&gt;</span>
+    <span class="tag">&lt;sdi:state&gt;</span>available<span class="tag">&lt;/sdi:state&gt;</span>
+    <span class="comment">&lt;!-- remark is not mandatory --&gt;</span>
+    <span class="tag">&lt;sdi:remark&gt;</span>the supplier can add a remark<span class="tag">&lt;/sdi:remark&gt;</span>
+    <span class="comment">&lt;!-- price given in TTC - the rounding rule will be applied - currency is defined at platform level and mentionned in getOrders --&gt;</span>
+    <span class="tag">&lt;sdi:fee&gt;</span>12.91<span class="tag">&lt;/sdi:fee&gt;</span>
+    <span class="comment">&lt;!-- file is posted at same time as XML --&gt;</span>
+    <span class="tag">&lt;sdi:storage&gt;</span>local<span class="tag">&lt;/sdi:storage&gt;</span>
+    <span class="tag">&lt;sdi:filename&gt;</span>archive.zip<span class="tag">&lt;/sdi:filename&gt;</span>
+<span class="tag">&lt;/sdi:product&gt;</span>
+
+<span class="comment">&lt;!-- Order available with remote storage and fee without profile case --&gt;</span>
+<span class="preprocessor">&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?&gt;</span>
+<span class="tag">&lt;sdi:product</span> <span class="attribute-name">xmlns:sdi</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">http://www.easysdi.org/2011/sdi</span><span class="delimiter">&quot;</span></span> 
+            <span class="attribute-name">xmlns:xsi</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">http://www.w3.org/2001/XMLSchema-instance</span><span class="delimiter">&quot;</span></span> 
+            <span class="attribute-name">xsi:schemaLocation</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">http://www.easysdi.org/2011/sdi/setproductparameters.xsd</span><span class="delimiter">&quot;</span></span> 
+            <span class="attribute-name">guid</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">5d23c0a1-3ea7-5ef4-d582-8cfbdf360fd8</span><span class="delimiter">&quot;</span></span> 
+            <span class="attribute-name">xsi:type</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">sdi:remoteAndFee</span><span class="delimiter">&quot;</span></span>  <span class="tag">&gt;</span>
+    <span class="tag">&lt;sdi:order&gt;</span>00fb3f71-e85a-4b62-86f9-982d978b0ca6<span class="tag">&lt;/sdi:order&gt;</span>
+    <span class="tag">&lt;sdi:state</span> <span class="tag">&gt;</span>available<span class="tag">&lt;/sdi:state&gt;</span>
+    <span class="comment">&lt;!-- remark is not mandatory --&gt;</span>
+    <span class="tag">&lt;sdi:remark&gt;</span>the supplier can add a remark<span class="tag">&lt;/sdi:remark&gt;</span>
+    <span class="comment">&lt;!-- price given in TTC - the rounding rule will be applied - currency is defined at platform level and mentionned in getOrders --&gt;</span>
+    <span class="tag">&lt;sdi:fee&gt;</span>12.91<span class="tag">&lt;/sdi:fee&gt;</span>
+    <span class="comment">&lt;!-- file is posted at same time as XML --&gt;</span>
+    <span class="tag">&lt;sdi:storage&gt;</span>remote<span class="tag">&lt;/sdi:storage&gt;</span>
+    <span class="tag">&lt;sdi:filename&gt;</span>archive.zip<span class="tag">&lt;/sdi:filename&gt;</span>
+    <span class="tag">&lt;sdi:fileurl&gt;</span>url_to_the_file<span class="tag">&lt;/sdi:fileurl&gt;</span>
+    <span class="tag">&lt;sdi:filesize</span> <span class="attribute-name">unit</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">o</span><span class="delimiter">&quot;</span></span><span class="tag">&gt;</span>42<span class="tag">&lt;/sdi:filesize&gt;</span>
+<span class="tag">&lt;/sdi:product&gt;</span>
+</span></code></pre></div></p>
+
+
+	<a name="Outputs-2"></a>
+<h3 >Outputs<a href="#Outputs-2" class="wiki-anchor">&para;</a></h3>
+
+
+	<p style="padding-left:1em;"><strong>XSD</strong><br />The setProduct output validate the xsd: <a class="external" href="http://www.easysdi.org/2011/sdi/setproduct.xsd">http://www.easysdi.org/2011/sdi/setproduct.xsd</a></p>
+
+
+	<p style="padding-left:1em;"><strong>Sample</strong></p>
+
+
+	<p style="padding-left:1em;"><a class="collapsible collapsed" href="#" id="collapse-fb3e0f88-show" onclick="$(&#x27;#collapse-fb3e0f88-show, #collapse-fb3e0f88-hide&#x27;).toggle(); $(&#x27;#collapse-fb3e0f88&#x27;).fadeToggle(150);; return false;">Display the xml sample</a><a class="collapsible" href="#" id="collapse-fb3e0f88-hide" onclick="$(&#x27;#collapse-fb3e0f88-show, #collapse-fb3e0f88-hide&#x27;).toggle(); $(&#x27;#collapse-fb3e0f88&#x27;).fadeToggle(150);; return false;" style="display:none;">Display the xml sample</a><div class="collapsed-text" id="collapse-fb3e0f88" style="display:none;"><pre><code class="XML syntaxhl"><span class="CodeRay"><span class="preprocessor">&lt;?xml version=&quot;1.0&quot; encoding=&quot;utf-8&quot;?&gt;</span>
+<span class="tag">&lt;sdi:success</span> 
+    <span class="attribute-name">xmlns:sdi</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">http://www.easysdi.org/2011/sdi</span><span class="delimiter">&quot;</span></span> 
+    <span class="attribute-name">xmlns:xsi</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">http://www.w3.org/2001/XMLSchema-instance</span><span class="delimiter">&quot;</span></span> <span class="attribute-name">xsi:schemaLocation</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">http://www.easysdi.org/2011/sdi/setproduct.xsd</span><span class="delimiter">&quot;</span></span><span class="tag">&gt;</span>
+    <span class="tag">&lt;sdi:code&gt;</span>200<span class="tag">&lt;/sdi:code&gt;</span>
+    <span class="tag">&lt;sdi:message&gt;</span>Product updated<span class="tag">&lt;/sdi:message&gt;</span>
+    <span class="tag">&lt;sdi:order</span> <span class="attribute-name">guid</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">677587e2-057f-0144-ddc1-9feca766448f</span><span class="delimiter">&quot;</span></span><span class="tag">&gt;</span>
+        <span class="tag">&lt;sdi:name&gt;</span>order name<span class="tag">&lt;/sdi:name&gt;</span>
+    <span class="tag">&lt;/sdi:order&gt;</span>
+    <span class="tag">&lt;sdi:product</span> <span class="attribute-name">guid</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">708e932b-81c3-2ce4-b907-ed07e61ac5f9</span><span class="delimiter">&quot;</span></span><span class="tag">&gt;</span>
+        <span class="tag">&lt;sdi:name&gt;</span>product name<span class="tag">&lt;/sdi:name&gt;</span>
+    <span class="tag">&lt;/sdi:product&gt;</span>
+<span class="tag">&lt;/sdi:success&gt;</span>
+</span></code></pre></div></p>
+
+
+	<a name="Exception"></a>
+<h2 >Exception<a href="#Exception" class="wiki-anchor">&para;</a></h2>
+
+
+	<a name="Status-Explanation"></a>
+<h3 >Status Explanation<a href="#Status-Explanation" class="wiki-anchor">&para;</a></h3>
+
+
+	<p style="padding-left:1em;">Both methods could fall into an error for various reasons ; here is the explanation for each one:</p>
+
+
+	<table>
+		<tr>
+			<th>Code </th>
+			<th>Message </th>
+			<th>Details </th>
+			<th>Explanation </th>
+		</tr>
+		<tr>
+			<td> 200 </td>
+			<td> OK </td>
+			<td> </td>
+			<td> </td>
+		</tr>
+		<tr>
+			<td> 400 </td>
+			<td> Bad Request </td>
+			<td> The given XML is not valid. Please consult the XSD : &lt;xsd_url&gt; </td>
+			<td> The XSD cannot validate the 'xml' input </td>
+		</tr>
+		<tr>
+			<td> 401 </td>
+			<td> Unauthorized </td>
+			<td> </td>
+			<td> The authentication failed </td>
+		</tr>
+		<tr>
+			<td> 403 </td>
+			<td> Forbidden </td>
+			<td> You cannot update this product </td>
+			<td> You can't update a product you don't own </td>
+		</tr>
+		<tr>
+			<td rowspan="5">409 </td>
+			<td rowspan="5">Conflict </td>
+			<td> The product you are trying to update has already been updated </td>
+			<td> </td>
+		</tr>
+		<tr>
+			<td> Couple product/order integrity violation </td>
+			<td> The requested product is not part of the requested order </td>
+		</tr>
+		<tr>
+			<td> Unit size not recognized </td>
+			<td rowspan="3">Note: should never fall in this cases with xsd validation </td>
+		</tr>
+		<tr>
+			<td> Product state not recognized </td>
+		</tr>
+		<tr>
+			<td> Product storage not recognized </td>
+		</tr>
+		<tr>
+			<td rowspan="13">500 </td>
+			<td rowspan="13">Internal Server Error </td>
+			<td> Cannot load the XML </td>
+			<td> The XML cannot be loaded for internal reason : contact the easySDI Platform administrator </td>
+		</tr>
+		<tr>
+			<td> Cannot load the requested product </td>
+			<td> The product cannot be retrieved in the db </td>
+		</tr>
+		<tr>
+			<td> Cannot load the requested order </td>
+			<td> The order cannot be retrieved in the db </td>
+		</tr>
+		<tr>
+			<td> Cannot load the requested pricing product </td>
+			<td> The pricing data for the ordered product cannot be retrieved in the db </td>
+		</tr>
+		<tr>
+			<td> Cannot load the requested pricing supplier </td>
+			<td> The pricing data for the ordered product's supplier cannot be retrieve in the db </td>
+		</tr>
+		<tr>
+			<td> Cannot create the required folder </td>
+			<td> The order response folder configured in the Shop component is missing and cannot be created </td>
+		</tr>
+		<tr>
+			<td> Cannot save uploaded file </td>
+			<td> </td>
+		</tr>
+		<tr>
+			<td> Cannot update order diffusion </td>
+			<td> The ordered product cannot be updated </td>
+		</tr>
+		<tr>
+			<td> Cannot update pricing order supplier product </td>
+			<td> The pricing data for the ordered product cannot be updated </td>
+		</tr>
+		<tr>
+			<td> Cannot update pricing order supplier </td>
+			<td> The pricing data for the ordered product's supplier cannot be updated </td>
+		</tr>
+		<tr>
+			<td> Cannot update pricing order </td>
+			<td> The order pricing data cannot be updated </td>
+		</tr>
+		<tr>
+			<td> (mixed) </td>
+			<td> Error while validating an XML against an XSD or saving an uploaded file </td>
+		</tr>
+	</table>
+
+
+
+
+	<a name="Sample"></a>
+<h3 >Sample<a href="#Sample" class="wiki-anchor">&para;</a></h3>
+
+
+	<p style="padding-left:1em;"><a class="collapsible collapsed" href="#" id="collapse-03d6ee1a-show" onclick="$(&#x27;#collapse-03d6ee1a-show, #collapse-03d6ee1a-hide&#x27;).toggle(); $(&#x27;#collapse-03d6ee1a&#x27;).fadeToggle(150);; return false;">Display the xml sample</a><a class="collapsible" href="#" id="collapse-03d6ee1a-hide" onclick="$(&#x27;#collapse-03d6ee1a-show, #collapse-03d6ee1a-hide&#x27;).toggle(); $(&#x27;#collapse-03d6ee1a&#x27;).fadeToggle(150);; return false;" style="display:none;">Display the xml sample</a><div class="collapsed-text" id="collapse-03d6ee1a" style="display:none;"><pre><code class="XML syntaxhl"><span class="CodeRay"><span class="preprocessor">&lt;?xml version=&quot;1.0&quot; encoding=&quot;utf-8&quot;?&gt;</span>
+<span class="tag">&lt;sdi:exception</span> 
+    <span class="attribute-name">xmlns:sdi</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">http://www.easysdi.org/2011/sdi</span><span class="delimiter">&quot;</span></span> 
+    <span class="attribute-name">xmlns:xsi</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">http://www.w3.org/2001/XMLSchema-instance</span><span class="delimiter">&quot;</span></span> <span class="attribute-name">xsi:schemaLocation</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">http://www.easysdi.org/2011/sdi/exception.xsd</span><span class="delimiter">&quot;</span></span><span class="tag">&gt;</span>
+    <span class="tag">&lt;sdi:code&gt;</span>500<span class="tag">&lt;/sdi:code&gt;</span>
+    <span class="tag">&lt;sdi:message&gt;</span>Internal Server Error<span class="tag">&lt;/sdi:message&gt;</span>
+    <span class="tag">&lt;sdi:details&gt;</span>Cannot load the requested product<span class="tag">&lt;/sdi:details&gt;</span>
+<span class="tag">&lt;/sdi:exception&gt;</span>
+</span></code></pre></div></p>
+</div>
+
+
+
+
+
+
+
+
+        
+        <div style="clear:both;"></div>
+    </div>
+</div>
+</div>
+
+<div id="ajax-indicator" style="display:none;"><span>Chargement...</span></div>
+<div id="ajax-modal" style="display:none;"></div>
+
+<div id="footer">
+  <div class="bgl"><div class="bgr">
+    Powered by <a href="http://www.redmine.org/">Redmine</a> &copy; 2006-2014 Jean-Philippe Lang
+  </div></div>
+</div>
+</div>
+</div>
+
+</body>
+
+<!-- Mirrored from forge.easysdi.org/projects/easysdi/wiki/4_shop_rest_430 by HTTrack Website Copier/3.x [XR&CO'2014], Wed, 29 Jan 2020 11:24:04 GMT -->
+</html>

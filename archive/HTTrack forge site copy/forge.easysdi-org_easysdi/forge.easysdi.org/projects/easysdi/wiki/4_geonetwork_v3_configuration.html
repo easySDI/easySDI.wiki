@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<!-- Mirrored from forge.easysdi.org/projects/easysdi/wiki/4_geonetwork_v3_configuration by HTTrack Website Copier/3.x [XR&CO'2014], Wed, 29 Jan 2020 11:24:04 GMT -->
+<!-- Added by HTTrack --><meta http-equiv="content-type" content="text/html;charset=utf-8" /><!-- /Added by HTTrack -->
+<head>
+<meta charset="utf-8" />
+<title>4 geonetwork v3 configuration - easySDI - easySDI Forge</title>
+<meta name="description" content="Redmine" />
+<meta name="keywords" content="issue,bug,tracker" />
+<meta content="authenticity_token" name="csrf-param" />
+<meta content="KSbySdagXxOr/RIWnDaa7ws08VWjS/k1zNEJmufwces=" name="csrf-token" />
+<link rel='shortcut icon' href='https://forge.easysdi.org/favicon.ico?1413918776' />
+<link href="../../../stylesheets/jquery/jquery-ui-1.9.28dfc.css?1413918776" media="all" rel="stylesheet" type="text/css" />
+<link href="../../../themes/easysdi/stylesheets/applicationa60a.css?1406896293" media="all" rel="stylesheet" type="text/css" />
+
+<script src="../../../javascripts/jquery-1.8.3-ui-1.9.2-ujs-2.0.38dfc.js?1413918776" type="text/javascript"></script>
+<script src="../../../javascripts/application8dfc.js?1413918776" type="text/javascript"></script>
+<script type="text/javascript">
+//<![CDATA[
+$(window).load(function(){ warnLeavingUnsaved('Cette page contient du texte non sauvegardé qui sera perdu si vous quittez la page.'); });
+//]]>
+</script>
+
+
+<!-- page specific tags -->
+</head>
+<body class="theme-Easysdi project-easysdi controller-wiki action-show">
+<div id="wrapper">
+<div id="wrapper2">
+<div id="wrapper3">
+<div id="top-menu">
+    <div id="account">
+        <ul><li><a href="https://forge.easysdi.org/login" class="login">Connexion</a></li></ul>    </div>
+    
+    <ul><li><a href="https://forge.easysdi.org/" class="home">Accueil</a></li>
+<li><a href="https://forge.easysdi.org/projects" class="projects">Projets</a></li>
+<li><a href="http://www.redmine.org/guide" class="help">Aide</a></li></ul></div>
+
+<div id="header">
+    <div id="quick-search">
+        <form accept-charset="UTF-8" action="https://forge.easysdi.org/projects/easysdi/search" method="get"><div style="margin:0;padding:0;display:inline"><input name="utf8" type="hidden" value="&#x2713;" /></div>
+        <input name="wiki_pages" type="hidden" value="1" />
+        <label for='q'>
+          <a href="../search.html" accesskey="4">Recherche</a>:
+        </label>
+        <input accesskey="f" class="small" id="q" name="q" size="20" type="text" />
+</form>        
+    </div>
+
+    <h1>easySDI</h1>
+
+    <div id="main-menu">
+        <ul><li><a href="../../easysdi.html" class="overview">Aperçu</a></li>
+<li><a href="https://forge.easysdi.org/projects/easysdi/activity" class="activity">Activité</a></li>
+<li><a href="../roadmap.html" class="roadmap">Roadmap</a></li>
+<li><a href="https://forge.easysdi.org/projects/easysdi/issues" class="issues">Demandes</a></li>
+<li><a href="../news.html" class="news">Annonces</a></li>
+<li><a href="Documentation.html" class="wiki selected">Wiki</a></li>
+<li><a href="../boards.html" class="boards">Forums</a></li>
+<li><a href="../files.html" class="files">Fichiers</a></li>
+<li><a href="https://forge.easysdi.org/projects/easysdi/repository" class="repository">Dépôt</a></li></ul>
+    </div>
+</div>
+
+<div id="main" class="">
+    <div id="sidebar">
+          
+<h3>Wiki</h3>
+<ul>
+  <li><a href="Documentation.html">Page de démarrage</a></li>
+  <li><a href="index.html">Index par titre</a></li>
+  <li><a href="date_index.html">Index par date</a></li>
+</ul>
+
+
+        
+    </div>
+
+    <div id="content">
+        
+        <div class="contextual">
+  
+  
+  
+  
+  
+  
+
+</div>
+
+
+
+
+<div class="wiki wiki-page">
+  <a name="EasySDI-v43-GeoNetwork-v31-configuration"></a>
+<h1 >EasySDI v4.3+ GeoNetwork v3.1+ configuration<a href="#EasySDI-v43-GeoNetwork-v31-configuration" class="wiki-anchor">&para;</a></h1>
+
+
+<pre>
+WARNING:
+This page is for testing purpose only, GeoNetwork v3 is not yet officially supported !
+</pre>
+
+	<ul class="toc"><li><a href="#EasySDI-v43-GeoNetwork-v31-configuration">EasySDI v4.3+ GeoNetwork v3.1+ configuration</a><ul><li><a href="#Database-configuration">Database configuration</a></li><li><a href="#Field-indexing-for-easySDI-search">Field indexing for easySDI search</a></li><li><a href="#Configuring-Geonetwork-to-allow-EasySDI-metadatas-to-be-harvested">Configuring Geonetwork to allow EasySDI metadatas to be harvested</a></li></ul></li></ul>
+
+
+	<p>This page is intended for GeoNetwork 3, if you use GeoNetwork 2 see here: <a href="Geonetwork_configuration.html" class="wiki-page">GeoNetwork 2.6.3 configuration</a></p>
+
+
+	<a name="Database-configuration"></a>
+<h2 >Database configuration<a href="#Database-configuration" class="wiki-anchor">&para;</a></h2>
+
+
+By default, Geonetwork stores metadata in an H2 database. It is recommanded to change the database configuration to a more 'accessible' database like PostgreSQL or MySQL.<br />This configuration has to be done in:
+	<ul>
+	<li><code>webapps/geonetwork/WEB-INF/config-db/jdbc.properties</code> (to set host, password,etc see <code>README.md</code> in the same folder)</li>
+		<li><code>webapps/geonetwork/WEB-INF/config-node/srv.xml</code> (to set the correct DB driver)</li>
+	</ul>
+
+
+	<p>For more details on GeoNetwork installation and configuration see official documentation here : <a class="external" href="http://geonetwork-opensource.org/docs.html">http://geonetwork-opensource.org/docs.html</a></p>
+
+
+	<a name="Field-indexing-for-easySDI-search"></a>
+<h2 >Field indexing for easySDI search<a href="#Field-indexing-for-easySDI-search" class="wiki-anchor">&para;</a></h2>
+
+
+	<p>In <strong>webapps/geonetwork/WEB-INF/data/config/schema_plugins/iso19139/index-fields</strong> create a file named <strong>index-subtemplate-easysdi.xsl</strong><br />Containing:</p>
+
+
+<pre>
+<code class="xml syntaxhl"><span class="CodeRay"><span class="preprocessor">&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot; ?&gt;</span>
+<span class="tag">&lt;xsl:stylesheet</span> <span class="attribute-name">version</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">2.0</span><span class="delimiter">&quot;</span></span> 
+  <span class="attribute-name">xmlns:gmd</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">http://www.isotc211.org/2005/gmd</span><span class="delimiter">&quot;</span></span> 
+  <span class="attribute-name">xmlns:gco</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">http://www.isotc211.org/2005/gco</span><span class="delimiter">&quot;</span></span> 
+  <span class="attribute-name">xmlns:gml</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">http://www.opengis.net/gml</span><span class="delimiter">&quot;</span></span> 
+  <span class="attribute-name">xmlns:srv</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">http://www.isotc211.org/2005/srv</span><span class="delimiter">&quot;</span></span> 
+  <span class="attribute-name">xmlns:geonet</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">http://www.fao.org/geonetwork</span><span class="delimiter">&quot;</span></span> 
+  <span class="attribute-name">xmlns:xsl</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">http://www.w3.org/1999/XSL/Transform</span><span class="delimiter">&quot;</span></span> 
+  <span class="attribute-name">xmlns:gmx</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">http://www.isotc211.org/2005/gmx</span><span class="delimiter">&quot;</span></span> 
+  <span class="attribute-name">xmlns:skos</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">http://www.w3.org/2004/02/skos/core#</span><span class="delimiter">&quot;</span></span> 
+  <span class="attribute-name">xmlns:sdi</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">http://www.easysdi.org/2011/sdi</span><span class="delimiter">&quot;</span></span><span class="tag">&gt;</span>
+  <span class="comment">&lt;!-- easySDI platform fields --&gt;</span>
+    <span class="tag">&lt;xsl:template</span> <span class="attribute-name">mode</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">index</span><span class="delimiter">&quot;</span></span> <span class="attribute-name">match</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">//sdi:platform</span><span class="delimiter">&quot;</span></span><span class="tag">&gt;</span>
+        <span class="tag">&lt;xsl:for-each</span> <span class="attribute-name">select</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">@guid</span><span class="delimiter">&quot;</span></span><span class="tag">&gt;</span>
+            <span class="tag">&lt;Field</span> <span class="attribute-name">name</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">platform</span><span class="delimiter">&quot;</span></span> <span class="attribute-name">string</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">{string(.)}</span><span class="delimiter">&quot;</span></span> <span class="attribute-name">store</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">true</span><span class="delimiter">&quot;</span></span> <span class="attribute-name">index</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">true</span><span class="delimiter">&quot;</span></span><span class="tag">/&gt;</span>
+        <span class="tag">&lt;/xsl:for-each&gt;</span>
+        <span class="tag">&lt;xsl:for-each</span> <span class="attribute-name">select</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">@harvested</span><span class="delimiter">&quot;</span></span><span class="tag">&gt;</span>
+            <span class="tag">&lt;Field</span> <span class="attribute-name">name</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">harvested</span><span class="delimiter">&quot;</span></span> <span class="attribute-name">string</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">{string(.)}</span><span class="delimiter">&quot;</span></span> <span class="attribute-name">store</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">true</span><span class="delimiter">&quot;</span></span> <span class="attribute-name">index</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">true</span><span class="delimiter">&quot;</span></span><span class="tag">/&gt;</span>
+        <span class="tag">&lt;/xsl:for-each&gt;</span>
+        <span class="tag">&lt;xsl:for-each</span> <span class="attribute-name">select</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">sdi:resource/@type</span><span class="delimiter">&quot;</span></span><span class="tag">&gt;</span>
+            <span class="tag">&lt;Field</span> <span class="attribute-name">name</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">resourcetype</span><span class="delimiter">&quot;</span></span> <span class="attribute-name">string</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">{string(.)}</span><span class="delimiter">&quot;</span></span> <span class="attribute-name">store</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">true</span><span class="delimiter">&quot;</span></span> <span class="attribute-name">index</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">true</span><span class="delimiter">&quot;</span></span><span class="tag">/&gt;</span>
+        <span class="tag">&lt;/xsl:for-each&gt;</span>
+        <span class="tag">&lt;xsl:for-each</span> <span class="attribute-name">select</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">sdi:resource/@name</span><span class="delimiter">&quot;</span></span><span class="tag">&gt;</span>
+            <span class="tag">&lt;Field</span> <span class="attribute-name">name</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">resourcename</span><span class="delimiter">&quot;</span></span> <span class="attribute-name">string</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">{string(.)}</span><span class="delimiter">&quot;</span></span> <span class="attribute-name">store</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">true</span><span class="delimiter">&quot;</span></span> <span class="attribute-name">index</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">true</span><span class="delimiter">&quot;</span></span><span class="tag">/&gt;</span>
+        <span class="tag">&lt;/xsl:for-each&gt;</span>
+        <span class="tag">&lt;xsl:for-each</span> <span class="attribute-name">select</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">sdi:resource/@organism</span><span class="delimiter">&quot;</span></span><span class="tag">&gt;</span>
+            <span class="tag">&lt;Field</span> <span class="attribute-name">name</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">resourceorganism</span><span class="delimiter">&quot;</span></span> <span class="attribute-name">string</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">{string(.)}</span><span class="delimiter">&quot;</span></span> <span class="attribute-name">store</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">true</span><span class="delimiter">&quot;</span></span> <span class="attribute-name">index</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">true</span><span class="delimiter">&quot;</span></span><span class="tag">/&gt;</span>
+        <span class="tag">&lt;/xsl:for-each&gt;</span>
+        <span class="tag">&lt;xsl:for-each</span> <span class="attribute-name">select</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">sdi:resource/@scope</span><span class="delimiter">&quot;</span></span><span class="tag">&gt;</span>
+            <span class="tag">&lt;Field</span> <span class="attribute-name">name</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">scope</span><span class="delimiter">&quot;</span></span> <span class="attribute-name">string</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">{string(.)}</span><span class="delimiter">&quot;</span></span> <span class="attribute-name">store</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">true</span><span class="delimiter">&quot;</span></span> <span class="attribute-name">index</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">true</span><span class="delimiter">&quot;</span></span><span class="tag">/&gt;</span>
+        <span class="tag">&lt;/xsl:for-each&gt;</span>
+        <span class="tag">&lt;xsl:for-each</span> <span class="attribute-name">select</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">sdi:resource/sdi:users/sdi:user/@guid</span><span class="delimiter">&quot;</span></span><span class="tag">&gt;</span>
+            <span class="tag">&lt;Field</span> <span class="attribute-name">name</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">sdiuser</span><span class="delimiter">&quot;</span></span> <span class="attribute-name">string</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">{string(.)}</span><span class="delimiter">&quot;</span></span> <span class="attribute-name">store</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">true</span><span class="delimiter">&quot;</span></span> <span class="attribute-name">index</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">true</span><span class="delimiter">&quot;</span></span><span class="tag">/&gt;</span>
+        <span class="tag">&lt;/xsl:for-each&gt;</span>
+        <span class="tag">&lt;xsl:for-each</span> <span class="attribute-name">select</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">sdi:resource/sdi:organisms/sdi:organism/@guid</span><span class="delimiter">&quot;</span></span><span class="tag">&gt;</span>
+            <span class="tag">&lt;Field</span> <span class="attribute-name">name</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">sdiorganism</span><span class="delimiter">&quot;</span></span> <span class="attribute-name">string</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">{string(.)}</span><span class="delimiter">&quot;</span></span> <span class="attribute-name">store</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">true</span><span class="delimiter">&quot;</span></span> <span class="attribute-name">index</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">true</span><span class="delimiter">&quot;</span></span><span class="tag">/&gt;</span>
+        <span class="tag">&lt;/xsl:for-each&gt;</span>
+        <span class="tag">&lt;xsl:for-each</span> <span class="attribute-name">select</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">sdi:resource/sdi:categories/sdi:category/@guid</span><span class="delimiter">&quot;</span></span><span class="tag">&gt;</span>
+            <span class="tag">&lt;Field</span> <span class="attribute-name">name</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">sdicategory</span><span class="delimiter">&quot;</span></span> <span class="attribute-name">string</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">{string(.)}</span><span class="delimiter">&quot;</span></span> <span class="attribute-name">store</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">true</span><span class="delimiter">&quot;</span></span> <span class="attribute-name">index</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">true</span><span class="delimiter">&quot;</span></span><span class="tag">/&gt;</span>
+        <span class="tag">&lt;/xsl:for-each&gt;</span>            
+        <span class="tag">&lt;xsl:for-each</span> <span class="attribute-name">select</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">sdi:resource/sdi:metadata/@state</span><span class="delimiter">&quot;</span></span><span class="tag">&gt;</span>
+            <span class="tag">&lt;Field</span> <span class="attribute-name">name</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">metadatastate</span><span class="delimiter">&quot;</span></span> <span class="attribute-name">string</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">{string(.)}</span><span class="delimiter">&quot;</span></span> <span class="attribute-name">store</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">true</span><span class="delimiter">&quot;</span></span> <span class="attribute-name">index</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">true</span><span class="delimiter">&quot;</span></span><span class="tag">/&gt;</span>
+        <span class="tag">&lt;/xsl:for-each&gt;</span>
+        <span class="tag">&lt;xsl:for-each</span> <span class="attribute-name">select</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">sdi:resource/sdi:metadata/@lastVersion</span><span class="delimiter">&quot;</span></span><span class="tag">&gt;</span>
+            <span class="tag">&lt;Field</span> <span class="attribute-name">name</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">lastversion</span><span class="delimiter">&quot;</span></span> <span class="attribute-name">string</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">{string(.)}</span><span class="delimiter">&quot;</span></span> <span class="attribute-name">store</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">true</span><span class="delimiter">&quot;</span></span> <span class="attribute-name">index</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">true</span><span class="delimiter">&quot;</span></span><span class="tag">/&gt;</span>
+        <span class="tag">&lt;/xsl:for-each&gt;</span>
+        <span class="tag">&lt;xsl:for-each</span> <span class="attribute-name">select</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">sdi:resource/sdi:metadata/@published</span><span class="delimiter">&quot;</span></span><span class="tag">&gt;</span>
+            <span class="tag">&lt;Field</span> <span class="attribute-name">name</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">published</span><span class="delimiter">&quot;</span></span> <span class="attribute-name">string</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">{string(.)}</span><span class="delimiter">&quot;</span></span> <span class="attribute-name">store</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">true</span><span class="delimiter">&quot;</span></span> <span class="attribute-name">index</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">true</span><span class="delimiter">&quot;</span></span><span class="tag">/&gt;</span>
+        <span class="tag">&lt;/xsl:for-each&gt;</span>
+        <span class="tag">&lt;xsl:for-each</span> <span class="attribute-name">select</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">sdi:resource/sdi:metadata/@created</span><span class="delimiter">&quot;</span></span><span class="tag">&gt;</span>
+            <span class="tag">&lt;Field</span> <span class="attribute-name">name</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">created</span><span class="delimiter">&quot;</span></span> <span class="attribute-name">string</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">{string(.)}</span><span class="delimiter">&quot;</span></span> <span class="attribute-name">store</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">true</span><span class="delimiter">&quot;</span></span> <span class="attribute-name">index</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">true</span><span class="delimiter">&quot;</span></span><span class="tag">/&gt;</span>
+        <span class="tag">&lt;/xsl:for-each&gt;</span>
+        <span class="tag">&lt;xsl:for-each</span> <span class="attribute-name">select</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">sdi:resource/sdi:metadata/sdi:diffusion/@isFree</span><span class="delimiter">&quot;</span></span><span class="tag">&gt;</span>
+            <span class="tag">&lt;Field</span> <span class="attribute-name">name</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">isfree</span><span class="delimiter">&quot;</span></span> <span class="attribute-name">string</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">{string(.)}</span><span class="delimiter">&quot;</span></span> <span class="attribute-name">store</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">true</span><span class="delimiter">&quot;</span></span> <span class="attribute-name">index</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">true</span><span class="delimiter">&quot;</span></span><span class="tag">/&gt;</span>
+        <span class="tag">&lt;/xsl:for-each&gt;</span>
+        <span class="tag">&lt;xsl:for-each</span> <span class="attribute-name">select</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">sdi:resource/sdi:metadata/sdi:diffusion/@isDownloadable</span><span class="delimiter">&quot;</span></span><span class="tag">&gt;</span>
+            <span class="tag">&lt;Field</span> <span class="attribute-name">name</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">isdownloadable</span><span class="delimiter">&quot;</span></span> <span class="attribute-name">string</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">{string(.)}</span><span class="delimiter">&quot;</span></span> <span class="attribute-name">store</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">true</span><span class="delimiter">&quot;</span></span> <span class="attribute-name">index</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">true</span><span class="delimiter">&quot;</span></span><span class="tag">/&gt;</span>
+        <span class="tag">&lt;/xsl:for-each&gt;</span>
+        <span class="tag">&lt;xsl:for-each</span> <span class="attribute-name">select</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">sdi:resource/sdi:metadata/sdi:diffusion/@isOrderable</span><span class="delimiter">&quot;</span></span><span class="tag">&gt;</span>
+            <span class="tag">&lt;Field</span> <span class="attribute-name">name</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">isorderable</span><span class="delimiter">&quot;</span></span> <span class="attribute-name">string</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">{string(.)}</span><span class="delimiter">&quot;</span></span> <span class="attribute-name">store</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">true</span><span class="delimiter">&quot;</span></span> <span class="attribute-name">index</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">true</span><span class="delimiter">&quot;</span></span><span class="tag">/&gt;</span>
+        <span class="tag">&lt;/xsl:for-each&gt;</span>
+        <span class="tag">&lt;xsl:for-each</span> <span class="attribute-name">select</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">sdi:resource/sdi:metadata/sdi:visualization/@isViewable</span><span class="delimiter">&quot;</span></span><span class="tag">&gt;</span>
+            <span class="tag">&lt;Field</span> <span class="attribute-name">name</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">isviewable</span><span class="delimiter">&quot;</span></span> <span class="attribute-name">string</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">{string(.)}</span><span class="delimiter">&quot;</span></span> <span class="attribute-name">store</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">true</span><span class="delimiter">&quot;</span></span> <span class="attribute-name">index</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">true</span><span class="delimiter">&quot;</span></span><span class="tag">/&gt;</span>
+        <span class="tag">&lt;/xsl:for-each&gt;</span>
+    <span class="tag">&lt;/xsl:template&gt;</span>
+<span class="tag">&lt;/xsl:stylesheet&gt;</span>
+</span></code><br /></pre>
+
+	<p>In <strong>webapps/geonetwork/WEB-INF/data/config/schema_plugins/iso19139/index-fields/default.xsl</strong> include the new file (4th line) :</p>
+
+
+<pre>
+<code class="xml syntaxhl"><span class="CodeRay">    <span class="tag">&lt;xsl:include</span> <span class="attribute-name">href</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">../convert/functions.xsl</span><span class="delimiter">&quot;</span></span> <span class="tag">/&gt;</span>
+    <span class="tag">&lt;xsl:include</span> <span class="attribute-name">href</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">../../../xsl/utils-fn.xsl</span><span class="delimiter">&quot;</span></span> <span class="tag">/&gt;</span>
+    <span class="tag">&lt;xsl:include</span> <span class="attribute-name">href</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">index-subtemplate-fields.xsl</span><span class="delimiter">&quot;</span></span> <span class="tag">/&gt;</span>
+    <span class="tag">&lt;xsl:include</span> <span class="attribute-name">href</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">index-subtemplate-easysdi.xsl</span><span class="delimiter">&quot;</span></span> <span class="tag">/&gt;</span>
+</span></code><br /></pre>
+
+	<p>In <strong>webapps/geonetwork/WEB-INF/config-lucene.xml</strong>, in the <code>&lt;tokenized&gt;</code> section add the sdi tokenized fields</p>
+
+
+	<p>TODO : Why do have all fields tokenized in previous doc ??? : <a class="external" href="Geonetwork_configuration.html#Configuring-index-fields">https://forge.easysdi.org/projects/easysdi/wiki/Geonetwork_configuration#Configuring-index-fields</a></p>
+
+
+<pre>
+<code class="xml syntaxhl"><span class="CodeRay">  <span class="tag">&lt;tokenized&gt;</span>
+    <span class="tag">&lt;Field</span> <span class="attribute-name">name</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">any</span><span class="delimiter">&quot;</span></span><span class="tag">/&gt;</span>
+    <span class="tag">&lt;Field</span> <span class="attribute-name">name</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">anylight</span><span class="delimiter">&quot;</span></span><span class="tag">/&gt;</span>
+    <span class="tag">&lt;Field</span> <span class="attribute-name">name</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">abstract</span><span class="delimiter">&quot;</span></span><span class="tag">/&gt;</span>
+    <span class="tag">&lt;Field</span> <span class="attribute-name">name</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">title</span><span class="delimiter">&quot;</span></span><span class="tag">/&gt;</span>
+    <span class="tag">&lt;Field</span> <span class="attribute-name">name</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">altTitle</span><span class="delimiter">&quot;</span></span><span class="tag">/&gt;</span>
+    <span class="tag">&lt;Field</span> <span class="attribute-name">name</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">keywordType</span><span class="delimiter">&quot;</span></span><span class="tag">/&gt;</span>
+    <span class="comment">&lt;!--&lt;Field name=&quot;orgName&quot;/&gt;--&gt;</span>
+    <span class="tag">&lt;Field</span> <span class="attribute-name">name</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">specificationTitle</span><span class="delimiter">&quot;</span></span><span class="tag">/&gt;</span>
+    <span class="tag">&lt;Field</span> <span class="attribute-name">name</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">levelName</span><span class="delimiter">&quot;</span></span><span class="tag">/&gt;</span>
+    <span class="tag">&lt;Field</span> <span class="attribute-name">name</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">subject</span><span class="delimiter">&quot;</span></span><span class="tag">/&gt;</span>
+    <span class="comment">&lt;!-- easySDI system fields --&gt;</span>
+    <span class="tag">&lt;Field</span> <span class="attribute-name">name</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">resourcename</span><span class="delimiter">&quot;</span></span><span class="tag">/&gt;</span> 
+  <span class="tag">&lt;/tokenized&gt;</span>
+</span></code><br /></pre>
+
+	<a name="Configuring-Geonetwork-to-allow-EasySDI-metadatas-to-be-harvested"></a>
+<h2 >Configuring Geonetwork to allow EasySDI metadatas to be harvested<a href="#Configuring-Geonetwork-to-allow-EasySDI-metadatas-to-be-harvested" class="wiki-anchor">&para;</a></h2>
+
+
+	<p>Edit <strong>webapps/geonetwork/WEB-INF/data/config/schema_plugins/iso19139/present/csw/iso-summary.xsl</strong> :<br />Add copy instruction of the 'sdi:platform' element in the following template :</p>
+
+
+<pre>
+<code class="xml syntaxhl"><span class="CodeRay"><span class="tag">&lt;xsl:template</span> <span class="attribute-name">match</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">gmd:MD_Metadata|*[@gco:isoType='gmd:MD_Metadata']</span><span class="delimiter">&quot;</span></span><span class="tag">&gt;</span>
+    <span class="tag">&lt;xsl:variable</span> <span class="attribute-name">name</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">info</span><span class="delimiter">&quot;</span></span> <span class="attribute-name">select</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">geonet:info</span><span class="delimiter">&quot;</span></span><span class="tag">/&gt;</span>
+    <span class="tag">&lt;xsl:copy&gt;</span>
+        <span class="tag">&lt;xsl:apply-templates</span> <span class="attribute-name">select</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">gmd:fileIdentifier</span><span class="delimiter">&quot;</span></span><span class="tag">/&gt;</span>
+        <span class="tag">&lt;xsl:apply-templates</span> <span class="attribute-name">select</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">gmd:language</span><span class="delimiter">&quot;</span></span><span class="tag">/&gt;</span>
+        <span class="tag">&lt;xsl:apply-templates</span> <span class="attribute-name">select</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">gmd:characterSet</span><span class="delimiter">&quot;</span></span><span class="tag">/&gt;</span>
+        <span class="tag">&lt;xsl:apply-templates</span> <span class="attribute-name">select</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">gmd:parentIdentifier</span><span class="delimiter">&quot;</span></span><span class="tag">/&gt;</span>
+        <span class="tag">&lt;xsl:apply-templates</span> <span class="attribute-name">select</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">gmd:hierarchyLevel</span><span class="delimiter">&quot;</span></span><span class="tag">/&gt;</span>
+        <span class="tag">&lt;xsl:apply-templates</span> <span class="attribute-name">select</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">gmd:hierarchyLevelName</span><span class="delimiter">&quot;</span></span><span class="tag">/&gt;</span>
+        <span class="tag">&lt;gmd:contact</span> <span class="tag">/&gt;</span>
+        <span class="tag">&lt;xsl:apply-templates</span> <span class="attribute-name">select</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">gmd:dateStamp</span><span class="delimiter">&quot;</span></span><span class="tag">/&gt;</span>
+        <span class="tag">&lt;xsl:apply-templates</span> <span class="attribute-name">select</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">gmd:metadataStandardName</span><span class="delimiter">&quot;</span></span><span class="tag">/&gt;</span>
+        <span class="tag">&lt;xsl:apply-templates</span> <span class="attribute-name">select</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">gmd:metadataStandardVersion</span><span class="delimiter">&quot;</span></span><span class="tag">/&gt;</span>
+        <span class="tag">&lt;xsl:apply-templates</span> <span class="attribute-name">select</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">gmd:referenceSystemInfo</span><span class="delimiter">&quot;</span></span><span class="tag">/&gt;</span>
+        <span class="tag">&lt;xsl:apply-templates</span> <span class="attribute-name">select</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">gmd:identificationInfo</span><span class="delimiter">&quot;</span></span><span class="tag">/&gt;</span>
+        <span class="tag">&lt;xsl:apply-templates</span> <span class="attribute-name">select</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">gmd:distributionInfo</span><span class="delimiter">&quot;</span></span><span class="tag">/&gt;</span>
+        <span class="tag">&lt;xsl:apply-templates</span> <span class="attribute-name">select</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">gmd:dataQualityInfo</span><span class="delimiter">&quot;</span></span><span class="tag">/&gt;</span>
+        <span class="tag">&lt;xsl:apply-templates</span> <span class="attribute-name">select</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">sdi:platform</span><span class="delimiter">&quot;</span></span><span class="tag">/&gt;</span>
+
+        <span class="comment">&lt;!-- GeoNetwork elements added when resultType is equal to results_with_summary --&gt;</span>
+        <span class="tag">&lt;xsl:if</span> <span class="attribute-name">test</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">$displayInfo = 'true'</span><span class="delimiter">&quot;</span></span><span class="tag">&gt;</span>
+            <span class="tag">&lt;xsl:copy-of</span> <span class="attribute-name">select</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">$info</span><span class="delimiter">&quot;</span></span><span class="tag">/&gt;</span>
+        <span class="tag">&lt;/xsl:if&gt;</span>
+
+    <span class="tag">&lt;/xsl:copy&gt;</span>
+<span class="tag">&lt;/xsl:template&gt;</span>
+
+</span></code><br /></pre>
+
+	<p>Then add the corresponding sdi namespace in the declaration :</p>
+
+
+<pre>
+<code class="xml syntaxhl"><span class="CodeRay"><span class="tag">&lt;xsl:stylesheet</span> <span class="attribute-name">version</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">1.0</span><span class="delimiter">&quot;</span></span> <span class="attribute-name">xmlns:xsl</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">http://www.w3.org/1999/XSL/Transform</span><span class="delimiter">&quot;</span></span> 
+                                <span class="attribute-name">xmlns:csw</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">http://www.opengis.net/cat/csw/2.0.2</span><span class="delimiter">&quot;</span></span> 
+                                <span class="attribute-name">xmlns:gmd</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">http://www.isotc211.org/2005/gmd</span><span class="delimiter">&quot;</span></span> 
+                                <span class="attribute-name">xmlns:gco</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">http://www.isotc211.org/2005/gco</span><span class="delimiter">&quot;</span></span> 
+                                <span class="attribute-name">xmlns:srv</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">http://www.isotc211.org/2005/srv</span><span class="delimiter">&quot;</span></span> 
+                                <span class="attribute-name">xmlns:ows</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">http://www.opengis.net/ows</span><span class="delimiter">&quot;</span></span> 
+                                <span class="attribute-name">xmlns:geonet</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">http://www.fao.org/geonetwork</span><span class="delimiter">&quot;</span></span> 
+                                <span class="attribute-name">xmlns:sdi</span>=<span class="string"><span class="delimiter">&quot;</span><span class="content">http://www.easysdi.org/2011/sdi</span><span class="delimiter">&quot;</span></span><span class="tag">&gt;</span>
+</span></code><br /></pre>
+</div>
+
+
+
+
+
+
+
+
+        
+        <div style="clear:both;"></div>
+    </div>
+</div>
+</div>
+
+<div id="ajax-indicator" style="display:none;"><span>Chargement...</span></div>
+<div id="ajax-modal" style="display:none;"></div>
+
+<div id="footer">
+  <div class="bgl"><div class="bgr">
+    Powered by <a href="http://www.redmine.org/">Redmine</a> &copy; 2006-2014 Jean-Philippe Lang
+  </div></div>
+</div>
+</div>
+</div>
+
+</body>
+
+<!-- Mirrored from forge.easysdi.org/projects/easysdi/wiki/4_geonetwork_v3_configuration by HTTrack Website Copier/3.x [XR&CO'2014], Wed, 29 Jan 2020 11:24:04 GMT -->
+</html>

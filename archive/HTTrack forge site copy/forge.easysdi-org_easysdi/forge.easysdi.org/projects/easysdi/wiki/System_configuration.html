@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<!-- Mirrored from forge.easysdi.org/projects/easysdi/wiki/System_configuration by HTTrack Website Copier/3.x [XR&CO'2014], Wed, 29 Jan 2020 11:24:07 GMT -->
+<!-- Added by HTTrack --><meta http-equiv="content-type" content="text/html;charset=utf-8" /><!-- /Added by HTTrack -->
+<head>
+<meta charset="utf-8" />
+<title>System configuration - easySDI - easySDI Forge</title>
+<meta name="description" content="Redmine" />
+<meta name="keywords" content="issue,bug,tracker" />
+<meta content="authenticity_token" name="csrf-param" />
+<meta content="KSbySdagXxOr/RIWnDaa7ws08VWjS/k1zNEJmufwces=" name="csrf-token" />
+<link rel='shortcut icon' href='https://forge.easysdi.org/favicon.ico?1413918776' />
+<link href="../../../stylesheets/jquery/jquery-ui-1.9.28dfc.css?1413918776" media="all" rel="stylesheet" type="text/css" />
+<link href="../../../themes/easysdi/stylesheets/applicationa60a.css?1406896293" media="all" rel="stylesheet" type="text/css" />
+
+<script src="../../../javascripts/jquery-1.8.3-ui-1.9.2-ujs-2.0.38dfc.js?1413918776" type="text/javascript"></script>
+<script src="../../../javascripts/application8dfc.js?1413918776" type="text/javascript"></script>
+<script type="text/javascript">
+//<![CDATA[
+$(window).load(function(){ warnLeavingUnsaved('Cette page contient du texte non sauvegardé qui sera perdu si vous quittez la page.'); });
+//]]>
+</script>
+
+
+<!-- page specific tags -->
+</head>
+<body class="theme-Easysdi project-easysdi controller-wiki action-show">
+<div id="wrapper">
+<div id="wrapper2">
+<div id="wrapper3">
+<div id="top-menu">
+    <div id="account">
+        <ul><li><a href="https://forge.easysdi.org/login" class="login">Connexion</a></li></ul>    </div>
+    
+    <ul><li><a href="https://forge.easysdi.org/" class="home">Accueil</a></li>
+<li><a href="https://forge.easysdi.org/projects" class="projects">Projets</a></li>
+<li><a href="http://www.redmine.org/guide" class="help">Aide</a></li></ul></div>
+
+<div id="header">
+    <div id="quick-search">
+        <form accept-charset="UTF-8" action="https://forge.easysdi.org/projects/easysdi/search" method="get"><div style="margin:0;padding:0;display:inline"><input name="utf8" type="hidden" value="&#x2713;" /></div>
+        <input name="wiki_pages" type="hidden" value="1" />
+        <label for='q'>
+          <a href="../search.html" accesskey="4">Recherche</a>:
+        </label>
+        <input accesskey="f" class="small" id="q" name="q" size="20" type="text" />
+</form>        
+    </div>
+
+    <h1>easySDI</h1>
+
+    <div id="main-menu">
+        <ul><li><a href="../../easysdi.html" class="overview">Aperçu</a></li>
+<li><a href="https://forge.easysdi.org/projects/easysdi/activity" class="activity">Activité</a></li>
+<li><a href="../roadmap.html" class="roadmap">Roadmap</a></li>
+<li><a href="https://forge.easysdi.org/projects/easysdi/issues" class="issues">Demandes</a></li>
+<li><a href="../news.html" class="news">Annonces</a></li>
+<li><a href="Documentation.html" class="wiki selected">Wiki</a></li>
+<li><a href="../boards.html" class="boards">Forums</a></li>
+<li><a href="../files.html" class="files">Fichiers</a></li>
+<li><a href="https://forge.easysdi.org/projects/easysdi/repository" class="repository">Dépôt</a></li></ul>
+    </div>
+</div>
+
+<div id="main" class="">
+    <div id="sidebar">
+          
+<h3>Wiki</h3>
+<ul>
+  <li><a href="Documentation.html">Page de démarrage</a></li>
+  <li><a href="index.html">Index par titre</a></li>
+  <li><a href="date_index.html">Index par date</a></li>
+</ul>
+
+
+        
+    </div>
+
+    <div id="content">
+        
+        <div class="contextual">
+  
+  
+  
+  
+  
+  
+
+</div>
+
+<p class="breadcrumb"><a href="Documentation.html">Documentation</a> » <a href="MAP.html">MAP</a> » </p>
+
+
+<div class="wiki wiki-page">
+  <a name="System-configuration"></a>
+<h1 >System configuration<a href="#System-configuration" class="wiki-anchor">&para;</a></h1>
+
+
+	<a name="Handling-crossdomain-requests"></a>
+<h2 >Handling crossdomain requests<a href="#Handling-crossdomain-requests" class="wiki-anchor">&para;</a></h2>
+
+
+<blockquote>
+
+	<p>As the component Map is a javascript base viewer consuming remote OGC web services, you have to handle the same origin policy in your system configuration to avoid crossdomain restrictions.</p>
+
+
+	<p>Two ways to configure your system :</p>
+
+
+	<ul>
+	<li><strong>Use a ProxyHost</strong> <br />A well-known proxy host script is provided by the OpenLayers community project : <a class="external" href="http://trac.osgeo.org/openlayers/wiki/FrequentlyAskedQuestions#ProxyHost">http://trac.osgeo.org/openlayers/wiki/FrequentlyAskedQuestions#ProxyHost</a></li>
+	</ul>
+
+
+<blockquote>
+
+	<p>This solution is not recommanded due to security holes that this script introduces into EasySDI solution.<br />To handle same origin policy and assure remote web services security access, we do recommand to use the EasySDI Proxy combined with a web server proxy/gateway extension, like apache proxy_module.</p>
+
+
+</blockquote>
+
+	<ul>
+	<li><strong>EasySDI Proxy &#38; Apache proxy_module</strong><br />See Apache documentation : <a class="external" href="http://httpd.apache.org/docs/2.2/en/mod/mod_proxy.html">http://httpd.apache.org/docs/2.2/en/mod/mod_proxy.html</a></li>
+	</ul>
+
+
+<blockquote>
+
+	<p><strong>Apache configuration</strong><br />Let's explained by the example :</p>
+
+
+<blockquote>
+
+	<p>You are hosting your Joomla site at the following address : <a class="external" href="http://www.my-easysdi.com/">www.my-easysdi.com</a>.<br />And having your EasySDI Proxy servlet at this one : <a class="external" href="http://www.proxy-easysdi:8080/proxy">www.proxy-easysdi:8080/proxy</a>. <br />In order to access your proxied services into the map viewer, the two have to be in the same domain, so define <a class="external" href="http://www.my-easysdi.com/proxy">www.my-easysdi.com/proxy</a> as EasySDI Proxy URL would be the solution.<br />To do that :<br />1/ Enable proxy_module : open the Apache configuration file [Apache root]/conf/httpd.conf, remove '#' character in front of, or add the all following line <br /><pre>LoadModule proxy_module modules/mod_proxy.so</pre><br />2/ Define your reverse proxy at the end of the configuration file :</p>
+
+
+</blockquote></blockquote>
+
+<blockquote><blockquote>
+
+<pre>
+&gt; ProxyPass /proxy www.proxy-easysdi:8080/proxy
+&gt; ProxyPassReverse /proxy www.proxy-easysdi:8080/proxy
+&gt; </pre>
+
+</blockquote>
+
+	<p>With this configuration, the map viewer makes requests for content in the name-spaced of the reverse proxy. The reverse proxy then sends those requests to the actual Proxy location and returns the content as if it was itself the origin.</p>
+
+
+</blockquote>
+
+<blockquote>
+
+	<p><strong>Proxy Service configuration</strong><br />The Map viewer sends GetCapabilities requests on the remote services added to the map to retreive for each available operation the URL to query.<br />With the use of the Apache module_proxy, those URL won't be overwritten with the reverse proxy URL (eg : <a class="external" href="http://www.my-easysdi.com/proxy">www.my-easysdi.com/proxy</a>) (this is not the purpose of this module) and will expose URL of the original location (eg : <a class="external" href="http://www.proxy-easysdi:8080/proxy">www.proxy-easysdi:8080/proxy</a>). The following map requests for those operations will failed due to crossdomain restriction.</p>
+
+
+<blockquote>
+
+<pre>
+ &lt;GetFeatureInfo&gt;
+ &lt;Format&gt;application/vnd.ogc.gml&lt;/Format&gt;
+ &lt;DCPType&gt;
+ &lt;HTTP&gt;
+ &lt;Get&gt;
+ &lt;OnlineResource xlink:href="http://www.proxy-easysdi:8080/proxy/ogc/myvirtualwms?"/&gt;
+ &lt;/Get&gt;
+ &lt;Post&gt;
+ &lt;OnlineResource xlink:href="http://www.proxy-easysdi:8080/proxy/ogc/myvirtualwms?"/&gt;
+ &lt;/Post&gt;
+ &lt;/HTTP&gt;
+ &lt;/DCPType&gt;
+ &lt;/GetFeatureInfo&gt;
+ </pre>
+
+</blockquote></blockquote></blockquote>
+
+<blockquote><blockquote>
+
+	<p>To get around this problem, the EasySDI Proxy proposes a <strong>Host translator</strong> option for each proxied service (called Virtual Service, see EasySDI component Service documentation).<br />Use your reverse proxy URL as the <strong>host translator</strong>, will allow the EasySDI Proxy to overwrite all the URL contained in the capabilities document and then all the requests from the Map viewer to be correctly redirected.</p>
+
+
+</blockquote></blockquote>
+
+<blockquote><blockquote>
+
+	<p>To follow the previous example :<br />- You set a vitual service named 'myvirtualwms' in your EasySDI Proxy configuration.<br />- The original address of this service is <a class="external" href="http://www.proxy-easysdi:8080/proxy/ogc/myvirtualwms">www.proxy-easysdi:8080/proxy/ogc/myvirtualwms</a><br />- With the configured Apache reverse proxy, this service can be reached at <a class="external" href="http://www.my-easysdi.com/proxy/ogc/myvirtualwms">www.my-easysdi.com/proxy/ogc/myvirtualwms</a><br />- Set "www.my-easysdi.com/proxy/ogc/myvirtualwms" as the <strong>Host Translator</strong> value, then the capabilities document will be overwritten and expose redirected URL, eg :</p>
+
+
+<blockquote>
+
+<pre>
+ &lt;GetFeatureInfo&gt;
+ &lt;Format&gt;application/vnd.ogc.gml&lt;/Format&gt;
+ &lt;DCPType&gt;
+ &lt;HTTP&gt;
+ &lt;Get&gt;
+ &lt;OnlineResource xlink:href="http://www.my-easysdi.com/proxy/ogc/myvirtualwms?"/&gt;
+ &lt;/Get&gt;
+ &lt;Post&gt;
+ &lt;OnlineResource xlink:href="http://www.my-easysdi.com/proxy/ogc/myvirtualwms?"/&gt;
+ &lt;/Post&gt;
+ &lt;/HTTP&gt;
+ &lt;/DCPType&gt;
+ &lt;/GetFeatureInfo&gt;
+ </pre>
+
+</blockquote></blockquote></blockquote>
+</div>
+
+
+
+
+
+
+
+
+        
+        <div style="clear:both;"></div>
+    </div>
+</div>
+</div>
+
+<div id="ajax-indicator" style="display:none;"><span>Chargement...</span></div>
+<div id="ajax-modal" style="display:none;"></div>
+
+<div id="footer">
+  <div class="bgl"><div class="bgr">
+    Powered by <a href="http://www.redmine.org/">Redmine</a> &copy; 2006-2014 Jean-Philippe Lang
+  </div></div>
+</div>
+</div>
+</div>
+
+</body>
+
+<!-- Mirrored from forge.easysdi.org/projects/easysdi/wiki/System_configuration by HTTrack Website Copier/3.x [XR&CO'2014], Wed, 29 Jan 2020 11:24:07 GMT -->
+</html>

@@ -1,0 +1,525 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<!-- Mirrored from forge.easysdi.org/projects/easysdi/wiki/4_catalog_configuration by HTTrack Website Copier/3.x [XR&CO'2014], Wed, 29 Jan 2020 11:23:32 GMT -->
+<!-- Added by HTTrack --><meta http-equiv="content-type" content="text/html;charset=utf-8" /><!-- /Added by HTTrack -->
+<head>
+<meta charset="utf-8" />
+<title>4 catalog configuration - easySDI - easySDI Forge</title>
+<meta name="description" content="Redmine" />
+<meta name="keywords" content="issue,bug,tracker" />
+<meta content="authenticity_token" name="csrf-param" />
+<meta content="KSbySdagXxOr/RIWnDaa7ws08VWjS/k1zNEJmufwces=" name="csrf-token" />
+<link rel='shortcut icon' href='https://forge.easysdi.org/favicon.ico?1413918776' />
+<link href="../../../stylesheets/jquery/jquery-ui-1.9.28dfc.css?1413918776" media="all" rel="stylesheet" type="text/css" />
+<link href="../../../themes/easysdi/stylesheets/applicationa60a.css?1406896293" media="all" rel="stylesheet" type="text/css" />
+
+<script src="../../../javascripts/jquery-1.8.3-ui-1.9.2-ujs-2.0.38dfc.js?1413918776" type="text/javascript"></script>
+<script src="../../../javascripts/application8dfc.js?1413918776" type="text/javascript"></script>
+<script type="text/javascript">
+//<![CDATA[
+$(window).load(function(){ warnLeavingUnsaved('Cette page contient du texte non sauvegardé qui sera perdu si vous quittez la page.'); });
+//]]>
+</script>
+
+
+<!-- page specific tags -->
+</head>
+<body class="theme-Easysdi project-easysdi controller-wiki action-show">
+<div id="wrapper">
+<div id="wrapper2">
+<div id="wrapper3">
+<div id="top-menu">
+    <div id="account">
+        <ul><li><a href="https://forge.easysdi.org/login" class="login">Connexion</a></li></ul>    </div>
+    
+    <ul><li><a href="https://forge.easysdi.org/" class="home">Accueil</a></li>
+<li><a href="https://forge.easysdi.org/projects" class="projects">Projets</a></li>
+<li><a href="http://www.redmine.org/guide" class="help">Aide</a></li></ul></div>
+
+<div id="header">
+    <div id="quick-search">
+        <form accept-charset="UTF-8" action="https://forge.easysdi.org/projects/easysdi/search" method="get"><div style="margin:0;padding:0;display:inline"><input name="utf8" type="hidden" value="&#x2713;" /></div>
+        <input name="wiki_pages" type="hidden" value="1" />
+        <label for='q'>
+          <a href="../search.html" accesskey="4">Recherche</a>:
+        </label>
+        <input accesskey="f" class="small" id="q" name="q" size="20" type="text" />
+</form>        
+    </div>
+
+    <h1>easySDI</h1>
+
+    <div id="main-menu">
+        <ul><li><a href="../../easysdi.html" class="overview">Aperçu</a></li>
+<li><a href="https://forge.easysdi.org/projects/easysdi/activity" class="activity">Activité</a></li>
+<li><a href="../roadmap.html" class="roadmap">Roadmap</a></li>
+<li><a href="https://forge.easysdi.org/projects/easysdi/issues" class="issues">Demandes</a></li>
+<li><a href="../news.html" class="news">Annonces</a></li>
+<li><a href="Documentation.html" class="wiki selected">Wiki</a></li>
+<li><a href="../boards.html" class="boards">Forums</a></li>
+<li><a href="../files.html" class="files">Fichiers</a></li>
+<li><a href="https://forge.easysdi.org/projects/easysdi/repository" class="repository">Dépôt</a></li></ul>
+    </div>
+</div>
+
+<div id="main" class="">
+    <div id="sidebar">
+          
+<h3>Wiki</h3>
+<ul>
+  <li><a href="Documentation.html">Page de démarrage</a></li>
+  <li><a href="index.html">Index par titre</a></li>
+  <li><a href="date_index.html">Index par date</a></li>
+</ul>
+
+
+        
+    </div>
+
+    <div id="content">
+        
+        <div class="contextual">
+  
+  
+  
+  
+  
+  
+
+</div>
+
+<p class="breadcrumb"><a href="Documentation.html">Documentation</a> » <a href="4.html">4</a> » </p>
+
+
+<div class="wiki wiki-page">
+  <a name="Catalog-Configuration"></a>
+<h1 >Catalog Configuration<a href="#Catalog-Configuration" class="wiki-anchor">&para;</a></h1>
+
+
+	<ul class="toc"><li><a href="#Catalog-Configuration">Catalog Configuration</a><ul><li><a href="#Requirements">Requirements</a></li><li><a href="#Creation-of-ressource-types">Creation of ressource types</a></li><li><a href="#Link-EasySDI-catalog-component-with-a-CSW-server">Link EasySDI catalog component with a CSW server</a></li><li><a href="#Display-metadata-on-front-end">Display metadata on front-end</a></li><li><a href="#Extended-XML">Extended XML</a></li></ul>
+</li><li><a href="#Search-forms-customization">Search forms customization</a></li><li><a href="#Metadata-status-and-visibility">Metadata status and visibility</a></li><li><a href="#Resources-editing-rules">Resources editing rules</a></li><li><a href="#SiteMap">SiteMap</a></li></ul>
+
+
+	<a name="Requirements"></a>
+<h2 >Requirements<a href="#Requirements" class="wiki-anchor">&para;</a></h2>
+
+
+<blockquote>
+
+	<ul>
+	<li><a href="Geonetwork_configuration.html" class="wiki-page">Geonetwork configuration</a></li>
+		<li><a href="Proxy_Installation.html" class="wiki-page">Proxy Installation</a></li>
+		<li>the EasySDI JOOMLA package is installed</li>
+		<li>the extension php_xsl.dll needs to be activated (to process XSLT)</li>
+		<li>for multilingual sites : the languages proposed in Joomla must be configured in easySDI CATALOG</li>
+	</ul>
+
+
+</blockquote>
+
+	<p>EasySDI Catalog permit to define and catalog several ressource types (dataset, map, contact, product...). For each type, the admin can manage the associate metadata model.<br />You can start from a "blank page" or use an existing one.</p>
+
+
+	<p>You will find <a href="https://forge.easysdi.org/attachments/download/996/import_ISO19139.sql" class="external">here</a> a model to insert in you JOOMLA database. It contains 3 ressource types : contact, dataset, series. It's a sql file to execute in mysql.<br />If you've done that you can skip the next paragraph.</p>
+
+
+	<a name="Creation-of-ressource-types"></a>
+<h2 >Creation of ressource types<a href="#Creation-of-ressource-types" class="wiki-anchor">&para;</a></h2>
+
+
+	<p>To define a new ressource type, you will need to create it in the admin JOOMLA panel -> EasySDI -> Catalog</p>
+
+
+As shown in the schema just below, to create an object type we need to create a profile :
+	<ul>
+	<li>create your metadata model (classes, attributes, relations)</li>
+		<li>define one of your model's classes as root component</li>
+		<li>create an attribute with the guid stereotype and create a relation between the root class and this attribute (make sure the relation is published)</li>
+		<li>create a profile by choosing the root class and the corresponding metadata id attribute</li>
+		<li>create an ressource type by choosing the profile to apply and the fragment namespace (e.g. gmd)</li>
+	</ul>
+
+
+	<p>Notice : as soon as you have a profile defined, go back to each relation so as to set to which profil it is related to (see profile name checkbox)</p>
+
+
+	<p><img src="../../../attachments/download/637/Diagram1.png" alt="" /></p>
+
+
+	<a name="Link-EasySDI-catalog-component-with-a-CSW-server"></a>
+<h2 >Link EasySDI catalog component with a CSW server<a href="#Link-EasySDI-catalog-component-with-a-CSW-server" class="wiki-anchor">&para;</a></h2>
+
+
+	<p>Until now, no operation against the CSW server has been done. What we have is a metadata model which is managed by the EasySDI catalog component (see below schema).</p>
+
+
+	<p><img src="../../../attachments/download/638/shem.png" alt="" /></p>
+
+
+	<p>This is the moment when operations need to be done against your CSW server (e.g. to store/insert metadata information).</p>
+
+
+	<p>The best way is to pass through the proxy, so you will be able to take benefit of the right management system, log trace, etc.</p>
+
+
+First, we define a CSW Physical Service :
+	<ul>
+	<li>go to JOOMLA admin panel -> component -> easysdi -> service -> physical services</li>
+		<li>add a new CSW service</li>
+		<li>set an alias and the CSW interface URL (e.g. <a class="external" href="http://localhost:8080/geonetwork/srv/csw">http://localhost:8080/geonetwork/srv/csw</a>)</li>
+		<li>for GeoNetwork, EasySDI provides an extra functionnality to manage authentification : you need to provide the login interface URL in the second tab (e.g. <a class="external" href="http://localhost:8080/geonetwork/srv/en/xml.user.login?username=admin&amp;password=admin">http://localhost:8080/geonetwork/srv/en/xml.user.login?username=admin&#38;password=admin</a>).</li>
+		<li>set a title at least, and fill all other fields to detail your metadata service</li>
+		<li>don't forget to publish yout physical service</li>
+	</ul>
+
+
+Second, we define a CSW Virtual Service (this will configure your proxy servlet) :
+	<ul>
+	<li>go to JOOMLA admin panel -> component -> easysdi -> service -> virtual services</li>
+		<li>add a new virtual service based on the physical service created just before</li>
+		<li>Search attribute identifier : fileId</li>
+		<li>don't forget to publish yout virtual service service</li>
+	</ul>
+
+
+Third, we need to create an access policy for this new service :
+	<ul>
+	<li>go to JOOMLA admin panel -> component -> easysdi -> service -> policies</li>
+		<li>create a new policy for your geonetwork service</li>
+		<li>let's set an anonymous connexion and allow all operations</li>
+		<li>check it works with a GetCapabilities request (e.g. <a class="external" href="http://localhost:8080/proxy/geonetwork?service=CSW&amp;request=GetCapabilities">http://localhost:8080/proxy/geonetwork?service=CSW&#38;request=GetCapabilities</a>)</li>
+	</ul>
+
+
+Finally we can configure the catalog URL in the JOOMLA admin panel (Component -> EasySDI -> Catalog -> Options)
+	<ul>
+	<li>set the Catalog URL field to the CSW virtual service created : http(s)://&lt;server:port&gt;/proxy/&lt;virtualservicename&gt; (e.g. <a class="external" href="http://localhost:8080/proxy/geonetwork">http://localhost:8080/proxy/geonetwork</a>)</li>
+		<li>set the XSLT file corresponding to your model. This XSLT file is used on front-end to display the catalog result and metadata detail sheet. You can find <a href="https://forge.easysdi.org/attachments/640/XML2HTML.xsl" class="external">here</a> the XSLT corresponding to the metadata models that we gave you just before.</li>
+	</ul>
+
+
+	<p>Be aware that you've created an EasySDI user with the right rules (cf. manage contacts)</p>
+
+
+Now, you just need to configure menu item to access to the ressource manager panel. 
+	<ul>
+	<li>go to admin panel -> menu</li>
+		<li>add a new menu item to EasySDI Component Core -> Resources</li>
+		<li>go to the front-end and navigate to this new menu</li>
+	</ul>
+
+
+	<p>You are now ready to manage metadata on front-end.</p>
+
+
+	<a name="Display-metadata-on-front-end"></a>
+<h2 >Display metadata on front-end<a href="#Display-metadata-on-front-end" class="wiki-anchor">&para;</a></h2>
+
+
+	<p>What you need to know :</p>
+
+
+	<p>1. When asking for metadata, EasySDI sends back XML content (via CSW request)<br />2. XSL result file has to be configurated for displaying content of result list as desired<br />3. Calling EasySDI function to display a specific metadata sends back XML content of CSW metadata (stored inside CSW catalog) and XML content of EasySDI metadata (stored inside MySQL database and related to resource)</p>
+
+
+	<p>As we can manage metadata profiles for ressource types, it is also needed to manage the output on front-end. This is done by creating an XSL file that will be used to transform the metadata XML to the HTML diplaid on front-end in the catalog results and in the detailed sheet of a metadata. <br />You will find <a href="https://forge.easysdi.org/attachments/648/catalog_xsl.zip" class="external">here</a> the XSL and associated css and js files that correspond to the profile shared above (ISO 19139).</p>
+
+
+	<p>You have also to configure your catalog to make it use this XSL</p>
+
+
+	<ul>
+	<li>go to JOOMLA admin panel -> EasySDI -> Catalog -> Options</li>
+		<li>select the XSL file and save</li>
+	</ul>
+
+
+	<p>You can adapt this XSL to your own metadata profile and template. See <a href="http://www.w3schools.com/xsl/" class="external">XSL tutorial</a> if your are not familiar with XSL transformation.</p>
+
+
+	<a name="Extended-XML"></a>
+<h2 >Extended XML<a href="#Extended-XML" class="wiki-anchor">&para;</a></h2>
+
+
+	<p>If you want to personnalise the XSL, you have to know that the XML generated by EasySDI extend the ISO model with specifics classes, you will find in this example all the extension added :</p>
+
+
+<pre>
+&lt;?xml version="1.0" encoding="UTF-8"?&gt;
+&lt;Metadata xmlns:gmd="http://www.isotc211.org/2005/gmd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:gco="http://www.isotc211.org/2005/gco" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:bee="http://www.be.ch/bve/agi/2010/bee" xmlns:sdi="http://www.easysdi.org/2011/sdi"&gt;
+  &lt;gmd:MD_Metadata xmlns:gmd="http://www.isotc211.org/2005/gmd" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:gts="http://www.isotc211.org/2005/gts" xmlns:srv="http://www.isotc211.org/2005/srv" xmlns:bee="http://www.be.ch/bve/agi/2010/bee" xmlns:che="http://www.geocat.ch/2008/che" xmlns:sdi="http://www.easysdi.org/2011/sdi" xmlns:gco="http://www.isotc211.org/2005/gco" xmlns:gml="http://www.opengis.net/gml" xmlns:geonet="http://www.fao.org/geonetwork" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.isotc211.org/2005/gmd http://www.isotc211.org/2005/gmd/gmd.xsd http://www.isotc211.org/2005/srv http://schemas.opengis.net/iso/19139/20060504/srv/srv.xsd"&gt;
+
+      ...
+
+      &lt;sdi:platform guid="7546d286-55ac-a424-e536-4edaaed00d05" harvested="false"&gt;
+        &lt;sdi:resource guid="3e2101b2-a252-4664-392d-199aca2b33a4" alias="geoproduit-b" name="Geoproduit B" type="Geoproduct" organism="7003f19f-fd52-cad4-51c9-d974e20b370f" scope="organism"&gt;
+          &lt;sdi:organisms&gt;
+            &lt;sdi:organism guid="7003f19f-fd52-cad4-51c9-d974e20b370f"/&gt;
+            &lt;sdi:organism guid="2c92d649-c948-9894-d9a3-7ba2df1a955c"/&gt;
+          &lt;/sdi:organisms&gt;
+          &lt;sdi:metadata lastVersion="true" guid="46644f81-8fc5-4887-8b02-bd0f5e2cc7et" created="2013-10-08 13:03:42" published="" state="inprogress"&gt;
+            &lt;sdi:diffusion isFree="false" isDownloadable="false" isOrderable="false"/&gt;
+            &lt;sdi:visualization isViewable="true"/&gt;
+          &lt;/sdi:metadata&gt;
+        &lt;/sdi:resource&gt;
+      &lt;/sdi:platform&gt;
+    &lt;/gmd:MD_Metadata&gt;
+  &lt;sdi:ExtendedMetadata xmlns:sdi="http://www.easysdi.org/2011/sdi" lang="fr-FR" callfromjoomla="0"&gt;
+    &lt;sdi:ex_Resource name="Geoproduit B" descriptionLength="100"&gt;
+      &lt;sdi:ex_Metadata created="2013-10-08 13:03:42" updated="2013-10-08 13:03:42"&gt;
+        &lt;sdi:ex_Diffusion isfree="true" isDownladable="true" isOrderable="false" file_size="" size_unit="" file_type=""/&gt;
+      &lt;/sdi:ex_Metadata&gt;
+      &lt;sdi:ex_Version name="2013-10-08 13:03:42"/&gt;
+      &lt;sdi:ex_Resourcetype name="Geoproduct" alias="Geoproduct"&gt;
+        &lt;sdi:ex_Logo path="" width="36" height="36"/&gt;
+      &lt;/sdi:ex_Resourcetype&gt;
+      &lt;sdi:ex_Organism name="DEPTH SA"&gt;
+        &lt;sdi:ex_Logo path="" width="36" height="36"/&gt;
+      &lt;/sdi:ex_Organism&gt;
+    &lt;/sdi:ex_Resource&gt;
+    &lt;sdi:links&gt;
+      &lt;sdi:parents&gt;
+           &lt;sdi:parent guid="46644f81-8fc5-4887-8b02-bd0f5e2cc7esd" title="Données XX" resourcename="Geoproduit X" resourcetype="Geoproduct"&gt;&lt;/sdi:parent&gt;
+      &lt;/sdi:parents&gt;
+      &lt;sdi:children&gt;
+            &lt;sdi:child guid="46644f81-8fc5-4887-8b02-bd0f5e2cc7esd" title="Données XX" resourcename="Layer X" resourcetype="Layer"&gt;&lt;/sdi:child&gt;
+      &lt;/sdi:children&gt;
+    &lt;/sdi:links&gt;
+    &lt;sdi:applications/&gt;
+    &lt;sdi:action&gt;
+    &lt;sdi:extraction&gt;
+        &lt;sdi:html&gt;
+        &amp;lt;form class="form-horizontal form-inline form-validate" action="" method="post" id="adminForm" name="adminForm" 
+        enctype="multipart/form-data"&amp;gt;&amp;lt;div class="sdi-shop-order well"&amp;gt;&amp;lt;div class="sdi-shop-properties" &amp;gt;&amp;lt;div 
+        class="sdi-shop-properties-title" &amp;gt;&amp;lt;/div&amp;gt;&amp;lt;div class="row-fluid" &amp;gt;&amp;#13;
+        &amp;lt;div class="control-group"&amp;gt;&amp;#13;
+        &amp;lt;div class="control-label"&amp;gt;&amp;lt;label id="2-lbl" for="2" class="hasTip" title=""&amp;gt;List multiple&amp;lt;span     
+        class="star"&amp;gt;&amp;nbsp;*&amp;lt;/span&amp;gt;&amp;lt;/label&amp;gt;&amp;lt;/div&amp;gt;&amp;#13;
+        &amp;#13;
+        &amp;lt;div class="controls"&amp;gt;&amp;#13;
+        &amp;lt;select id="2" name="2[]"  class="sdi-shop-property-list inputbox required" multiple="multiple" 
+        required="required"&amp;gt;&amp;lt;option value="2"&amp;gt;Valeur 1&amp;lt;/option&amp;gt;&amp;lt;option value="3"&amp;gt;Valeur 
+        2&amp;lt;/option&amp;gt;&amp;lt;/select&amp;gt;&amp;#13;
+        &amp;lt;/div&amp;gt;&amp;lt;/div&amp;gt;&amp;#13;
+        &amp;lt;div class="control-group"&amp;gt;&amp;#13;
+        &amp;lt;div class="control-label"&amp;gt;&amp;lt;label id="4-lbl" for="4" class="hasTip" title=""&amp;gt;check box&amp;lt;span 
+        class="star"&amp;gt;&amp;nbsp;*&amp;lt;/span&amp;gt;&amp;lt;/label&amp;gt;&amp;lt;/div&amp;gt;&amp;#13;
+        &amp;#13;
+        &amp;lt;div class="controls"&amp;gt;&amp;#13;
+        &amp;lt;fieldset id="4" class="sdi-shop-property-checkbox "&amp;gt;&amp;lt;input type="checkbox" id="40" name="4" value="6" /&amp;gt;&amp;#13;
+        &amp;lt;label for="40"&amp;gt;&amp;#13;
+        check box 1&amp;lt;/label&amp;gt;&amp;lt;input type="checkbox" id="41" name="4" value="7" /&amp;gt;&amp;#13;
+        &amp;lt;label for="41"&amp;gt; check box 2&amp;lt;/label&amp;gt;&amp;#13;
+        &amp;lt;/fieldset&amp;gt;&amp;#13;
+        &amp;lt;/div&amp;gt;&amp;#13;
+        &amp;lt;/div&amp;gt;&amp;lt;/div&amp;gt;&amp;lt;/div&amp;gt;&amp;lt;/form&amp;gt;&amp;#13;
+        &amp;lt;div class="sdi-shop-toolbar-add-basket pull-right"&amp;gt;&amp;#13;
+        &amp;lt;button id="sdi-shop-btn-add-basket" class="btn btn-success btn-small" onclick="Joomla.submitbutton(); return 
+        false;"&amp;gt;Add to basket&amp;lt;/button&amp;gt;&amp;#13;
+        &amp;lt;input type="hidden" name="diffusion_id" id="diffusion_id" value="4" /&amp;gt;&amp;#13;
+        &amp;lt;/div&amp;gt;&amp;#13;
+        &amp;lt;/div&amp;gt;
+        &lt;/sdi:html&gt;
+      &lt;/sdi:extraction&gt;
+      &lt;sdi:download&gt;
+        &lt;sdi:link&gt;http://localhost/sdi4a8/index.php?option=com_easysdi_shop&amp;amp;task=download.direct&amp;amp;id=4&lt;/sdi:link&gt;
+      &lt;/sdi:download&gt;
+      &lt;sdi:downloadright&gt;
+        &lt;sdi:tooltip username="Thomas Portier" email="tp@hop.com" /&gt;
+      &lt;/sdi:downloadright&gt;
+      &lt;sdi:view&gt;
+        &lt;sdi:link&gt;http://localhost/sdi4a8/index.php?option=com_easysdi_catalog&amp;amp;view=preview&amp;amp;metadataid=4&lt;/sdi:link&gt;
+      &lt;/sdi:view&gt;
+      &lt;sdi:addtomap&gt;
+        &lt;sdi:onclick&gt; window.parent.app.addExtraLayer({id :"si17-wms",hidden : "true", ptype: "sdi_gxp_wmssource",url:  
+            "http://localhost/si17"}, { name: "commune17",attribution: "",opacity: 1,source: "si17-wms",tiled: true,title: 
+            "commune17",visibility: true, href: "http://localhost/sdi4a8/index.php?
+            option=com_easysdi_catalog&amp;amp;view=sheet&amp;amp;guid=46644f81-8fc5-4887-8b02-bd0f5e2cc7et&amp;amp;lang=fr-
+            FR&amp;amp;catalog=main&amp;amp;preview=&amp;amp;tmpl=component", download: "http://localhost/sdi4a8/index.php?
+            option=com_easysdi_shop&amp;amp;task=download.direct&amp;amp;tmpl=component&amp;amp;id=4", iwidth :"700", iheight :"500"})
+         &lt;/sdi:onclick&gt;
+      &lt;/sdi:addtomap&gt;
+      &lt;sdi:sheetview&gt;
+        &lt;sdi:link&gt;http://localhost/sdi4a8/index.php?option=com_easysdi_catalog&amp;amp;view=sheet&amp;amp;guid=46644f81-8fc5-4887-8b02-bd0f5e2cc7et&amp;amp;lang=fr-FR&amp;amp;catalog=main&amp;amp;type=result&amp;amp;preview=&lt;/sdi:link&gt;
+      &lt;/sdi:sheetview&gt;
+      &lt;sdi:exportpdf&gt;
+        &lt;sdi:link&gt;http://localhost/sdi4a8/index.php?option=com_easysdi_catalog&amp;amp;task=sheet.exportPDF&amp;amp;id=46644f81-8fc5-4887-8b02-bd0f5e2cc7et&amp;amp;lang=fr-FR&amp;amp;catalog=main&amp;amp;type=result&amp;amp;preview=&lt;/sdi:link&gt;
+      &lt;/sdi:exportpdf&gt;
+      &lt;sdi:exportxml&gt;
+        &lt;sdi:link&gt;http://localhost/sdi4a8/index.php?option=com_easysdi_catalog&amp;amp;task=sheet.exportXML&amp;amp;id=46644f81-8fc5-4887-8b02-bd0f5e2cc7et&lt;/sdi:link&gt;
+      &lt;/sdi:exportxml&gt;
+    &lt;/sdi:action&gt;
+    &lt;sdi:links&gt;
+      &lt;sdi:parents/&gt;
+      &lt;sdi:children&gt;
+        &lt;sdi:child guid="af9b359a-755d-7a74-e94f-3d1892d2e1e8" title="Couche de test enfant carte" resourcename="couche B" resourcetype="Layer" version="2013-10-08 12:07:56"&gt;
+          &lt;sdi:link&gt;http://localhost/sdi4a20/index.php?option=com_easysdi_catalog&amp;amp;view=sheet&amp;amp;guid=af9b359a-755d-7a74-e94f-3d1892d2e1e8&amp;amp;lang=fr-FR&amp;amp;catalog=&amp;amp;preview=editor&amp;amp;type=&lt;/sdi:link&gt;
+        &lt;/sdi:child&gt;
+      &lt;/sdi:children&gt;
+    &lt;/sdi:links&gt;
+  &lt;/sdi:ExtendedMetadata&gt;
+&lt;/Metadata&gt;
+</pre>
+
+	<a name="Search-forms-customization"></a>
+<h1 >Search forms customization<a href="#Search-forms-customization" class="wiki-anchor">&para;</a></h1>
+
+
+	<p>Search forms are fully customizable by the EasySDI administrator. What you have to know before starting to customize :</p>
+
+
+	<ul>
+	<li>search forms are context-dependant : for each context (you defined before), you can associate one search form<br /><em>This is a nice feature to propose various search forms, for example adapting the interface to users needs/skills.</em></li>
+	</ul>
+
+
+	<ul>
+	<li>search forms have to levels :simple and advanced.<br /><em>Simple level is always displayed on the frontend catalog whereas "advanced level" is displayed on user'a action (click on "Advanced search")</em></li>
+	</ul>
+
+
+	<ul>
+	<li>3 types of fields search are available :
+	<ul>
+	<li>System : search based on EasySDI database content (for example metadata version) and not metadata content itself</li>
+		<li>CSW : search based on CSW node in the metadata XML. To add a ne CSW search field, go to the panel of search creteria of a catalog context and click on New</li>
+		<li>Relation : search based on relations defined in the EasySDI metadata model. To add a new relation based search field, go to admin panel -> EasySDI -> catalog -> relation. Chose a relation and manege the search field in the search tab</li>
+	</ul></li>
+	</ul>
+
+
+	<ul>
+	<li>In addition to form fields search, context can hold a fixed CSW clause filter defined by the administrator and applied to all performed searches<br /><pre>
+&lt;ogc:PropertyIsEqualTo&gt;
+  &lt;ogc:PropertyName&gt;myproperty&lt;/ogc:PropertyName&gt;
+  &lt;ogc:Literal&gt;myvalue&lt;/ogc:Literal&gt;
+&lt;/ogc:PropertyIsEqualTo&gt;
+</pre></li>
+	</ul>
+
+
+	<a name="Metadata-status-and-visibility"></a>
+<h1 >Metadata status and visibility<a href="#Metadata-status-and-visibility" class="wiki-anchor">&para;</a></h1>
+
+
+	<p>Metadata can have 3 <em>status</em> :</p>
+
+
+	<ul>
+	<li>In progress -> Content is in editing mode</li>
+		<li>Validated -> Content is validated by editor(s) and metadata is ready for publication</li>
+		<li>Published -> Metadata is published online (and visible according to visibility parameters)</li>
+	</ul>
+
+
+	<p>Ressource <em>visibility</em> can be set to :</p>
+
+
+	<ul>
+	<li>Public (visible to anyone)</li>
+		<li>Organism (visible to a list of organisms)</li>
+		<li>User (visible to a ist of users)</li>
+	</ul>
+
+
+	<p><em>Visibility</em> is definable in frontend panel when editing resources</p>
+
+
+	<a name="Resources-editing-rules"></a>
+<h1 >Resources editing rules<a href="#Resources-editing-rules" class="wiki-anchor">&para;</a></h1>
+
+
+	<p>The administrator of the plateform can manage for each user the roles he will have for each organism.</p>
+
+
+	<p>When a resource manager create an new resource, he will have to select for each role authorized users.</p>
+
+
+	<table>
+		<tr>
+			<th>Role</th>
+			<th>Actions</th>
+		</tr>
+		<tr>
+			<td>Resource Manager</td>
+			<td>manage ressource (resource's versions): create, edit, delete, publish, ...</td>
+		</tr>
+		<tr>
+			<td>Metadata Responsible</td>
+			<td> validate, update (after validation), and archive metadata</td>
+		</tr>
+		<tr>
+			<td>Metadata Editor</td>
+			<td>edit metadata (before validation)</td>
+		</tr>
+		<tr>
+			<td>Diffusion Manager</td>
+			<td> manage resource's download and extraction configuration</td>
+		</tr>
+		<tr>
+			<td>Extraction Responsible</td>
+			<td> execute resources' extraction when orders must be manually treated</td>
+		</tr>
+	</table>
+
+
+
+
+	<a name="SiteMap"></a>
+<h1 >SiteMap<a href="#SiteMap" class="wiki-anchor">&para;</a></h1>
+
+
+	<p>The catalog can expose a specific sitemap easing the search engines to find metadatas.<br />This sitemap can be accessed with this specific url : [web site]/component/easysdi_catalog/sitemap/generateSitemap</p>
+</div>
+
+
+<div class="attachments">
+<p><a href="../../../attachments/download/637/Diagram1.png" class="icon icon-attachment">Diagram1.png</a>  
+  <span class="size">(13,639 ko)</span>
+    <span class="author">Portier Thomas, 28/03/2014 14:48</span>
+  </p>
+<p><a href="../../../attachments/download/638/shem.png" class="icon icon-attachment">shem.png</a>  
+  <span class="size">(36,53 ko)</span>
+    <span class="author">Portier Thomas, 28/03/2014 14:48</span>
+  </p>
+<p><a href="https://forge.easysdi.org/attachments/download/640/XML2HTML.xsl" class="icon icon-attachment">XML2HTML.xsl</a>  
+  <span class="size">(79,26 ko)</span>
+    <span class="author">Portier Thomas, 28/03/2014 15:49</span>
+  </p>
+<p><a href="https://forge.easysdi.org/attachments/download/648/catalog_xsl.zip" class="icon icon-attachment">catalog_xsl.zip</a>  
+  <span class="size">(81,524 ko)</span>
+    <span class="author">Portier Thomas, 04/04/2014 12:07</span>
+  </p>
+<p><a href="https://forge.easysdi.org/attachments/download/996/import_ISO19139.sql" class="icon icon-attachment">import_ISO19139.sql</a>  
+  <span class="size">(237,673 ko)</span>
+    <span class="author">Blatti Yves, 12/02/2016 11:28</span>
+  </p>
+</div>
+
+
+
+
+
+
+        
+        <div style="clear:both;"></div>
+    </div>
+</div>
+</div>
+
+<div id="ajax-indicator" style="display:none;"><span>Chargement...</span></div>
+<div id="ajax-modal" style="display:none;"></div>
+
+<div id="footer">
+  <div class="bgl"><div class="bgr">
+    Powered by <a href="http://www.redmine.org/">Redmine</a> &copy; 2006-2014 Jean-Philippe Lang
+  </div></div>
+</div>
+</div>
+</div>
+
+</body>
+
+<!-- Mirrored from forge.easysdi.org/projects/easysdi/wiki/4_catalog_configuration by HTTrack Website Copier/3.x [XR&CO'2014], Wed, 29 Jan 2020 11:23:32 GMT -->
+</html>

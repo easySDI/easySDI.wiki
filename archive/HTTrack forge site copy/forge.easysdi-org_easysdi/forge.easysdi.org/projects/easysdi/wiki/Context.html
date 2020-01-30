@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<!-- Mirrored from forge.easysdi.org/projects/easysdi/wiki/Context by HTTrack Website Copier/3.x [XR&CO'2014], Wed, 29 Jan 2020 11:24:04 GMT -->
+<!-- Added by HTTrack --><meta http-equiv="content-type" content="text/html;charset=utf-8" /><!-- /Added by HTTrack -->
+<head>
+<meta charset="utf-8" />
+<title>Context - easySDI - easySDI Forge</title>
+<meta name="description" content="Redmine" />
+<meta name="keywords" content="issue,bug,tracker" />
+<meta content="authenticity_token" name="csrf-param" />
+<meta content="KSbySdagXxOr/RIWnDaa7ws08VWjS/k1zNEJmufwces=" name="csrf-token" />
+<link rel='shortcut icon' href='https://forge.easysdi.org/favicon.ico?1413918776' />
+<link href="../../../stylesheets/jquery/jquery-ui-1.9.28dfc.css?1413918776" media="all" rel="stylesheet" type="text/css" />
+<link href="../../../themes/easysdi/stylesheets/applicationa60a.css?1406896293" media="all" rel="stylesheet" type="text/css" />
+
+<script src="../../../javascripts/jquery-1.8.3-ui-1.9.2-ujs-2.0.38dfc.js?1413918776" type="text/javascript"></script>
+<script src="../../../javascripts/application8dfc.js?1413918776" type="text/javascript"></script>
+<script type="text/javascript">
+//<![CDATA[
+$(window).load(function(){ warnLeavingUnsaved('Cette page contient du texte non sauvegardé qui sera perdu si vous quittez la page.'); });
+//]]>
+</script>
+
+
+<!-- page specific tags -->
+</head>
+<body class="theme-Easysdi project-easysdi controller-wiki action-show">
+<div id="wrapper">
+<div id="wrapper2">
+<div id="wrapper3">
+<div id="top-menu">
+    <div id="account">
+        <ul><li><a href="https://forge.easysdi.org/login" class="login">Connexion</a></li></ul>    </div>
+    
+    <ul><li><a href="https://forge.easysdi.org/" class="home">Accueil</a></li>
+<li><a href="https://forge.easysdi.org/projects" class="projects">Projets</a></li>
+<li><a href="http://www.redmine.org/guide" class="help">Aide</a></li></ul></div>
+
+<div id="header">
+    <div id="quick-search">
+        <form accept-charset="UTF-8" action="https://forge.easysdi.org/projects/easysdi/search" method="get"><div style="margin:0;padding:0;display:inline"><input name="utf8" type="hidden" value="&#x2713;" /></div>
+        <input name="wiki_pages" type="hidden" value="1" />
+        <label for='q'>
+          <a href="../search.html" accesskey="4">Recherche</a>:
+        </label>
+        <input accesskey="f" class="small" id="q" name="q" size="20" type="text" />
+</form>        
+    </div>
+
+    <h1>easySDI</h1>
+
+    <div id="main-menu">
+        <ul><li><a href="../../easysdi.html" class="overview">Aperçu</a></li>
+<li><a href="https://forge.easysdi.org/projects/easysdi/activity" class="activity">Activité</a></li>
+<li><a href="../roadmap.html" class="roadmap">Roadmap</a></li>
+<li><a href="https://forge.easysdi.org/projects/easysdi/issues" class="issues">Demandes</a></li>
+<li><a href="../news.html" class="news">Annonces</a></li>
+<li><a href="Documentation.html" class="wiki selected">Wiki</a></li>
+<li><a href="../boards.html" class="boards">Forums</a></li>
+<li><a href="../files.html" class="files">Fichiers</a></li>
+<li><a href="https://forge.easysdi.org/projects/easysdi/repository" class="repository">Dépôt</a></li></ul>
+    </div>
+</div>
+
+<div id="main" class="">
+    <div id="sidebar">
+          
+<h3>Wiki</h3>
+<ul>
+  <li><a href="Documentation.html">Page de démarrage</a></li>
+  <li><a href="index.html">Index par titre</a></li>
+  <li><a href="date_index.html">Index par date</a></li>
+</ul>
+
+
+        
+    </div>
+
+    <div id="content">
+        
+        <div class="contextual">
+  
+  
+  
+  
+  
+  
+
+</div>
+
+
+
+
+<div class="wiki wiki-page">
+  <a name="Context"></a>
+<h1 >Context<a href="#Context" class="wiki-anchor">&para;</a></h1>
+
+
+	<a name="Properties-"></a>
+<h2 >Properties :<a href="#Properties-" class="wiki-anchor">&para;</a></h2>
+
+
+	<ul>
+	<li><strong>Name</strong> : page title</li>
+		<li><strong>Alias</strong> : internal identifier</li>
+		<li><strong>Url</strong> : URL to view the context (with the default Joomla! template. To go further on integrated context in Joomla!, see <a href="Defining_Context_Links6ad5.html?parent=Context" class="wiki-page new">Defining Context Links</a>)</li>
+		<li><strong>Background group</strong> : group to use as background group. This means that layers of this group will be used as base layers in the map.</li>
+		<li><strong>Overlay Groups</strong> : groups to use as overlay group.</li>
+		<li><strong>Default adding group</strong> : the layer adding with the "Add layer" tool will be here. If not set, the first overlay group will be used for that purpose.</li>
+		<li><strong>Service</strong> : available services in this context. This list must contain all the services delivering the layers belonging to the selected groups (background and overlay). <br />This list can contain additional services available for adding layer with the "Add layer" tool.</li>
+		<li><strong>Default service type</strong> : when using a Proxyhost (see <a href="System_environment.html" class="wiki-page">System_environment</a>), you can dynamically add services in the viewer. The type of those services must be set here. Only one type by context.</li>
+		<li><strong>Srs</strong> : System reference system of the map, eg : EPSG:900913</li>
+		<li><strong>Unit</strong> : Unit of the map.</li>
+		<li><strong>Center coordinates</strong> : Center coordinates, in the previous srs, of the map, eg : -900, 5350000</li>
+		<li><strong>Max resolution</strong> : max resolution of the map, eg : 156543</li>
+		<li><strong>Max extent</strong> : max extent, in the previous srs, of the map, eg : -1100000,4600000,989115,6216470</li>
+		<li><strong>Root node text</strong> : optional text to overwrite the layer tree root node text. Default value is empty.</li>
+		<li><strong>Map title</strong> : Title of the document to print</li>
+		<li><strong>Abstract</strong> : Abstract of the document to print</li>
+		<li><strong>Tools</strong> : list of the tools available in the context. No dependencies between each other.</li>
+	</ul>
+
+
+	<a name="Joomla-inherited-properties-"></a>
+<h2 ><a href="Joomla_inherited_properties.html" class="wiki-page">Joomla inherited properties</a> :<a href="#Joomla-inherited-properties-" class="wiki-anchor">&para;</a></h2>
+
+
+	<ul>
+	<li>Access level</li>
+		<li>Status</li>
+		<li>Permissions</li>
+	</ul>
+</div>
+
+
+
+
+
+
+
+
+        
+        <div style="clear:both;"></div>
+    </div>
+</div>
+</div>
+
+<div id="ajax-indicator" style="display:none;"><span>Chargement...</span></div>
+<div id="ajax-modal" style="display:none;"></div>
+
+<div id="footer">
+  <div class="bgl"><div class="bgr">
+    Powered by <a href="http://www.redmine.org/">Redmine</a> &copy; 2006-2014 Jean-Philippe Lang
+  </div></div>
+</div>
+</div>
+</div>
+
+</body>
+
+<!-- Mirrored from forge.easysdi.org/projects/easysdi/wiki/Context by HTTrack Website Copier/3.x [XR&CO'2014], Wed, 29 Jan 2020 11:24:04 GMT -->
+</html>

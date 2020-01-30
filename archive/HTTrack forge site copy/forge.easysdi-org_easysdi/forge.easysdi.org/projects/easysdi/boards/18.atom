@@ -1,0 +1,317 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>easySDI: PROXY</title>
+  <link rel="self" href="http://forge.easysdi.org/projects/easysdi/boards/18.atom"/>
+  <link rel="alternate" href="http://forge.easysdi.org/projects/easysdi/boards/18"/>
+  <id>http://forge.easysdi.org/</id>
+  <icon>http://forge.easysdi.org/favicon.ico?1413918776</icon>
+  <updated>2014-11-14T15:56:33Z</updated>
+  <author>
+    <name>easySDI Forge</name>
+  </author>
+  <generator uri="http://www.redmine.org/">
+Redmine  </generator>
+  <entry>
+    <title>PROXY: RE: PROXY V4 installation problem</title>
+    <link rel="alternate" href="http://forge.easysdi.org/boards/18/topics/556?r=559#message-559"/>
+    <id>http://forge.easysdi.org/boards/18/topics/556?r=559#message-559</id>
+    <updated>2014-11-14T15:56:33Z</updated>
+    <author>
+      <name>bad momo</name>
+      <email>bidandou@yahoo.fr</email>
+    </author>
+    <content type="html">
+&lt;p&gt;I found the problem right now.&lt;/p&gt;
+
+
+	&lt;p&gt;in the access rules the date of expiration was set to 1979&lt;/p&gt;
+
+
+	&lt;p&gt;I correct that (set to 2025) and now all is working right.&lt;/p&gt;
+
+
+	&lt;p&gt;thank you for your help.&lt;/p&gt;    </content>
+  </entry>
+  <entry>
+    <title>PROXY: RE: PROXY V4 installation problem</title>
+    <link rel="alternate" href="http://forge.easysdi.org/boards/18/topics/556?r=558#message-558"/>
+    <id>http://forge.easysdi.org/boards/18/topics/556?r=558#message-558</id>
+    <updated>2014-11-14T15:37:58Z</updated>
+    <author>
+      <name>bad momo</name>
+      <email>bidandou@yahoo.fr</email>
+    </author>
+    <content type="html">
+&lt;p&gt;when I try to configure a new map layer the folowong error apear :&lt;/p&gt;
+
+
+	&lt;p&gt;"Une erreur est survenue lors de l'interrogation du service : HTTP status 500"&lt;/p&gt;
+
+
+	&lt;p&gt;my logs :&lt;/p&gt;
+
+
+	&lt;p&gt;localhost_access_log&lt;br /&gt;0:0:0:0:0:0:0:1 - - [14/Nov/2014:15:25:08 +0000] "GET /proxy/virtual-wms?REQUEST=GetCapabilities&amp;#38;SERVICE=WMS&amp;#38;version=1.1.1 HTTP/1.1" 500 433&lt;br /&gt;0:0:0:0:0:0:0:1 - - [14/Nov/2014:15:29:01 +0000] "GET /proxy/virtual-wms?REQUEST=GetCapabilities&amp;#38;SERVICE=WMS&amp;#38;version=1.1.1 HTTP/1.1" 500 433&lt;/p&gt;
+
+
+	&lt;p&gt;easysdi-proxy.log&lt;br /&gt;14 nov. 2014 15:29:01,956 ERROR EasySdiConfigFilter:212 - No Policy found for the service. No request can be performed.&lt;br /&gt;14 nov. 2014 15:29:01,956 [http-bio-8080-exec-12]  INFO ProxyLogger:70 - ClientResponseDateTime=14/11/2014 15:29:01&lt;br /&gt;14 nov. 2014 15:29:01,956 [http-bio-8080-exec-12]  INFO ProxyLogger:72 - ClientResponseLength=433&lt;/p&gt;
+
+
+	&lt;p&gt;I had use the backend to configure the virtual service and the access rules.&lt;/p&gt;    </content>
+  </entry>
+  <entry>
+    <title>PROXY: RE: PROXY V4 installation problem</title>
+    <link rel="alternate" href="http://forge.easysdi.org/boards/18/topics/556?r=557#message-557"/>
+    <id>http://forge.easysdi.org/boards/18/topics/556?r=557#message-557</id>
+    <updated>2014-11-14T15:06:06Z</updated>
+    <author>
+      <name>Blatti Yves</name>
+    </author>
+    <content type="html">
+&lt;p&gt;Hi bad momo !&lt;/p&gt;
+
+
+	&lt;p&gt;Is it a fresh install ?&lt;/p&gt;
+
+
+Some points you should check:
+	&lt;ul&gt;
+	&lt;li&gt;In easySDI's joomla backend: in "Services" open "options":&lt;br /&gt; (can also be accessed by "System"/ "Global Configuration" then "EasySDI SERVICE" in the left list)&lt;br /&gt; check that "Service Url" is set to "http://localhost:8080/proxy/" and click save (even if already set in the field)&lt;/li&gt;
+	&lt;/ul&gt;
+
+
+	&lt;ul&gt;
+	&lt;li&gt;You should check your tomcat logs (catalina): java PROXY may have trouble connecting to your database for example&lt;br /&gt; in case of connexions to DB problems, see config &lt;a href="https://forge.easysdi.org/projects/easysdi/wiki/Proxy_Installation" class="external"&gt;here&lt;/a&gt;&lt;/li&gt;
+	&lt;/ul&gt;
+
+
+	&lt;p&gt;Post your logs here if you need further assistance&lt;/p&gt;    </content>
+  </entry>
+  <entry>
+    <title>PROXY: PROXY V4 installation problem</title>
+    <link rel="alternate" href="http://forge.easysdi.org/boards/18/topics/556"/>
+    <id>http://forge.easysdi.org/boards/18/topics/556</id>
+    <updated>2014-11-14T14:39:25Z</updated>
+    <author>
+      <name>bad momo</name>
+      <email>bidandou@yahoo.fr</email>
+    </author>
+    <content type="html">
+&lt;p&gt;I have a problem installing proxy v4.&lt;/p&gt;
+
+
+	&lt;p&gt;when trying to configure virtual service the folowing alterte apear&lt;br /&gt;"Impossible de se connecter à l'instance de Proxy configurée pour invalider son cache"&lt;/p&gt;
+
+
+	&lt;p&gt;working on windows with tomcat7 jdk6.&lt;/p&gt;
+
+
+	&lt;p&gt;the request : &lt;br /&gt;&lt;a class="external" href="http://localhost:8080/proxy/ogc?request=GetCapabilities"&gt;http://localhost:8080/proxy/ogc?request=GetCapabilities&lt;/a&gt;&lt;/p&gt;
+
+
+	&lt;p&gt;rerurn the following response :&lt;/p&gt;
+
+
+	&lt;p&gt;&amp;lt;ExceptionReport xsi:schemaLocation="http://www.opengis.net/ows/2.0 owsExceptionReport.xsd" version="1.0.0"&amp;gt;&lt;br /&gt;             &amp;lt;Exception exceptionCode="NoApplicableCode" locator="request"&amp;gt;&lt;br /&gt;                        &amp;lt;ExceptionText&amp;gt;Could not determine proxy request from http request. Service name is invalid.&amp;lt;/ExceptionText&amp;gt;&lt;br /&gt;             &amp;lt;/Exception&amp;gt;&lt;br /&gt;&amp;lt;/ExceptionReport&amp;gt;&lt;/p&gt;    </content>
+  </entry>
+  <entry>
+    <title>PROXY: RE: WCS service</title>
+    <link rel="alternate" href="http://forge.easysdi.org/boards/18/topics/478?r=481#message-481"/>
+    <id>http://forge.easysdi.org/boards/18/topics/478?r=481#message-481</id>
+    <updated>2014-03-17T17:49:04Z</updated>
+    <author>
+      <name>Magoni Bruno</name>
+      <email>bruno.magoni@iceng.ch</email>
+    </author>
+    <content type="html">
+&lt;p&gt;Hello,&lt;/p&gt;
+
+
+	&lt;p&gt;It would be great if WCS restrictions are added to the PROXY.&lt;br /&gt;For now it's quite normal that proxied services like WMS or WFS doesn't work for WCS as PROXY must possess a specific WCS connector...which should be added as new feature.&lt;/p&gt;
+
+
+	&lt;p&gt;Instead of decompiling the binary code, just recover the source code under svn://www.easysdi.org/easysdi with login guest/guest. You can then work on it, adding the WCS feature.&lt;br /&gt;To facilitate integration of your code, please post a new feature issue (&lt;a class="external" href="https://forge.easysdi.org/projects/easysdi/issues/new"&gt;https://forge.easysdi.org/projects/easysdi/issues/new&lt;/a&gt;) and describe the work you propose to do.&lt;/p&gt;
+
+
+	&lt;p&gt;Just be aware that a new V4 will be out in a few weeks; this new version of easySDI is compliant with Joomla 3.x&lt;br /&gt;Such new version is already available as release candidate (see &lt;a class="external" href="https://forge.easysdi.org/projects/easysdi/repository/show/tags/4.0.0-rc-5"&gt;https://forge.easysdi.org/projects/easysdi/repository/show/tags/4.0.0-rc-5&lt;/a&gt;)&lt;/p&gt;    </content>
+  </entry>
+  <entry>
+    <title>PROXY: WCS service</title>
+    <link rel="alternate" href="http://forge.easysdi.org/boards/18/topics/478"/>
+    <id>http://forge.easysdi.org/boards/18/topics/478</id>
+    <updated>2014-03-14T10:30:56Z</updated>
+    <author>
+      <name>Frankowski Piotr</name>
+      <email>piotr.frankowski@comarch.com</email>
+    </author>
+    <content type="html">
+&lt;p&gt;Hi,&lt;/p&gt;
+
+
+	&lt;p&gt;I would like to add support for WCS services. I was trying to use wfs or wms proxy servlets, but it dosen't work. So I think to decompile whole project and write some classes. Anyone was trying to decompile, or has better sollution?&lt;/p&gt;    </content>
+  </entry>
+  <entry>
+    <title>PROXY: RE: Spring Security Application</title>
+    <link rel="alternate" href="http://forge.easysdi.org/boards/18/topics/446?r=477#message-477"/>
+    <id>http://forge.easysdi.org/boards/18/topics/446?r=477#message-477</id>
+    <updated>2013-12-18T18:38:02Z</updated>
+    <author>
+      <name>Frankowski Piotr</name>
+      <email>piotr.frankowski@comarch.com</email>
+    </author>
+    <content type="html">
+&lt;p&gt;I've change logging properties, and I have a full stacktrace:&lt;/p&gt;
+
+
+	&lt;p&gt;&lt;&lt;&lt;&lt;&lt;&lt; here starts request and first dialog&lt;/p&gt;
+
+
+	&lt;p&gt;18 gru 2013 19:16:40,835 DEBUG SecurityContextPersistenceFilter:89 - SecurityContextHolder now cleared, as request processing completed&lt;br /&gt;18 gru 2013 19:20:15,557 DEBUG FilterChainProxy:182 - Candidate is: '/ogc/gdos1?request=GetCapabilities'; pattern is /.*; matched=true&lt;br /&gt;18 gru 2013 19:20:15,559 DEBUG FilterChainProxy:350 - /ogc/gdos1?request=GetCapabilities at position 1 of 11 in additional filter chain; firing Filter: 'org.springframework.security.web.context.SecurityContextPersistenceFilter@2ff22f1a'&lt;br /&gt;18 gru 2013 19:20:15,559 DEBUG HttpSessionSecurityContextRepository:129 - No HttpSession currently exists&lt;br /&gt;18 gru 2013 19:20:15,559 DEBUG HttpSessionSecurityContextRepository:87 - No SecurityContext was available from the HttpSession: null. A new one will be created.&lt;br /&gt;18 gru 2013 19:20:15,560 DEBUG FilterChainProxy:350 - /ogc/gdos1?request=GetCapabilities at position 2 of 11 in additional filter chain; firing Filter: 'org.easysdi.security.JoomlaCookieAuthenticationFilter@26978cf5'&lt;br /&gt;18 gru 2013 19:20:15,560 DEBUG FilterChainProxy:350 - /ogc/gdos1?request=GetCapabilities at position 3 of 11 in additional filter chain; firing Filter: 'org.springframework.security.web.authentication.www.BasicAuthenticationFilter@3d9c90d2'&lt;br /&gt;18 gru 2013 19:20:15,561 DEBUG FilterChainProxy:350 - /ogc/gdos1?request=GetCapabilities at position 4 of 11 in additional filter chain; firing Filter: 'org.springframework.security.web.savedrequest.RequestCacheAwareFilter@30da99ed'&lt;br /&gt;18 gru 2013 19:20:15,561 DEBUG FilterChainProxy:350 - /ogc/gdos1?request=GetCapabilities at position 5 of 11 in additional filter chain; firing Filter: 'org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@735b153'&lt;br /&gt;18 gru 2013 19:20:15,562 DEBUG FilterChainProxy:350 - /ogc/gdos1?request=GetCapabilities at position 6 of 11 in additional filter chain; firing Filter: 'org.springframework.security.web.authentication.AnonymousAuthenticationFilter@2a590ee2'&lt;br /&gt;18 gru 2013 19:20:15,562 DEBUG AnonymousAuthenticationFilter:67 - Populated SecurityContextHolder with anonymous token: 'org.springframework.security.authentication.AnonymousAuthenticationToken@d4f1af16: Principal: spring2a2d595e6ed9a0b24f027f2b63b134d6; Password: [PROTECTED]; Authenticated: true; Details: org.springframework.security.web.authentication.WebAuthenticationDetails@ffff8868: RemoteIpAddress: 172.31.255.17; SessionId: null; Granted Authorities: anonymous'&lt;br /&gt;18 gru 2013 19:20:15,563 DEBUG FilterChainProxy:350 - /ogc/gdos1?request=GetCapabilities at position 7 of 11 in additional filter chain; firing Filter: 'org.springframework.security.web.session.SessionManagementFilter@3f0b053e'&lt;br /&gt;18 gru 2013 19:20:15,563 DEBUG FilterChainProxy:350 - /ogc/gdos1?request=GetCapabilities at position 8 of 11 in additional filter chain; firing Filter: 'org.springframework.security.web.access.ExceptionTranslationFilter@22aedf7a'&lt;br /&gt;18 gru 2013 19:20:15,564 DEBUG FilterChainProxy:350 - /ogc/gdos1?request=GetCapabilities at position 9 of 11 in additional filter chain; firing Filter: 'org.springframework.security.web.access.intercept.FilterSecurityInterceptor@39cdee1f'&lt;br /&gt;18 gru 2013 19:20:15,564 DEBUG DefaultFilterInvocationSecurityMetadataSource:200 - Candidate is: '/ogc/gdos1?request=GetCapabilities'; pattern is (.*); matched=true&lt;br /&gt;18 gru 2013 19:20:15,565 DEBUG FilterSecurityInterceptor:191 - Secure object: FilterInvocation: URL: /ogc/gdos1?request=GetCapabilities; Attributes: [anonymous, proxy_user]&lt;br /&gt;18 gru 2013 19:20:15,565 DEBUG FilterSecurityInterceptor:292 - Previously Authenticated: org.springframework.security.authentication.AnonymousAuthenticationToken@d4f1af16: Principal: spring2a2d595e6ed9a0b24f027f2b63b134d6; Password: [PROTECTED]; Authenticated: true; Details: org.springframework.security.web.authentication.WebAuthenticationDetails@ffff8868: RemoteIpAddress: 172.31.255.17; SessionId: null; Granted Authorities: anonymous&lt;br /&gt;18 gru 2013 19:20:15,566 DEBUG AffirmativeBased:53 - Voter: org.springframework.security.access.vote.AuthenticatedVoter@632945de, returned: 0&lt;br /&gt;18 gru 2013 19:20:15,566 DEBUG AffirmativeBased:53 - Voter: org.springframework.security.access.vote.RoleVoter@84e3164, returned: 1&lt;br /&gt;18 gru 2013 19:20:15,567 DEBUG FilterSecurityInterceptor:213 - Authorization successful&lt;br /&gt;18 gru 2013 19:20:15,567 TRACE XmlWebApplicationContext:299 - Publishing event in Root WebApplicationContext: org.springframework.security.access.event.AuthorizedEvent[source=FilterInvocation:&lt;br /&gt; URL: /ogc/gdos1?request=GetCapabilities]&lt;br /&gt;18 gru 2013 19:20:15,568 DEBUG FilterSecurityInterceptor:223 - RunAsManager did not change Authentication object&lt;br /&gt;18 gru 2013 19:20:15,568 DEBUG FilterChainProxy:350 - /ogc/gdos1?request=GetCapabilities at position 10 of 11 in additional filter chain; firing Filter: 'org.easysdi.proxy.core.EasySdiConfigFilter@71899de'&lt;br /&gt;18 gru 2013 19:20:15,569 DEBUG EasySdiConfigFilter:154 - Config file /var/www/easySDI/conf/config.xml&lt;br /&gt;18 gru 2013 19:20:15,570 DEBUG Cache:1719 - configCacheCache: configCacheMemoryStore hit for gdos1configFile&lt;br /&gt;18 gru 2013 19:20:15,570 DEBUG EasySdiConfigFilter:192 - Authentication : spring2a2d595e6ed9a0b24f027f2b63b134d6&lt;br /&gt;18 gru 2013 19:20:15,570 DEBUG Cache:1724 - configCacheCache: configCacheMemoryStore miss for gdos1spring2a2d595e6ed9a0b24f027f2b63b134d6policyFile&lt;br /&gt;18 gru 2013 19:20:15,571 DEBUG Cache:1350 - configCache cache - Miss&lt;br /&gt;18 gru 2013 19:20:15,620 ERROR EasySdiConfigFilter:120 - Error occurred during gdos1 config initialization : org.easysdi.proxy.exception.NoAnonymousPolicyFoundException: No anomnymous policy found.&lt;br /&gt;18 gru 2013 19:20:15,620 DEBUG HttpSessionSecurityContextRepository:334 - SecurityContext contents are anonymous - context will not be stored in HttpSession.&lt;br /&gt;18 gru 2013 19:20:15,620 DEBUG ExceptionTranslationFilter:100 - Chain processed normally&lt;br /&gt;18 gru 2013 19:20:15,621 DEBUG SecurityContextPersistenceFilter:89 - SecurityContextHolder now cleared, as request processing completed&lt;br /&gt;18 gru 2013 19:20:22,454 DEBUG FilterChainProxy:182 - Candidate is: '/ogc/gdos1?request=GetCapabilities'; pattern is /.*; matched=true&lt;br /&gt;18 gru 2013 19:20:22,455 DEBUG FilterChainProxy:350 - /ogc/gdos1?request=GetCapabilities at position 1 of 11 in additional filter chain; firing Filter: 'org.springframework.security.web.context.SecurityContextPersistenceFilter@2ff22f1a'&lt;br /&gt;18 gru 2013 19:20:22,455 DEBUG HttpSessionSecurityContextRepository:129 - No HttpSession currently exists&lt;br /&gt;18 gru 2013 19:20:22,456 DEBUG HttpSessionSecurityContextRepository:87 - No SecurityContext was available from the HttpSession: null. A new one will be created.&lt;br /&gt;18 gru 2013 19:20:22,456 DEBUG FilterChainProxy:350 - /ogc/gdos1?request=GetCapabilities at position 2 of 11 in additional filter chain; firing Filter: 'org.easysdi.security.JoomlaCookieAuthenticationFilter@26978cf5'&lt;br /&gt;18 gru 2013 19:20:22,457 DEBUG FilterChainProxy:350 - /ogc/gdos1?request=GetCapabilities at position 3 of 11 in additional filter chain; firing Filter: 'org.springframework.security.web.authentication.www.BasicAuthenticationFilter@3d9c90d2'&lt;br /&gt;18 gru 2013 19:20:22,457 DEBUG BasicAuthenticationFilter:131 - Basic Authentication Authorization header found for user 'super_user'&lt;br /&gt;18 gru 2013 19:20:22,458 DEBUG ProviderManager:117 - Authentication attempt using org.easysdi.security.JoomlaProvider&lt;br /&gt;18 gru 2013 19:20:22,458 DEBUG Cache:1724 - userCacheCache: userCacheMemoryStore miss for super_user&lt;br /&gt;18 gru 2013 19:20:22,458 DEBUG ProviderManager:117 - Authentication attempt using org.easysdi.security.JoomlaProvider&lt;br /&gt;18 gru 2013 19:20:22,458 DEBUG Cache:1724 - userCacheCache: userCacheMemoryStore miss for super_user&lt;br /&gt;18 gru 2013 19:20:22,459 DEBUG Cache:1350 - userCache cache - Miss&lt;br /&gt;18 gru 2013 19:20:22,459 DEBUG JdbcTemplate:634 - Executing prepared SQL query&lt;br /&gt;18 gru 2013 19:20:22,459 DEBUG JdbcTemplate:569 - Executing prepared SQL statement [select u.* from fazk4_sdi_user a join fazk4_users u on (a.user_id = u.id) where username = ? and block = 0] 18 gru 2013 19:20:22,460 DEBUG DataSourceUtils:112 - Fetching JDBC Connection from DataSource&lt;br /&gt;18 gru 2013 19:20:22,461 TRACE StatementCreatorUtils:206 - Setting SQL statement parameter value: column index 1, parameter value [super_user], value class [java.lang.String], SQL type unknown18 gru 2013 19:20:22,463 DEBUG JdbcTemplate:634 - Executing prepared SQL query&lt;br /&gt;18 gru 2013 19:20:22,464 DEBUG JdbcTemplate:569 - Executing prepared SQL statement [SELECT fazk4_usergroups.id  FROM fazk4_usergroups Inner Join fazk4_user_usergroup_map ON fazk4_user_usergroup_map.group_id = fazk4_usergroups.id Inner Join fazk4_users ON fazk4_users.id = fazk4_user_usergroup_map.user_id Inner Join fazk4_sdi_user ON fazk4_sdi_user.user_id = fazk4_users.id WHERE fazk4_users.username =  ? ]&lt;br /&gt;18 gru 2013 19:20:22,464 DEBUG DataSourceUtils:112 - Fetching JDBC Connection from DataSource&lt;br /&gt;18 gru 2013 19:20:22,466 TRACE StatementCreatorUtils:206 - Setting SQL statement parameter value: column index 1, parameter value [super_user], value class [java.lang.String], SQL type unknown18 gru 2013 19:20:22,468 DEBUG DataSourceUtils:312 - Returning JDBC Connection to DataSource&lt;br /&gt;18 gru 2013 19:20:22,468 DEBUG DataSourceUtils:312 - Returning JDBC Connection to DataSource&lt;br /&gt;18 gru 2013 19:20:22,469 TRACE XmlWebApplicationContext:299 - Publishing event in Root WebApplicationContext: org.springframework.security.authentication.event.AuthenticationFailureBadCredentialsEvent[source=org.springframework.security.authentication.UsernamePasswordAuthenticationToken@ffff8877: Principal: super_user; Password: [PROTECTED]; Authenticated: false; Details: org.springframework.security.web.authentication.WebAuthenticationDetails@ffff8868: RemoteIpAddress: 172.31.255.17; SessionId: null; Not granted any authorities]&lt;br /&gt;18 gru 2013 19:20:22,469 DEBUG BasicAuthenticationFilter:146 - Authentication request for user: super_user failed: org.springframework.security.core.userdetails.UsernameNotFoundException: Username not found !&lt;br /&gt;18 gru 2013 19:20:22,470 DEBUG HttpSessionSecurityContextRepository:380 - HttpSession is null, but SecurityContext has not changed from default empty context: ' org.springframework.security.core.context.SecurityContextImpl@ffffffff: Null authentication'; not creating HttpSession or storing SecurityContext&lt;br /&gt;18 gru 2013 19:20:22,470 DEBUG SecurityContextPersistenceFilter:89 - SecurityContextHolder now cleared, as request processing completed&lt;/p&gt;
+
+
+	&lt;p&gt;&lt;&lt;&lt;&lt;&lt;&lt; here is end of first dialog, browser asks for second credentials&lt;/p&gt;
+
+
+	&lt;p&gt;18 gru 2013 19:20:22,470 DEBUG SecurityContextPersistenceFilter:89 - SecurityContextHolder now cleared, as request processing completed&lt;br /&gt;18 gru 2013 19:23:03,510 DEBUG FilterChainProxy:182 - Candidate is: '/ogc/gdos1?request=GetCapabilities'; pattern is /.*; matched=true&lt;br /&gt;18 gru 2013 19:23:03,511 DEBUG FilterChainProxy:350 - /ogc/gdos1?request=GetCapabilities at position 1 of 11 in additional filter chain; firing Filter: 'org.springframework.security.web.context.SecurityContextPersistenceFilter@2ff22f1a'&lt;br /&gt;18 gru 2013 19:23:03,511 DEBUG HttpSessionSecurityContextRepository:129 - No HttpSession currently exists&lt;br /&gt;18 gru 2013 19:23:03,512 DEBUG HttpSessionSecurityContextRepository:87 - No SecurityContext was available from the HttpSession: null. A new one will be created.&lt;br /&gt;18 gru 2013 19:23:03,512 DEBUG FilterChainProxy:350 - /ogc/gdos1?request=GetCapabilities at position 2 of 11 in additional filter chain; firing Filter: 'org.easysdi.security.JoomlaCookieAuthenticationFilter@26978cf5'&lt;br /&gt;18 gru 2013 19:23:03,513 DEBUG FilterChainProxy:350 - /ogc/gdos1?request=GetCapabilities at position 3 of 11 in additional filter chain; firing Filter: 'org.springframework.security.web.authentication.www.BasicAuthenticationFilter@3d9c90d2'&lt;br /&gt;18 gru 2013 19:23:03,513 DEBUG BasicAuthenticationFilter:131 - Basic Authentication Authorization header found for user 'super_user'&lt;br /&gt;18 gru 2013 19:23:03,514 DEBUG ProviderManager:117 - Authentication attempt using org.easysdi.security.JoomlaProvider&lt;br /&gt;18 gru 2013 19:23:03,514 DEBUG Cache:1724 - userCacheCache: userCacheMemoryStore miss for super_user&lt;br /&gt;18 gru 2013 19:23:03,515 DEBUG Cache:1350 - userCache cache - Miss&lt;br /&gt;18 gru 2013 19:23:03,515 DEBUG JdbcTemplate:634 - Executing prepared SQL query&lt;br /&gt;18 gru 2013 19:23:03,516 DEBUG JdbcTemplate:569 - Executing prepared SQL statement [select u.* from fazk4_sdi_user a join fazk4_users u on (a.user_id = u.id) where username = ? and block = 0] 18 gru 2013 19:23:03,516 DEBUG DataSourceUtils:112 - Fetching JDBC Connection from DataSource&lt;br /&gt;18 gru 2013 19:23:03,518 TRACE StatementCreatorUtils:206 - Setting SQL statement parameter value: column index 1, parameter value [super_user], value class [java.lang.String], SQL type unknown18 gru 2013 19:23:03,520 DEBUG JdbcTemplate:634 - Executing prepared SQL query&lt;br /&gt;18 gru 2013 19:23:03,521 DEBUG JdbcTemplate:569 - Executing prepared SQL statement [SELECT fazk4_usergroups.id  FROM fazk4_usergroups Inner Join fazk4_user_usergroup_map ON fazk4_user_usergroup_map.group_id = fazk4_usergroups.id Inner Join fazk4_users ON fazk4_users.id = fazk4_user_usergroup_map.user_id Inner Join fazk4_sdi_user ON fazk4_sdi_user.user_id = fazk4_users.id WHERE fazk4_users.username =  ? ]&lt;br /&gt;18 gru 2013 19:23:03,521 DEBUG DataSourceUtils:112 - Fetching JDBC Connection from DataSource&lt;br /&gt;18 gru 2013 19:23:03,523 TRACE StatementCreatorUtils:206 - Setting SQL statement parameter value: column index 1, parameter value [super_user], value class [java.lang.String], SQL type unknown18 gru 2013 19:23:03,526 DEBUG DataSourceUtils:312 - Returning JDBC Connection to DataSource&lt;br /&gt;18 gru 2013 19:23:03,527 DEBUG DataSourceUtils:312 - Returning JDBC Connection to DataSource&lt;br /&gt;18 gru 2013 19:23:03,529 TRACE XmlWebApplicationContext:299 - Publishing event in Root WebApplicationContext: org.springframework.security.authentication.event.AuthenticationFailureBadCredentialsEvent[source=org.springframework.security.authentication.UsernamePasswordAuthenticationToken@ffff8877: Principal: super_user; Password: [PROTECTED]; Authenticated: false; Details: org.springframework.security.web.authentication.WebAuthenticationDetails@ffff8868: RemoteIpAddress: 172.31.255.17; SessionId: null; Not granted any authorities]&lt;br /&gt;18 gru 2013 19:23:03,529 DEBUG BasicAuthenticationFilter:146 - Authentication request for user: super_user failed: org.springframework.security.core.userdetails.UsernameNotFoundException: Username not found !&lt;br /&gt;18 gru 2013 19:23:03,529 DEBUG HttpSessionSecurityContextRepository:380 - HttpSession is null, but SecurityContext has not changed from default empty context: ' org.springframework.security.core.context.SecurityContextImpl@ffffffff: Null authentication'; not creating HttpSession or storing SecurityContext&lt;br /&gt;18 gru 2013 19:23:03,530 DEBUG SecurityContextPersistenceFilter:89 - SecurityContextHolder now cleared, as request processing completed&lt;/p&gt;    </content>
+  </entry>
+  <entry>
+    <title>PROXY: RE: Spring Security Application</title>
+    <link rel="alternate" href="http://forge.easysdi.org/boards/18/topics/446?r=476#message-476"/>
+    <id>http://forge.easysdi.org/boards/18/topics/446?r=476#message-476</id>
+    <updated>2013-12-13T09:00:33Z</updated>
+    <author>
+      <name>Blatti Yves</name>
+    </author>
+    <content type="html">
+&lt;p&gt;Hi!&lt;/p&gt;
+
+
+	&lt;p&gt;You can check that your easysdi joomla plugin is active, it manages to automaticly create an easyasdi account when a joomla user is created.&lt;/p&gt;    </content>
+  </entry>
+  <entry>
+    <title>PROXY: RE: Differences in DB between proxy and joomla</title>
+    <link rel="alternate" href="http://forge.easysdi.org/boards/18/topics/474?r=475#message-475"/>
+    <id>http://forge.easysdi.org/boards/18/topics/474?r=475#message-475</id>
+    <updated>2013-12-13T08:40:13Z</updated>
+    <author>
+      <name>Blatti Yves</name>
+    </author>
+    <content type="html">
+&lt;p&gt;Hi, &lt;br /&gt;I'm not used to V3 (I never used it), but a quick look in proxy v3 sources (I can't find it on the repo, maybe someone else can explain why. I just used a java decompiler &lt;a class="external" href="http://jd.benow.ca/"&gt;http://jd.benow.ca/&lt;/a&gt; to open v3 proxy.war... )&lt;/p&gt;
+
+
+	&lt;p&gt;The code looks like this:&lt;/p&gt;
+
+
+&lt;pre&gt;
+&lt;code class="java syntaxhl"&gt;&lt;span class="CodeRay"&gt;&lt;span class="directive"&gt;public&lt;/span&gt; UserDetails loadUserByUsername(&lt;span class="predefined-type"&gt;String&lt;/span&gt; username)
+{
+    &lt;span class="predefined-type"&gt;String&lt;/span&gt; sql = &lt;span class="string"&gt;&lt;span class="delimiter"&gt;&amp;quot;&lt;/span&gt;&lt;span class="delimiter"&gt;&amp;quot;&lt;/span&gt;&lt;/span&gt;;
+    JoomlaUser user = &lt;span class="predefined-constant"&gt;null&lt;/span&gt;;
+    &lt;span class="keyword"&gt;if&lt;/span&gt; ((getVersion() == &lt;span class="predefined-constant"&gt;null&lt;/span&gt;) || (&lt;span class="predefined-type"&gt;Integer&lt;/span&gt;.parseInt(getVersion()) &amp;lt; &lt;span class="integer"&gt;200&lt;/span&gt;)) {
+        sql = &lt;span class="string"&gt;&lt;span class="delimiter"&gt;&amp;quot;&lt;/span&gt;&lt;span class="content"&gt;select u.* from &lt;/span&gt;&lt;span class="delimiter"&gt;&amp;quot;&lt;/span&gt;&lt;/span&gt; + getPrefix() + &lt;span class="string"&gt;&lt;span class="delimiter"&gt;&amp;quot;&lt;/span&gt;&lt;span class="content"&gt;easysdi_community_partner p join &lt;/span&gt;&lt;span class="delimiter"&gt;&amp;quot;&lt;/span&gt;&lt;/span&gt; + getPrefix() + &lt;span class="string"&gt;&lt;span class="delimiter"&gt;&amp;quot;&lt;/span&gt;&lt;span class="content"&gt;users u on (p.user_id = u.id) where username = ? and block = 0&lt;/span&gt;&lt;span class="delimiter"&gt;&amp;quot;&lt;/span&gt;&lt;/span&gt;;
+    } &lt;span class="keyword"&gt;else&lt;/span&gt; &lt;span class="keyword"&gt;if&lt;/span&gt; ((&lt;span class="predefined-type"&gt;Integer&lt;/span&gt;.parseInt(getVersion()) &amp;gt;= &lt;span class="integer"&gt;200&lt;/span&gt;) &amp;#38;&amp;#38; (&lt;span class="predefined-type"&gt;Integer&lt;/span&gt;.parseInt(getVersion()) &amp;lt; &lt;span class="integer"&gt;300&lt;/span&gt;)) {
+        sql = &lt;span class="string"&gt;&lt;span class="delimiter"&gt;&amp;quot;&lt;/span&gt;&lt;span class="content"&gt;select u.* from &lt;/span&gt;&lt;span class="delimiter"&gt;&amp;quot;&lt;/span&gt;&lt;/span&gt; + getPrefix() + &lt;span class="string"&gt;&lt;span class="delimiter"&gt;&amp;quot;&lt;/span&gt;&lt;span class="content"&gt;sdi_account a join &lt;/span&gt;&lt;span class="delimiter"&gt;&amp;quot;&lt;/span&gt;&lt;/span&gt; + getPrefix() + &lt;span class="string"&gt;&lt;span class="delimiter"&gt;&amp;quot;&lt;/span&gt;&lt;span class="content"&gt;users u on (a.user_id = u.id) where username = ? and block = 0&lt;/span&gt;&lt;span class="delimiter"&gt;&amp;quot;&lt;/span&gt;&lt;/span&gt;;
+    } &lt;span class="keyword"&gt;else&lt;/span&gt; {
+        sql = &lt;span class="string"&gt;&lt;span class="delimiter"&gt;&amp;quot;&lt;/span&gt;&lt;span class="content"&gt;select u.* from &lt;/span&gt;&lt;span class="delimiter"&gt;&amp;quot;&lt;/span&gt;&lt;/span&gt; + getPrefix() + &lt;span class="string"&gt;&lt;span class="delimiter"&gt;&amp;quot;&lt;/span&gt;&lt;span class="content"&gt;sdi_user a join &lt;/span&gt;&lt;span class="delimiter"&gt;&amp;quot;&lt;/span&gt;&lt;/span&gt; + getPrefix() + &lt;span class="string"&gt;&lt;span class="delimiter"&gt;&amp;quot;&lt;/span&gt;&lt;span class="content"&gt;users u on (a.user_id = u.id) where username = ? and block = 0&lt;/span&gt;&lt;span class="delimiter"&gt;&amp;quot;&lt;/span&gt;&lt;/span&gt;;
+    }
+    &lt;span class="keyword"&gt;try&lt;/span&gt;
+    {
+        user = (JoomlaUser)&lt;span class="local-variable"&gt;this&lt;/span&gt;.sjt.queryForObject(sql, &lt;span class="keyword"&gt;new&lt;/span&gt; UserMapper(&lt;span class="predefined-constant"&gt;null&lt;/span&gt;), &lt;span class="keyword"&gt;new&lt;/span&gt; &lt;span class="predefined-type"&gt;Object&lt;/span&gt;&lt;span class="type"&gt;[]&lt;/span&gt; { username });
+    }
+    &lt;span class="keyword"&gt;catch&lt;/span&gt; (DataAccessException e) {}
+    &lt;span class="keyword"&gt;return&lt;/span&gt; user;
+}
+&lt;/span&gt;&lt;/code&gt;&lt;br /&gt;&lt;/pre&gt;
+
+	&lt;p&gt;So if you have a version &gt;= 3.0.0, the correct table is &lt;strong&gt;#__sdi_user&lt;/strong&gt; .&lt;/p&gt;
+
+
+	&lt;p&gt;The good way to make it work, is installing on a (working) v2.5.x Jommla! the last full package &lt;strong&gt;easysdi-3.1.4-stable-full.zip&lt;/strong&gt; and check that all items are active (the plugin for example).&lt;br /&gt;And use the proxy.war (version 3.0.0) on tomcat.&lt;/p&gt;
+
+
+	&lt;p&gt;Proxy install: &lt;a class="external" href="https://forge.easysdi.org/projects/proxy/wiki"&gt;https://forge.easysdi.org/projects/proxy/wiki&lt;/a&gt;&lt;br /&gt;Package install: &lt;a class="external" href="https://forge.easysdi.org/projects/easysdi/wiki/Package_installation"&gt;https://forge.easysdi.org/projects/easysdi/wiki/Package_installation&lt;/a&gt;&lt;/p&gt;    </content>
+  </entry>
+  <entry>
+    <title>PROXY: Differences in DB between proxy and joomla</title>
+    <link rel="alternate" href="http://forge.easysdi.org/boards/18/topics/474"/>
+    <id>http://forge.easysdi.org/boards/18/topics/474</id>
+    <updated>2013-12-12T12:55:28Z</updated>
+    <author>
+      <name>Frankowski Piotr</name>
+      <email>piotr.frankowski@comarch.com</email>
+    </author>
+    <content type="html">
+&lt;p&gt;Hi,&lt;/p&gt;
+
+
+	&lt;p&gt;I've installed joomla component (easysdi-3.1.4-stable-full.zip) from &lt;a class="external" href="https://forge.easysdi.org/projects/easysdi/files"&gt;https://forge.easysdi.org/projects/easysdi/files&lt;/a&gt;, and I don't have in db tables #__sdi_account. This table are used to fetch user: &lt;a class="external" href="https://forge.easysdi.org/projects/easysdi/repository/entry/tags/proxy/2.4.1/java/1.5/src/org/easysdi/security/JoomlaProvider.java#L105"&gt;https://forge.easysdi.org/projects/easysdi/repository/entry/tags/proxy/2.4.1/java/1.5/src/org/easysdi/security/JoomlaProvider.java#L105&lt;/a&gt; - yes this is version 2.4.1 of proxy.war, but there's no 3.0.0 version to browse code. I'm forced to use Joomla in version 2.5. Question is, what should I install, to have complete enviroment?&lt;/p&gt;    </content>
+  </entry>
+  <entry>
+    <title>PROXY: RE: Spring Security Application</title>
+    <link rel="alternate" href="http://forge.easysdi.org/boards/18/topics/446?r=473#message-473"/>
+    <id>http://forge.easysdi.org/boards/18/topics/446?r=473#message-473</id>
+    <updated>2013-12-12T12:32:55Z</updated>
+    <author>
+      <name>Frankowski Piotr</name>
+      <email>piotr.frankowski@comarch.com</email>
+    </author>
+    <content type="html">
+&lt;p&gt;I found the reason, and probably solved problem. In mysql there's two tables #__users and #__sdi_account, which are joined(on id, and user_id) to retrive joomla user. The reason was that this id and user_id was &lt;br /&gt;incoherent, so the select on this join was returning empty set, so joomlaAuthenticator cannot authenticate, so it return embede Spring Security Application dialog.&lt;/p&gt;    </content>
+  </entry>
+  <entry>
+    <title>PROXY: RE: Spring Security Application</title>
+    <link rel="alternate" href="http://forge.easysdi.org/boards/18/topics/446?r=472#message-472"/>
+    <id>http://forge.easysdi.org/boards/18/topics/446?r=472#message-472</id>
+    <updated>2013-12-11T13:54:53Z</updated>
+    <author>
+      <name>Frankowski Piotr</name>
+      <email>piotr.frankowski@comarch.com</email>
+    </author>
+    <content type="html">
+&lt;p&gt;unfortunately, problem comes back(I don't know why). Is there another version 3.X.X except 3.0.0? &lt;a class="external" href="https://forge.easysdi.org/projects/easysdi/files"&gt;https://forge.easysdi.org/projects/easysdi/files&lt;/a&gt;&lt;/p&gt;    </content>
+  </entry>
+  <entry>
+    <title>PROXY: RE: Spring Security Application</title>
+    <link rel="alternate" href="http://forge.easysdi.org/boards/18/topics/446?r=471#message-471"/>
+    <id>http://forge.easysdi.org/boards/18/topics/446?r=471#message-471</id>
+    <updated>2013-12-05T08:25:59Z</updated>
+    <author>
+      <name>Blatti Yves</name>
+    </author>
+    <content type="html">
+&lt;p&gt;Great news!&lt;br /&gt;Have fun wih easysdi !!&lt;/p&gt;    </content>
+  </entry>
+  <entry>
+    <title>PROXY: RE: Spring Security Application</title>
+    <link rel="alternate" href="http://forge.easysdi.org/boards/18/topics/446?r=470#message-470"/>
+    <id>http://forge.easysdi.org/boards/18/topics/446?r=470#message-470</id>
+    <updated>2013-11-29T13:57:31Z</updated>
+    <author>
+      <name>Frankowski Piotr</name>
+      <email>piotr.frankowski@comarch.com</email>
+    </author>
+    <content type="html">
+&lt;p&gt;Fuck yeah, it works. I've get 3.X, and it works. I really appreciate your help.&lt;/p&gt;    </content>
+  </entry>
+  <entry>
+    <title>PROXY: RE: Spring Security Application</title>
+    <link rel="alternate" href="http://forge.easysdi.org/boards/18/topics/446?r=469#message-469"/>
+    <id>http://forge.easysdi.org/boards/18/topics/446?r=469#message-469</id>
+    <updated>2013-11-29T10:59:46Z</updated>
+    <author>
+      <name>Blatti Yves</name>
+    </author>
+    <content type="html">
+&lt;p&gt;You can't mix versions.&lt;/p&gt;
+
+
+	&lt;p&gt;If you like to work with easysdi v2, you need at least:&lt;br /&gt;- A joomla 1.5.26 on Mysql (see prerequisites)&lt;br /&gt;- EasySdi Core 2.X (Joomla Component)&lt;br /&gt;- EasySdi Proxy  2.X (Joomla Component)&lt;br /&gt;- EasySdi Proxy  2.X (WAR webapp)&lt;/p&gt;
+
+
+	&lt;p&gt;If you like to work with easysdi v3, you need:&lt;br /&gt;- A joomla 2.5.x on Mysql (see prerequisites)&lt;br /&gt;- EasySdi Fullpackage 3.X (Joomla Components + plugins, current is 3.1.4 I think)&lt;br /&gt;- EasySdi Proxy  3.X (WAR webapp)&lt;/p&gt;
+
+
+	&lt;p&gt;I can only help on easysdi v2.x, I never used v3.x (FYI: easysdi v4 will be available next year)&lt;/p&gt;    </content>
+  </entry>
+</feed>

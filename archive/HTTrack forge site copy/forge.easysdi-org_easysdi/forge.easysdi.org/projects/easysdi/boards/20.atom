@@ -1,0 +1,343 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>easySDI: MONITOR</title>
+  <link rel="self" href="http://forge.easysdi.org/projects/easysdi/boards/20.atom"/>
+  <link rel="alternate" href="http://forge.easysdi.org/projects/easysdi/boards/20"/>
+  <id>http://forge.easysdi.org/</id>
+  <icon>http://forge.easysdi.org/favicon.ico?1413918776</icon>
+  <updated>2015-03-06T11:47:09Z</updated>
+  <author>
+    <name>easySDI Forge</name>
+  </author>
+  <generator uri="http://www.redmine.org/">
+Redmine  </generator>
+  <entry>
+    <title>MONITOR: mysql dump for monitor easysdi 4.2.7</title>
+    <link rel="alternate" href="http://forge.easysdi.org/boards/20/topics/579"/>
+    <id>http://forge.easysdi.org/boards/20/topics/579</id>
+    <updated>2015-03-06T11:47:09Z</updated>
+    <author>
+      <name>Pardo Pérez Emilio</name>
+      <email>e.pardo.perez@gmail.com</email>
+    </author>
+    <content type="html">
+&lt;p&gt;Hello&lt;/p&gt;
+
+
+	&lt;p&gt;the sql dump for monitor v2.10 is compatible with the monitor version on easy_sdi 4.2.7&lt;/p&gt;
+
+
+	&lt;p&gt;Thanks&lt;/p&gt;
+
+
+	&lt;p&gt;Epardo&lt;/p&gt;    </content>
+  </entry>
+  <entry>
+    <title>MONITOR: EasySDI Monitor installation</title>
+    <link rel="alternate" href="http://forge.easysdi.org/boards/20/topics/445"/>
+    <id>http://forge.easysdi.org/boards/20/topics/445</id>
+    <updated>2013-10-24T12:26:28Z</updated>
+    <author>
+      <name>kwarek Jarosław</name>
+      <email>jzycinski@ispik.pl</email>
+    </author>
+    <content type="html">
+&lt;p&gt;I hope this forum is still alive. I struggle to make Monitor working. Maybe somebody can help?&lt;/p&gt;
+
+
+	&lt;p&gt;I went through the installation guide and set up everything on linux (centos) machine.&lt;br /&gt;I deployed the latest available Monitor.war (2.1.0) on apache tomcat (7.0.42) and configured it to connect to mysql (5.0.95). I found the latest database script in your repository (as it is not listed in Files download page https://forge.easysdi.org/projects/monitor/files).&lt;br /&gt;&lt;a class="external" href="http://{Server}/Monitor/jobs"&gt;http://{Server}/Monitor/jobs&lt;/a&gt; produces answer. However in tomcat log there is exception stacktrace:&lt;br /&gt;java.lang.NumberFormatException: null&lt;br /&gt;        at java.lang.Integer.parseInt(Integer.java:417)&lt;br /&gt;        at java.lang.Integer.parseInt(Integer.java:499)&lt;br /&gt;        at org.easysdi.monitor.gui.webapp.controllers.JobsCollectionController.show(JobsCollectionController.java:137)&lt;br /&gt;I am also able to create a new job by a REST call.  I tried to use more REST API but I didn't manage to do much.&lt;/p&gt;
+
+
+	&lt;p&gt;For client (GUI) I have joomla 1.5.26.&lt;br /&gt;I managed to install EasySDI core-I tried various versions 2.1.0 up to 2.5.0 along with latest EasySDI Monitor  (2.1.0).&lt;br /&gt;I also set up in joomla Monitor service url, so it can work with REST API.&lt;/p&gt;
+
+
+	&lt;p&gt;Unfortunately I am not able to force it to work. No job is created. Instead I can see a small box with content: Error, status:200 message:OK.&lt;/p&gt;
+
+
+	&lt;p&gt;Did I forget about something? Is there any combination of module versions that works smoothly?&lt;/p&gt;
+
+
+	&lt;p&gt;I will appreciate your help.&lt;/p&gt;    </content>
+  </entry>
+  <entry>
+    <title>MONITOR: RE: MONITOR - problem with Joomla component (CURL error: The requested URL returned erro...</title>
+    <link rel="alternate" href="http://forge.easysdi.org/boards/20/topics/268?r=406#message-406"/>
+    <id>http://forge.easysdi.org/boards/20/topics/268?r=406#message-406</id>
+    <updated>2012-06-22T06:12:37Z</updated>
+    <author>
+      <name>Mérour Xavier</name>
+    </author>
+    <content type="html">
+&lt;p&gt;Hello Tanya,&lt;/p&gt;
+
+
+	&lt;p&gt;Welcome back with EasySDI :-)&lt;/p&gt;
+
+
+	&lt;p&gt;Actually, moving to Joomla 2.5 is a big concern for the PCS.&lt;br /&gt;It's on the way since we are currently rewriting the two first EasySDI components (CORE and PROXY) for Joomla 2.5.&lt;/p&gt;
+
+
+	&lt;p&gt;Concerning MONITOR, nothing planned so far. The Danish guys may give some more info about it... I let them eventually answer.&lt;/p&gt;
+
+
+	&lt;p&gt;Regards,&lt;/p&gt;
+
+
+	&lt;p&gt;Xavier&lt;/p&gt;    </content>
+  </entry>
+  <entry>
+    <title>MONITOR: RE: MONITOR - problem with Joomla component (CURL error: The requested URL returned erro...</title>
+    <link rel="alternate" href="http://forge.easysdi.org/boards/20/topics/268?r=405#message-405"/>
+    <id>http://forge.easysdi.org/boards/20/topics/268?r=405#message-405</id>
+    <updated>2012-06-21T18:50:05Z</updated>
+    <author>
+      <name>Haddad TC</name>
+      <email>tchaddad@gmail.com</email>
+    </author>
+    <content type="html">
+&lt;p&gt;Hello Xavier&lt;/p&gt;
+
+
+	&lt;p&gt;I made some success, but had to put the project aside due to changes at my work. Now I am back and am going to try to resume using the latest files. I'm curious: what is the status of moving to Joomla versions higher than 1.5.x? This version will cease to be supported in 2012, so I am just wondering?&lt;/p&gt;
+
+
+	&lt;p&gt;thanks,&lt;/p&gt;
+
+
+	&lt;p&gt;Tanya&lt;/p&gt;    </content>
+  </entry>
+  <entry>
+    <title>MONITOR: RE: Using EasySDI Monitor</title>
+    <link rel="alternate" href="http://forge.easysdi.org/boards/20/topics/398?r=404#message-404"/>
+    <id>http://forge.easysdi.org/boards/20/topics/398?r=404#message-404</id>
+    <updated>2012-06-01T15:31:30Z</updated>
+    <author>
+      <name>Bell Patrick</name>
+      <email>pdbe@bgs.ac.uk</email>
+    </author>
+    <content type="html">
+&lt;p&gt;Tom&lt;/p&gt;
+
+
+	&lt;p&gt;Many thanks for your help and patience. I am now making progress.&lt;/p&gt;
+
+
+	&lt;p&gt;Many regards.&lt;/p&gt;
+
+
+	&lt;p&gt;Patrick&lt;/p&gt;    </content>
+  </entry>
+  <entry>
+    <title>MONITOR: RE: Using EasySDI Monitor</title>
+    <link rel="alternate" href="http://forge.easysdi.org/boards/20/topics/398?r=403#message-403"/>
+    <id>http://forge.easysdi.org/boards/20/topics/398?r=403#message-403</id>
+    <updated>2012-05-24T07:34:42Z</updated>
+    <author>
+      <name>Bergstedt Thomas</name>
+      <email>thomas.Bergstedt@atkinsglobal.com</email>
+    </author>
+    <content type="html">
+&lt;p&gt;Extra image&lt;/p&gt;    </content>
+  </entry>
+  <entry>
+    <title>MONITOR: RE: Using EasySDI Monitor</title>
+    <link rel="alternate" href="http://forge.easysdi.org/boards/20/topics/398?r=402#message-402"/>
+    <id>http://forge.easysdi.org/boards/20/topics/398?r=402#message-402</id>
+    <updated>2012-05-24T07:33:26Z</updated>
+    <author>
+      <name>Bergstedt Thomas</name>
+      <email>thomas.Bergstedt@atkinsglobal.com</email>
+    </author>
+    <content type="html">
+&lt;p&gt;Hey Patrick&lt;/p&gt;
+
+
+	&lt;p&gt;sorry I forgot to answer your last questions.&lt;/p&gt;
+
+
+	&lt;p&gt;I have opload 4 images showing have to set a WMS getmap request up for the following url in the monitor modul&lt;/p&gt;
+
+
+	&lt;p&gt;&lt;a class="external" href="http://www.viskort.dk/VisKort/WMS.ashx?LAYERS=viskort%3ABorgerservice&amp;#38;TRANSPARENT=TRUE&amp;#38;SERVICE=WMS&amp;#38;VERSION=1.1.1&amp;#38;REQUEST=GetMap&amp;#38;STYLES=&amp;#38;FORMAT=image%2Fpng&amp;#38;SRS=EPSG%3A25832&amp;#38;BBOX=683609.6,6198534.4,696716.8,6211641.6&amp;#38;WIDTH=256&amp;#38;HEIGHT=256"&gt;http://www.viskort.dk/VisKort/WMS.ashx?LAYERS=viskort%3ABorgerservice&amp;#38;TRANSPARENT=TRUE&amp;#38;SERVICE=WMS&amp;#38;VERSION=1.1.1&amp;#38;REQUEST=GetMap&amp;#38;STYLES=&amp;#38;FORMAT=image%2Fpng&amp;#38;SRS=EPSG%3A25832&amp;#38;BBOX=683609.6,6198534.4,696716.8,6211641.6&amp;#38;WIDTH=256&amp;#38;HEIGHT=256&lt;/a&gt;&lt;/p&gt;
+
+
+	&lt;p&gt;Your need to set up a "Getmap" request up for the job url. Here you need to set the parameters for the request and choose the type "getmap" &lt;br /&gt;LAYERS=viskort%3ABorgerservice&amp;#38;TRANSPARENT=TRUE&amp;#38;SERVICE=WMS&amp;#38;VERSION=1.1.1&amp;#38;REQUEST=GetMap&amp;#38;STYLES=&amp;#38;FORMAT=image%2Fpng&amp;#38;SRS=EPSG%3A25832&amp;#38;BBOX=683609.6,6198534.4,696716.8,6211641.6&amp;#38;WIDTH=256&amp;#38;HEIGHT=256&lt;/p&gt;
+
+
+	&lt;p&gt;You should test your url before setting it up.&lt;/p&gt;
+
+
+	&lt;p&gt;WMS only supports the request types "GetMap" and "GetCapabilities"&lt;/p&gt;
+
+
+	&lt;p&gt;Hope this helps.&lt;/p&gt;
+
+
+	&lt;p&gt;Thomas&lt;/p&gt;    </content>
+  </entry>
+  <entry>
+    <title>MONITOR: RE: Using EasySDI Monitor</title>
+    <link rel="alternate" href="http://forge.easysdi.org/boards/20/topics/398?r=401#message-401"/>
+    <id>http://forge.easysdi.org/boards/20/topics/398?r=401#message-401</id>
+    <updated>2012-05-23T16:17:56Z</updated>
+    <author>
+      <name>Bell Patrick</name>
+      <email>pdbe@bgs.ac.uk</email>
+    </author>
+    <content type="html">
+&lt;p&gt;If anyone can help me with this it would be much appreciated. Perhaps a screenshot of the Joomla interface that allows you to set different requests would be useful to help me see where I'm going wrong? Attached is a screenshot of the jobs I've set up. Can anyone point me at where I should be looking to set up different requests for a job looking at a given WMS endpoint e.g. different getmap requests? My job currently has the WMS endpoint associated with it. GetCapability requests are sent to it, but how do I send other types of request?&lt;/p&gt;
+
+
+	&lt;p&gt;Many thanks&lt;/p&gt;
+
+
+	&lt;p&gt;Patrick&lt;/p&gt;    </content>
+  </entry>
+  <entry>
+    <title>MONITOR: RE: Using EasySDI Monitor</title>
+    <link rel="alternate" href="http://forge.easysdi.org/boards/20/topics/398?r=400#message-400"/>
+    <id>http://forge.easysdi.org/boards/20/topics/398?r=400#message-400</id>
+    <updated>2012-05-02T16:26:13Z</updated>
+    <author>
+      <name>Bell Patrick</name>
+      <email>pdbe@bgs.ac.uk</email>
+    </author>
+    <content type="html">
+&lt;p&gt;Thanks very much for your help Thomas!&lt;/p&gt;
+
+
+	&lt;p&gt;I'm up and running now and can see everything via the joomla interface.&lt;/p&gt;
+
+
+	&lt;p&gt;I just have one more question if I may?&lt;/p&gt;
+
+
+	&lt;p&gt;I've created a couple of jobs and associated a WMS endpoint with them. These successfully run at my set interval, sending a GetCapabilities request and record the responses.&lt;/p&gt;
+
+
+	&lt;p&gt;What I can't work out how to do is send other types of request such as GetMap requests so that I can fully monitor my services meet the INSPIRE quality of service?&lt;/p&gt;
+
+
+	&lt;p&gt;Are you able to point me in the right direction on how to set up different requests for a job looking at a given WMS endpoint?&lt;/p&gt;
+
+
+	&lt;p&gt;many thanks in advance.&lt;/p&gt;
+
+
+	&lt;p&gt;Patrick&lt;/p&gt;    </content>
+  </entry>
+  <entry>
+    <title>MONITOR: RE: Using EasySDI Monitor</title>
+    <link rel="alternate" href="http://forge.easysdi.org/boards/20/topics/398?r=399#message-399"/>
+    <id>http://forge.easysdi.org/boards/20/topics/398?r=399#message-399</id>
+    <updated>2012-04-20T08:23:12Z</updated>
+    <author>
+      <name>Bergstedt Thomas</name>
+      <email>thomas.Bergstedt@atkinsglobal.com</email>
+    </author>
+    <content type="html">
+&lt;p&gt;Hey Patrick&lt;/p&gt;
+
+
+	&lt;p&gt;I don't think there is a user manual for EasySDI Monitor.&lt;/p&gt;
+
+
+	&lt;p&gt;1) Have you set the Monitor service url in Joomla monitor configuration. Use firefox firebug to see the calls if the rest calls are working.&lt;br /&gt;2) Are your sorry the job have be create in the rigth way. The job needs a request to run with. The request needs to be create after a job have been created.&lt;br /&gt;3) Have your looked in the Tomcat service Monitor log fil to see any errors server errors&lt;br /&gt;4) If you are planing to use only the service part the free tool RestClient &lt;a class="external" href="http://code.google.com/p/rest-client/"&gt;http://code.google.com/p/rest-client/&lt;/a&gt; is nice to use.&lt;/p&gt;
+
+
+	&lt;p&gt;The request should work http://domain/Monitor/jobs/{jobname}/status&lt;br /&gt;Eks. Remeber to use a proxy if the calls are been called on localhost&lt;br /&gt;&lt;a class="external" href="http://localhost:8080/Monitor/jobs/SLA_URLER/status"&gt;http://localhost:8080/Monitor/jobs/SLA_URLER/status&lt;/a&gt;&lt;/p&gt;    </content>
+  </entry>
+  <entry>
+    <title>MONITOR: Using EasySDI Monitor</title>
+    <link rel="alternate" href="http://forge.easysdi.org/boards/20/topics/398"/>
+    <id>http://forge.easysdi.org/boards/20/topics/398</id>
+    <updated>2012-04-19T15:53:30Z</updated>
+    <author>
+      <name>Bell Patrick</name>
+      <email>pdbe@bgs.ac.uk</email>
+    </author>
+    <content type="html">
+&lt;p&gt;Can anyone point me at a user manual for EasySDI Monitor? I think I have it installed OK and have a simple html form which successfully adds jobs by posting to the Monitor rest endpoint. But I can't run any jobs (using {URL_Monitor}/jobs/{name_job}/status - just get a message back saying success=false)or see any jobs in the Joomla component.&lt;/p&gt;
+
+
+	&lt;p&gt;Any suggestions for possible things I might be doing wrong would be gratefully received.&lt;/p&gt;
+
+
+	&lt;p&gt;Thanks&lt;/p&gt;
+
+
+	&lt;p&gt;Patrick&lt;/p&gt;    </content>
+  </entry>
+  <entry>
+    <title>MONITOR: RE: My SQL dump that is compatible with v2.1.0</title>
+    <link rel="alternate" href="http://forge.easysdi.org/boards/20/topics/378?r=379#message-379"/>
+    <id>http://forge.easysdi.org/boards/20/topics/378?r=379#message-379</id>
+    <updated>2012-03-14T21:09:27Z</updated>
+    <author>
+      <name>Bergstedt Thomas</name>
+      <email>thomas.Bergstedt@atkinsglobal.com</email>
+    </author>
+    <content type="html">
+&lt;p&gt;The latest mysql dump can be found in the svn trunk&lt;br /&gt;svn://www.easysdi.org/easysdi/trunk/monitor/java/1.5/dumps/db_dump_mysql.sql&lt;/p&gt;    </content>
+  </entry>
+  <entry>
+    <title>MONITOR: My SQL dump that is compatible with v2.1.0</title>
+    <link rel="alternate" href="http://forge.easysdi.org/boards/20/topics/378"/>
+    <id>http://forge.easysdi.org/boards/20/topics/378</id>
+    <updated>2012-03-14T16:21:05Z</updated>
+    <author>
+      <name>Bell Patrick</name>
+      <email>pdbe@bgs.ac.uk</email>
+    </author>
+    <content type="html">
+&lt;p&gt;I'm trying to use the latest release (2.1.0) of EasySDI, but am getting an error due to an unknown field called 'SAVE_RESPONSE'. I'm using the mysql SQL dump for v2.0.0 as one isn't currently supplied for v2.1. This version of the SQL dump works fine with the v2.0.0 war.&lt;/p&gt;
+
+
+	&lt;p&gt;Do you possibly have a mysql SQL dump that is compatible with v2.1.0?&lt;/p&gt;
+
+
+	&lt;p&gt;Many thanks in advance.&lt;/p&gt;    </content>
+  </entry>
+  <entry>
+    <title>MONITOR: Mootools upgrade plugin problem</title>
+    <link rel="alternate" href="http://forge.easysdi.org/boards/20/topics/369"/>
+    <id>http://forge.easysdi.org/boards/20/topics/369</id>
+    <updated>2011-12-16T10:06:22Z</updated>
+    <author>
+      <name>Portier Thomas</name>
+      <email>portier@datakode.fr</email>
+    </author>
+    <content type="html">
+&lt;p&gt;If you have the mootools upgrade plugin enabled, reports can't be genereted.&lt;br /&gt;In order to disable this plugin only for the Monitor component, add the folowing code in your system index.php template :&lt;/p&gt;
+
+
+	&lt;p&gt;&amp;lt;head&amp;gt;&lt;/p&gt;
+
+
+	&lt;p&gt;&lt;?php&lt;/p&gt;
+
+
+	&lt;p&gt;//Remove Mootools Upgrade //&lt;br /&gt;$document =&amp;#38; JFactory::getDocument();&lt;br /&gt;if($option == 'com_easysdi_monitor') {    &lt;br /&gt;  $headerstuff=$document-&gt;getHeadData();&lt;br /&gt;  unset($headerstuff['scripts']['/plugins/system/mtupgrade/mootools.js']);//="/media/system/js/mootools.js";&lt;br /&gt;  $headerstuff['scripts']['/media/system/js/mootools.js']="text/javascript";&lt;br /&gt;  $document-&gt;setHeadData($headerstuff);&lt;br /&gt;}&lt;/p&gt;
+
+
+	&lt;p&gt;?&gt;&lt;/p&gt;
+
+
+	&lt;p&gt;&amp;lt;jdoc:include type="head" /&amp;gt;&lt;/p&gt;    </content>
+  </entry>
+  <entry>
+    <title>MONITOR: RE: Problems with CSW getrecords</title>
+    <link rel="alternate" href="http://forge.easysdi.org/boards/20/topics/320?r=322#message-322"/>
+    <id>http://forge.easysdi.org/boards/20/topics/320?r=322#message-322</id>
+    <updated>2011-09-16T10:22:05Z</updated>
+    <author>
+      <name>Larsen de Martino Jorgen</name>
+      <email>jolde@kms.dk</email>
+    </author>
+    <content type="html">
+&lt;p&gt;I have created and issue #478 and have asked ATKINS to provide an estimate for fixing the issue&lt;/p&gt;
+
+
+	&lt;p&gt;Because of the INSPIRE quality of service requirements, it is crucial for us, National survey and cadastre Denmark, to have this issue fixed and ready for deployment asap.&lt;/p&gt;    </content>
+  </entry>
+</feed>

@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<!-- Mirrored from forge.easysdi.org/projects/easysdi/wiki/4_shop_configuration by HTTrack Website Copier/3.x [XR&CO'2014], Wed, 29 Jan 2020 11:23:34 GMT -->
+<!-- Added by HTTrack --><meta http-equiv="content-type" content="text/html;charset=utf-8" /><!-- /Added by HTTrack -->
+<head>
+<meta charset="utf-8" />
+<title>4 shop configuration - easySDI - easySDI Forge</title>
+<meta name="description" content="Redmine" />
+<meta name="keywords" content="issue,bug,tracker" />
+<meta content="authenticity_token" name="csrf-param" />
+<meta content="KSbySdagXxOr/RIWnDaa7ws08VWjS/k1zNEJmufwces=" name="csrf-token" />
+<link rel='shortcut icon' href='https://forge.easysdi.org/favicon.ico?1413918776' />
+<link href="../../../stylesheets/jquery/jquery-ui-1.9.28dfc.css?1413918776" media="all" rel="stylesheet" type="text/css" />
+<link href="../../../themes/easysdi/stylesheets/applicationa60a.css?1406896293" media="all" rel="stylesheet" type="text/css" />
+
+<script src="../../../javascripts/jquery-1.8.3-ui-1.9.2-ujs-2.0.38dfc.js?1413918776" type="text/javascript"></script>
+<script src="../../../javascripts/application8dfc.js?1413918776" type="text/javascript"></script>
+<script type="text/javascript">
+//<![CDATA[
+$(window).load(function(){ warnLeavingUnsaved('Cette page contient du texte non sauvegardé qui sera perdu si vous quittez la page.'); });
+//]]>
+</script>
+
+
+<!-- page specific tags -->
+</head>
+<body class="theme-Easysdi project-easysdi controller-wiki action-show">
+<div id="wrapper">
+<div id="wrapper2">
+<div id="wrapper3">
+<div id="top-menu">
+    <div id="account">
+        <ul><li><a href="https://forge.easysdi.org/login" class="login">Connexion</a></li></ul>    </div>
+    
+    <ul><li><a href="https://forge.easysdi.org/" class="home">Accueil</a></li>
+<li><a href="https://forge.easysdi.org/projects" class="projects">Projets</a></li>
+<li><a href="http://www.redmine.org/guide" class="help">Aide</a></li></ul></div>
+
+<div id="header">
+    <div id="quick-search">
+        <form accept-charset="UTF-8" action="https://forge.easysdi.org/projects/easysdi/search" method="get"><div style="margin:0;padding:0;display:inline"><input name="utf8" type="hidden" value="&#x2713;" /></div>
+        <input name="wiki_pages" type="hidden" value="1" />
+        <label for='q'>
+          <a href="../search.html" accesskey="4">Recherche</a>:
+        </label>
+        <input accesskey="f" class="small" id="q" name="q" size="20" type="text" />
+</form>        
+    </div>
+
+    <h1>easySDI</h1>
+
+    <div id="main-menu">
+        <ul><li><a href="../../easysdi.html" class="overview">Aperçu</a></li>
+<li><a href="https://forge.easysdi.org/projects/easysdi/activity" class="activity">Activité</a></li>
+<li><a href="../roadmap.html" class="roadmap">Roadmap</a></li>
+<li><a href="https://forge.easysdi.org/projects/easysdi/issues" class="issues">Demandes</a></li>
+<li><a href="../news.html" class="news">Annonces</a></li>
+<li><a href="Documentation.html" class="wiki selected">Wiki</a></li>
+<li><a href="../boards.html" class="boards">Forums</a></li>
+<li><a href="../files.html" class="files">Fichiers</a></li>
+<li><a href="https://forge.easysdi.org/projects/easysdi/repository" class="repository">Dépôt</a></li></ul>
+    </div>
+</div>
+
+<div id="main" class="">
+    <div id="sidebar">
+          
+<h3>Wiki</h3>
+<ul>
+  <li><a href="Documentation.html">Page de démarrage</a></li>
+  <li><a href="index.html">Index par titre</a></li>
+  <li><a href="date_index.html">Index par date</a></li>
+</ul>
+
+
+        
+    </div>
+
+    <div id="content">
+        
+        <div class="contextual">
+  
+  
+  
+  
+  
+  
+
+</div>
+
+<p class="breadcrumb"><a href="Documentation.html">Documentation</a> » <a href="4.html">4</a> » </p>
+
+
+<div class="wiki wiki-page">
+  <a name="Shop-configuration"></a>
+<h1 >Shop configuration<a href="#Shop-configuration" class="wiki-anchor">&para;</a></h1>
+
+
+<pre>
+Warning: this page is under construction !
+</pre>
+
+	<ul class="toc"><li><a href="#Shop-configuration">Shop configuration</a><ul><li><a href="#Intro">Intro</a></li><li><a href="#Prerequisites">Prerequisites</a></li><li><a href="#Back-end-configuration">Back-end configuration</a><ul><li><a href="#Global-configuration">Global configuration</a></li><li><a href="#Users-organims-roles">Users, organims, roles</a></li><li><a href="#Perimeters-Extraction-only">Perimeters [Extraction only]</a><ul><li><a href="#Free-perimeter">Free perimeter</a></li><li><a href="#User-perimeter">User perimeter</a></li><li><a href="#Custom-entities-perimeter">Custom entities perimeter</a></li></ul>
+</li><li><a href="#Properties-Extraction-only">Properties [Extraction only]</a><ul><li><a href="#Properties-types">Properties types</a></li><li><a href="#Restricting-access-to-a-list-of-providers">Restricting access to a list of providers</a></li></ul>
+</li><li><a href="#Pricing-v43-Extraction-only">Pricing (v4.3+) [Extraction only]</a></li><li><a href="#SHOP-emails-customization-v44">SHOP emails customization (v4.4+)</a></li></ul>
+</li><li><a href="#Front-end-supplier">Front-end : supplier</a><ul><li><a href="#Configuring-a-product">Configuring a product</a><ul><li><a href="#Download">Download</a></li><li><a href="#Upload">Upload</a></li><li><a href="#Restrict-access">Restrict access</a></li><li><a href="#Extraction">Extraction</a></li><li><a href="#Pricing">Pricing</a></li><li><a href="#Restrict-access-2">Restrict access</a></li></ul>
+</li><li><a href="#Get-notified-of-orders">Get notified of orders</a></li><li><a href="#Get-your-products-order-by-web-services-for-extraction-automation">Get your product's order by web services, for extraction automation</a></li></ul>
+</li><li><a href="#Front-end-client">Front-end : client</a><ul><li><a href="#Order-process">Order process</a><ul><li><a href="#Add-to-basket">Add to basket</a></li><li><a href="#Set-perimeter">Set perimeter</a></li><li><a href="#Save-as-a-draft">Save as a draft</a></li><li><a href="#Ask-for-estimate">Ask for estimate</a></li><li><a href="#Place-order">Place order</a></li><li><a href="#Get-your-files">Get your files</a></li></ul></li></ul></li></ul></li></ul>
+
+
+	<a name="Intro"></a>
+<h2 >Intro<a href="#Intro" class="wiki-anchor">&para;</a></h2>
+
+
+	<p><strong>easySDI shop offers two main features:</strong></p>
+
+
+	<ul>
+	<li><strong>Download</strong> : You can offer to providers to upload files that will be available by direct download
+	<ul>
+	<li>3 different types of upload/download offered:
+	<ul>
+	<li>One file per resource/version: uploaded on easySDI platform</li>
+		<li>One file per resource/version : by remote URL</li>
+		<li>Many files per resource/version : using a map to choose which file to download</li>
+	</ul>
+	</li>
+		<li>Download access can be limited to users/organisms of organisms categories</li>
+	</ul>
+	</li>
+		<li><strong>Extraction</strong> : You can offer to:
+	<ul>
+	<li>Put a product (resource/version) in a basket</li>
+		<li>Define properties for each product (like file format, projection... administrator can edit the properties available, and suppliers choose the ones the want)</li>
+		<li>Define a perimeter for the order</li>
+		<li>Define pricing for product, and see the total in the basket (v4.3+)</li>
+		<li>Save an order as a draft</li>
+		<li>Ask for estimate</li>
+		<li>Notifiy suppliers when order are placed</li>
+		<li>Restrict access on products to users/organisms of organisms categories</li>
+	</ul></li>
+	</ul>
+
+
+	<a name="Prerequisites"></a>
+<h2 >Prerequisites<a href="#Prerequisites" class="wiki-anchor">&para;</a></h2>
+
+
+Minimal requirements for easySDI SHOP to run are:
+	<ul>
+	<li>For download and extraction:
+	<ul>
+	<li>A functional easySDI CATALOG with at least one resource type with "Diffusion enabled" 
+	<ul>
+	<li>How to configure easySDI CATALOG: <a href="4_catalog_configuration.html" class="wiki-page">Catalog Configuration</a></li>
+		<li>To enable Diffusion on a ressource type go to: Components/EasySDI/Catalog/Resource types , edit the resource type you want to be "orderable" and toggle diffusion to "YES" </li>
+		<li>Create at least one resource of the type you enabled "Diffusion" </li>
+	</ul>
+	</li>
+	</ul>
+	</li>
+		<li>For extraction
+	<ul>
+	<li>A functional easySDI MAP
+	<ul>
+	<li>How to configure easySDI MAP: <a href="4_map_configuration.html" class="wiki-page">Map Configuration</a></li>
+		<li>TIP: configure a specific map for your SHOP, because you'll certainly want specific tools in this map that don't belongs in other maps or vice versa.</li>
+		<li>TIP: pay attention to the "Proxyhost" section, as MAP features used by SHOP needs features not offered by default php proxy</li>
+	</ul></li>
+	</ul></li>
+	</ul>
+
+
+<hr />
+
+
+	<a name="Back-end-configuration"></a>
+<h2 >Back-end configuration<a href="#Back-end-configuration" class="wiki-anchor">&para;</a></h2>
+
+
+	<a name="Global-configuration"></a>
+<h3 >Global configuration<a href="#Global-configuration" class="wiki-anchor">&para;</a></h3>
+
+
+	<ul>
+	<li>In Components/EasySDI/Shop click "Options" on the top right
+	<ul>
+	<li>Edit those fields according to your needs<br />Note: all fields are mandatory. If you only use download features, you can keep default or dummy values for extraction
+	<ul>
+	<li>Maximum size of the file to upload (MB) : [extraction and download] this is the max size that a provider can upload    </li>
+		<li>Folder to store uploaded diffusion package : [download]: choose the folder where packaged data for download will be stored (securize this folder with an htaccess)</li>
+		<li>Folder to store uploaded data for integration purpose : if you have an integration system, this is where file will be uploaded to (securize this folder with an htaccess)</li>
+		<li>Map context for the basket : [extraction] the easySDI MAP you created for the shop    </li>
+		<li>Global extraction user : [extraction] this is the user that will have access to the <a href="4_shop_wps.html" class="wiki-page">WPS</a> service (v4.0+) or <a href="4_shop_extraction_interface.html" class="wiki-page">extractionInterface</a> (v4.3+)
+	<ul>
+	<li>This user will have access to ALL order (in sent status) of ALL providers</li>
+		<li>To give access to the service to a specific organism (with only it's products): set it in Contact/Organisms</li>
+	</ul>
+	</li>
+		<li>Folder to store the uploaded order responses : [extraction] Files containing order's response data files will be uploaded here (securize this folder with an htaccess)</li>
+		<li>Archive order every (days) : [extraction] (v4.0 - 4.2) Number of days before an completed order gets archived (response file is still available)</li>
+		<li>Historize order every (days) : [extraction] (v4.0 - 4.2) Number of days before an completed order gets historized (response file is deleted)</li>
+		<li>Order response file retention (days) : [extraction] (v4.3+) Number of days before response file is deleted, so status change</li>
+		<li>Surface display precision : [extraction] Number of digits to show in fractional</li>
+		<li>Maximum value to display in meters : [extraction]    </li>
+		<li>Terms of use : [extraction and download] URL to point to for terms and condition, can be absolute or relative and point to pages or documents</li>
+		<li>Basket footer message : [extraction]</li>
+	</ul></li>
+	</ul></li>
+	</ul>
+
+
+	<p>Don't forget to securize folders defined here with an .htaccess to restrict access to files stored in these directories : <br /><pre>
+Options -Indexes
+deny from all
+</pre></p>
+
+
+	<a name="Users-organims-roles"></a>
+<h3 >Users, organims, roles<a href="#Users-organims-roles" class="wiki-anchor">&para;</a></h3>
+
+
+	<p>DOC TODO</p>
+
+
+	<a name="Perimeters-Extraction-only"></a>
+<h3 >Perimeters [Extraction only]<a href="#Perimeters-Extraction-only" class="wiki-anchor">&para;</a></h3>
+
+
+	<p>Perimeters must be defined in backend by the administrator, then diffusion managers can use them on diffusions (products).<br />There is 3 types of perimeters that can be used:</p>
+
+
+	<a name="Free-perimeter"></a>
+<h4 >Free perimeter<a href="#Free-perimeter" class="wiki-anchor">&para;</a></h4>
+
+
+Free perimeter is a user definable polygon (only one, no multi-polygon, no donuts). Can be defined by:
+	<ul>
+	<li>Polygon tool (add points, move points, divide segments)</li>
+		<li>Rectangle tool (clig and drag rectangle, then rotate)</li>
+		<li>Points imports (CSV style list of points in the CRS of the map)</li>
+	</ul>
+
+
+	<a name="User-perimeter"></a>
+<h4 >User perimeter<a href="#User-perimeter" class="wiki-anchor">&para;</a></h4>
+
+
+	<p>Is an administrator defined perimter in WKT specific to the user.<br />Can be used to create an order (=polygon), or limit the selection of entities in the basket perimter (see: Custom entities perimeter).</p>
+
+
+	<a name="Custom-entities-perimeter"></a>
+<h4 >Custom entities perimeter<a href="#Custom-entities-perimeter" class="wiki-anchor">&para;</a></h4>
+
+
+	<p>States, districts, parcels any boundary/objects you want an order to be defined by.<br />Are defined by a WMS layer + a WFS service.<br />Geometries are not stored, only the identifiers and names are stored and provider to supplier by web services.</p>
+
+
+	<a name="Properties-Extraction-only"></a>
+<h3 >Properties [Extraction only]<a href="#Properties-Extraction-only" class="wiki-anchor">&para;</a></h3>
+
+
+	<p>Administrator can define multiple properties (and values) in backend, for example a property 'format' which contains 'DXF', 'Shape' and 'MIF/MID'.<br />The administrator can chose if the property is mandatory for the final client.<br />Properties and values are multilingual.</p>
+
+
+	<p>Then in front end, a diffusion manager can set this property on a diffusion (a product) and chose which values can be used.<br />The final client (user who pass the order) can set the property at the time of adding the product in his basket.</p>
+
+
+	<a name="Properties-types"></a>
+<h4 >Properties types<a href="#Properties-types" class="wiki-anchor">&para;</a></h4>
+
+
+	<ul>
+	<li>List (predefined values in BE)</li>
+		<li>Multiselect list (predefined values in BE)</li>
+		<li>Checkbox (predefined values in BE)</li>
+		<li>Text (= free text, one line)</li>
+		<li>Textarea (= free text, multiple lines)</li>
+		<li>Message (readonly text)</li>
+	</ul>
+
+
+	<a name="Restricting-access-to-a-list-of-providers"></a>
+<h4 >Restricting access to a list of providers<a href="#Restricting-access-to-a-list-of-providers" class="wiki-anchor">&para;</a></h4>
+
+
+	<p>DOC TODO</p>
+
+
+	<a name="Pricing-v43-Extraction-only"></a>
+<h3 >Pricing (v4.3+) [Extraction only]<a href="#Pricing-v43-Extraction-only" class="wiki-anchor">&para;</a></h3>
+
+
+	<p>DOC TODO</p>
+
+
+	<a name="SHOP-emails-customization-v44"></a>
+<h3 ><a href="4_SHOP_emails_customization.html" class="wiki-page">SHOP emails customization</a> (v4.4+)<a href="#SHOP-emails-customization-v44" class="wiki-anchor">&para;</a></h3>
+
+
+<hr />
+
+
+	<a name="Front-end-supplier"></a>
+<h2 >Front-end : supplier<a href="#Front-end-supplier" class="wiki-anchor">&para;</a></h2>
+
+
+	<a name="Configuring-a-product"></a>
+<h3 >Configuring a product<a href="#Configuring-a-product" class="wiki-anchor">&para;</a></h3>
+
+
+	<a name="Download"></a>
+<h4 >Download<a href="#Download" class="wiki-anchor">&para;</a></h4>
+
+
+	<a name="Upload"></a>
+<h4 >Upload<a href="#Upload" class="wiki-anchor">&para;</a></h4>
+
+
+	<a name="Restrict-access"></a>
+<h4 >Restrict access<a href="#Restrict-access" class="wiki-anchor">&para;</a></h4>
+
+
+	<a name="Extraction"></a>
+<h4 >Extraction<a href="#Extraction" class="wiki-anchor">&para;</a></h4>
+
+
+	<a name="Pricing"></a>
+<h4 >Pricing<a href="#Pricing" class="wiki-anchor">&para;</a></h4>
+
+
+	<a name="Restrict-access-2"></a>
+<h4 >Restrict access<a href="#Restrict-access-2" class="wiki-anchor">&para;</a></h4>
+
+
+	<a name="Get-notified-of-orders"></a>
+<h3 >Get notified of orders<a href="#Get-notified-of-orders" class="wiki-anchor">&para;</a></h3>
+
+
+	<a name="Get-your-products-order-by-web-services-for-extraction-automation"></a>
+<h3 >Get your product's order by web services, for extraction automation<a href="#Get-your-products-order-by-web-services-for-extraction-automation" class="wiki-anchor">&para;</a></h3>
+
+
+<hr />
+
+
+	<a name="Front-end-client"></a>
+<h2 >Front-end : client<a href="#Front-end-client" class="wiki-anchor">&para;</a></h2>
+
+
+	<a name="Order-process"></a>
+<h3 >Order process<a href="#Order-process" class="wiki-anchor">&para;</a></h3>
+
+
+	<a name="Add-to-basket"></a>
+<h4 >Add to basket<a href="#Add-to-basket" class="wiki-anchor">&para;</a></h4>
+
+
+	<a name="Set-perimeter"></a>
+<h4 >Set perimeter<a href="#Set-perimeter" class="wiki-anchor">&para;</a></h4>
+
+
+	<a name="Save-as-a-draft"></a>
+<h4 >Save as a draft<a href="#Save-as-a-draft" class="wiki-anchor">&para;</a></h4>
+
+
+	<a name="Ask-for-estimate"></a>
+<h4 >Ask for estimate<a href="#Ask-for-estimate" class="wiki-anchor">&para;</a></h4>
+
+
+	<a name="Place-order"></a>
+<h4 >Place order<a href="#Place-order" class="wiki-anchor">&para;</a></h4>
+
+
+	<a name="Get-your-files"></a>
+<h4 >Get your files<a href="#Get-your-files" class="wiki-anchor">&para;</a></h4>
+</div>
+
+
+
+
+
+
+
+
+        
+        <div style="clear:both;"></div>
+    </div>
+</div>
+</div>
+
+<div id="ajax-indicator" style="display:none;"><span>Chargement...</span></div>
+<div id="ajax-modal" style="display:none;"></div>
+
+<div id="footer">
+  <div class="bgl"><div class="bgr">
+    Powered by <a href="http://www.redmine.org/">Redmine</a> &copy; 2006-2014 Jean-Philippe Lang
+  </div></div>
+</div>
+</div>
+</div>
+
+</body>
+
+<!-- Mirrored from forge.easysdi.org/projects/easysdi/wiki/4_shop_configuration by HTTrack Website Copier/3.x [XR&CO'2014], Wed, 29 Jan 2020 11:23:34 GMT -->
+</html>

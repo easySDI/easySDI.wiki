@@ -1,0 +1,319 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>easySDI: SERVICE</title>
+  <link rel="self" href="http://forge.easysdi.org/projects/easysdi/boards/42.atom"/>
+  <link rel="alternate" href="http://forge.easysdi.org/projects/easysdi/boards/42"/>
+  <id>http://forge.easysdi.org/</id>
+  <icon>http://forge.easysdi.org/favicon.ico?1413918776</icon>
+  <updated>2015-04-22T10:37:15Z</updated>
+  <author>
+    <name>easySDI Forge</name>
+  </author>
+  <generator uri="http://www.redmine.org/">
+Redmine  </generator>
+  <entry>
+    <title>SERVICE: RE: Adding a new physical service</title>
+    <link rel="alternate" href="http://forge.easysdi.org/boards/42/topics/575?r=621#message-621"/>
+    <id>http://forge.easysdi.org/boards/42/topics/575?r=621#message-621</id>
+    <updated>2015-04-22T10:37:15Z</updated>
+    <author>
+      <name>Trumpy Eugenio</name>
+      <email>frippe12573@hotmail.com</email>
+    </author>
+    <content type="html">
+&lt;p&gt;Yes,&lt;/p&gt;
+
+
+	&lt;p&gt;I think so too. (Geonetwork version is my problem)&lt;br /&gt;In fact I don't get the three icons you put above (1.1.0, 1.1.1, 1.3.0).&lt;br /&gt;Do you suggest me any solution?&lt;/p&gt;
+
+
+	&lt;p&gt;E.&lt;/p&gt;    </content>
+  </entry>
+  <entry>
+    <title>SERVICE: RE: Adding a new physical service</title>
+    <link rel="alternate" href="http://forge.easysdi.org/boards/42/topics/575?r=619#message-619"/>
+    <id>http://forge.easysdi.org/boards/42/topics/575?r=619#message-619</id>
+    <updated>2015-04-22T09:25:20Z</updated>
+    <author>
+      <name>Blatti Yves</name>
+    </author>
+    <content type="html">
+&lt;p&gt;Hi,&lt;/p&gt;
+
+
+	&lt;p&gt;One step at a time, it'll work ;-)&lt;/p&gt;
+
+
+	&lt;p&gt;If the negotiation goes well, you should see supported versions next to the button, like this:&lt;/p&gt;
+
+
+	&lt;p&gt;&lt;img src="http://forge.easysdi.org/attachments/download/868/nego_service.png" alt="" /&gt;&lt;/p&gt;
+
+
+	&lt;p&gt;You can open your browser debug pannel (CTRL+I on chrome or firefox) to see if you have console or network errors while running the negotiation.&lt;/p&gt;
+
+
+	&lt;p&gt;But I suppose your problem comes from the GeoNetwork version as I mentioned in my other message: &lt;a href="https://forge.easysdi.org/boards/15/topics/617?r=618" class="external"&gt;here&lt;/a&gt;&lt;/p&gt;
+
+
+	&lt;p&gt;Regards.&lt;/p&gt;
+
+
+	&lt;p&gt;Yves&lt;/p&gt;    </content>
+  </entry>
+  <entry>
+    <title>SERVICE: RE: Adding a new physical service</title>
+    <link rel="alternate" href="http://forge.easysdi.org/boards/42/topics/575?r=616#message-616"/>
+    <id>http://forge.easysdi.org/boards/42/topics/575?r=616#message-616</id>
+    <updated>2015-04-21T16:04:39Z</updated>
+    <author>
+      <name>Trumpy Eugenio</name>
+      <email>frippe12573@hotmail.com</email>
+    </author>
+    <content type="html">
+&lt;p&gt;Hello,&lt;/p&gt;
+
+
+	&lt;p&gt;I'm quite new on easySDI.&lt;br /&gt;I have finished to install the components, so now&lt;br /&gt;I'm trying to use the features by administrator side of my joomla site.&lt;/p&gt;
+
+
+	&lt;p&gt;Firstly I was trying to setup a physical service, but I got the same error &lt;br /&gt;here described:&lt;/p&gt;
+
+
+	&lt;p&gt;'Invalid form'&lt;/p&gt;
+
+
+	&lt;p&gt;on saving the service. I filled in all fields with *.&lt;/p&gt;
+
+
+	&lt;p&gt;I'm wondering also if the second tab 'provider' is mandatory, actually my geonetwork show all the metadata it has without login.&lt;br /&gt;By the way I'm not able to save the service.&lt;/p&gt;
+
+
+	&lt;p&gt;I clicked even on negotiation, but unlike Myna I had a wait cursor for a short moment.&lt;/p&gt;
+
+
+	&lt;p&gt;Any hints?&lt;/p&gt;
+
+
+	&lt;p&gt;best&lt;/p&gt;
+
+
+	&lt;p&gt;Eugenio&lt;/p&gt;    </content>
+  </entry>
+  <entry>
+    <title>SERVICE: RE: Adding a new physical service</title>
+    <link rel="alternate" href="http://forge.easysdi.org/boards/42/topics/575?r=578#message-578"/>
+    <id>http://forge.easysdi.org/boards/42/topics/575?r=578#message-578</id>
+    <updated>2015-02-27T12:24:55Z</updated>
+    <author>
+      <name>Peyre Myna</name>
+      <email>myna16992@gmail.com</email>
+    </author>
+    <content type="html">
+&lt;p&gt;I found the problem.&lt;/p&gt;
+
+
+	&lt;p&gt;I was using "Internet Explorer" &lt;br /&gt;With Firefox no problem to create the physical service.&lt;/p&gt;
+
+
+	&lt;p&gt;Thank you for your time,&lt;/p&gt;    </content>
+  </entry>
+  <entry>
+    <title>SERVICE: RE: Adding a new physical service</title>
+    <link rel="alternate" href="http://forge.easysdi.org/boards/42/topics/575?r=577#message-577"/>
+    <id>http://forge.easysdi.org/boards/42/topics/575?r=577#message-577</id>
+    <updated>2015-02-25T09:09:20Z</updated>
+    <author>
+      <name>Peyre Myna</name>
+      <email>myna16992@gmail.com</email>
+    </author>
+    <content type="html">
+&lt;p&gt;Thank you for your quick answer.&lt;/p&gt;
+
+
+	&lt;p&gt;No more luck with the short url.&lt;/p&gt;
+
+
+	&lt;p&gt;If I click the button "Negociation", I have a wait cursor for about 3 seconds and then ... no version appears. I think that it's the point : it can't get version back so I can't save the service.&lt;/p&gt;
+
+
+	&lt;p&gt;I found in the server access log the following messages :&lt;/p&gt;
+
+
+	&lt;p&gt;127.0.0.1 - - [25/Feb/2015:08:19:02 +0100] "GET /joomla/administrator/index.php?option=com_easysdi_service&amp;#38;task=negotiation&amp;#38;resurl=http://www.geosignal.org/cgi-bin/wmsmap&amp;#38;resuser=&amp;#38;respassword=&amp;#38;service=WMS HTTP/1.1" 200 25&lt;br /&gt;127.0.0.1 - - [25/Feb/2015:08:20:03 +0100] "-" 408 -&lt;/p&gt;
+
+
+	&lt;p&gt;It seems like a timeout but if I put my url directly in my web browser I get the GetCapability very quickly so why not here? Do you have any ideas?&lt;/p&gt;    </content>
+  </entry>
+  <entry>
+    <title>SERVICE: RE: Adding a new physical service</title>
+    <link rel="alternate" href="http://forge.easysdi.org/boards/42/topics/575?r=576#message-576"/>
+    <id>http://forge.easysdi.org/boards/42/topics/575?r=576#message-576</id>
+    <updated>2015-02-24T15:47:25Z</updated>
+    <author>
+      <name>Van Hoecke Hélène </name>
+      <email>helene.vanhoecke@depth.ch</email>
+    </author>
+    <content type="html">
+&lt;p&gt;Hi,&lt;br /&gt;Try to use the following short URL (without a request) : &lt;a class="external" href="http://www.geosignal.org/cgi-bin/wmsmap"&gt;http://www.geosignal.org/cgi-bin/wmsmap&lt;/a&gt;.&lt;br /&gt;Then click the button "Negociation".&lt;br /&gt;You should see the supported version for your service and be able to save it.&lt;/p&gt;    </content>
+  </entry>
+  <entry>
+    <title>SERVICE: Adding a new physical service</title>
+    <link rel="alternate" href="http://forge.easysdi.org/boards/42/topics/575"/>
+    <id>http://forge.easysdi.org/boards/42/topics/575</id>
+    <updated>2015-02-24T15:11:19Z</updated>
+    <author>
+      <name>Peyre Myna</name>
+      <email>myna16992@gmail.com</email>
+    </author>
+    <content type="html">
+&lt;p&gt;Hi,&lt;/p&gt;
+
+
+	&lt;p&gt;I installed EasySdi 4.2.3 with Joomla 3.3.6.&lt;/p&gt;
+
+
+	&lt;p&gt;I am trying to add a new WMS Physical Service with the following url &lt;br /&gt;&lt;a class="external" href="http://www.geosignal.org/cgi-bin/wmsmap?request=GetCapabilities&amp;#38;version=1.1.0&amp;#38;service=wms"&gt;http://www.geosignal.org/cgi-bin/wmsmap?request=GetCapabilities&amp;#38;version=1.1.0&amp;#38;service=wms&lt;/a&gt;&lt;/p&gt;
+
+
+	&lt;p&gt;Name and Alias are both "Geosignal"&lt;/p&gt;
+
+
+	&lt;p&gt;When I click on the "Save" button I have the message "Invalid form" and on the top of the window I have another message "Invalid field:" (cf file EasySDIMessage.png)&lt;/p&gt;
+
+
+	&lt;p&gt;Can you see what I am doing wrong? Is it installation problem or configuration problem?&lt;/p&gt;
+
+
+	&lt;p&gt;Thanks for your help&lt;/p&gt;    </content>
+  </entry>
+  <entry>
+    <title>SERVICE: RE: Right syntax to display his own wms from Mapserver</title>
+    <link rel="alternate" href="http://forge.easysdi.org/boards/42/topics/504?r=516#message-516"/>
+    <id>http://forge.easysdi.org/boards/42/topics/504?r=516#message-516</id>
+    <updated>2014-04-11T12:11:44Z</updated>
+    <author>
+      <name>Hinot Georges</name>
+      <email>georges.hinot@gmail.com</email>
+    </author>
+    <content type="html">
+&lt;p&gt;Thanks, but Easy seems to be OK however this error.&lt;/p&gt;
+
+
+	&lt;p&gt;So do you think my problem about WMS comes from this same error ?&lt;/p&gt;    </content>
+  </entry>
+  <entry>
+    <title>SERVICE: RE: Right syntax to display his own wms from Mapserver</title>
+    <link rel="alternate" href="http://forge.easysdi.org/boards/42/topics/504?r=514#message-514"/>
+    <id>http://forge.easysdi.org/boards/42/topics/504?r=514#message-514</id>
+    <updated>2014-04-11T07:53:04Z</updated>
+    <author>
+      <name>Magoni Bruno</name>
+      <email>bruno.magoni@iceng.ch</email>
+    </author>
+    <content type="html">
+&lt;p&gt;Hello,&lt;/p&gt;
+
+
+	&lt;p&gt;Same problem than here issue &lt;a href="http://forge.easysdi.org/issues/678" class="issue tracker-1 status-10 priority-4 priority-default closed" title="Strict Standards coding (Closed)"&gt;#678&lt;/a&gt;, related to main problem described here &lt;a href="http://forge.easysdi.org/boards/34/topics/501" class="message"&gt;Problem after install Easy 4.0.0. on Joomla 3.2.3&lt;/a&gt;&lt;/p&gt;    </content>
+  </entry>
+  <entry>
+    <title>SERVICE: RE: Right syntax to display his own wms from Mapserver</title>
+    <link rel="alternate" href="http://forge.easysdi.org/boards/42/topics/504?r=510#message-510"/>
+    <id>http://forge.easysdi.org/boards/42/topics/504?r=510#message-510</id>
+    <updated>2014-04-10T18:03:45Z</updated>
+    <author>
+      <name>Hinot Georges</name>
+      <email>georges.hinot@gmail.com</email>
+    </author>
+    <content type="html">
+&lt;p&gt;Hello&lt;/p&gt;
+
+
+	&lt;p&gt;Yes, I have.&lt;/p&gt;
+
+
+	&lt;p&gt;But after testing tools of the map, all have disappear !&lt;/p&gt;
+
+
+	&lt;p&gt;I think all my problems are from this error :&lt;/p&gt;
+
+
+	&lt;p&gt;&lt;strong&gt;Strict Standards: Declaration of sdiTable::_getAssetParentId() should be compatible with JTable::_getAssetParentId(JTable $table = NULL, $id = NULL) in /home/hinot/www/administrator/components/com_easysdi_core/libraries/easysdi/database/sditable.php on line 388&lt;/strong&gt;__&lt;/p&gt;
+
+
+	&lt;p&gt;But I don't know how repair this !&lt;/p&gt;    </content>
+  </entry>
+  <entry>
+    <title>SERVICE: RE: Right syntax to display his own wms from Mapserver</title>
+    <link rel="alternate" href="http://forge.easysdi.org/boards/42/topics/504?r=509#message-509"/>
+    <id>http://forge.easysdi.org/boards/42/topics/504?r=509#message-509</id>
+    <updated>2014-04-10T14:55:49Z</updated>
+    <author>
+      <name>Portier Thomas</name>
+      <email>portier@datakode.fr</email>
+    </author>
+    <content type="html">
+&lt;p&gt;Did you had the physical service in you services available for your MAP? (cf print screen attached)&lt;/p&gt;    </content>
+  </entry>
+  <entry>
+    <title>SERVICE: RE: Right syntax to display his own wms from Mapserver</title>
+    <link rel="alternate" href="http://forge.easysdi.org/boards/42/topics/504?r=508#message-508"/>
+    <id>http://forge.easysdi.org/boards/42/topics/504?r=508#message-508</id>
+    <updated>2014-04-10T14:35:12Z</updated>
+    <author>
+      <name>Hinot Georges</name>
+      <email>georges.hinot@gmail.com</email>
+    </author>
+    <content type="html">
+&lt;p&gt;Maybe but my wms is recognize by Easy (in the map tab, Easy "guess" the name of the layers of the wms.&lt;/p&gt;
+
+
+	&lt;p&gt;Maybe it is the right syntax, but it doesn't appears in my map (Google map OK, but not my layer).&lt;/p&gt;    </content>
+  </entry>
+  <entry>
+    <title>SERVICE: RE: Right syntax to display his own wms from Mapserver</title>
+    <link rel="alternate" href="http://forge.easysdi.org/boards/42/topics/504?r=506#message-506"/>
+    <id>http://forge.easysdi.org/boards/42/topics/504?r=506#message-506</id>
+    <updated>2014-04-10T14:05:16Z</updated>
+    <author>
+      <name>Portier Thomas</name>
+      <email>portier@datakode.fr</email>
+    </author>
+    <content type="html">
+&lt;p&gt;It's a configuration issue :&lt;/p&gt;
+
+
+	&lt;p&gt;[[&lt;a class="external" href="http://mapserver.org/fr/ogc/wms_server.html"&gt;http://mapserver.org/fr/ogc/wms_server.html&lt;/a&gt;]]&lt;/p&gt;    </content>
+  </entry>
+  <entry>
+    <title>SERVICE: Right syntax to display his own wms from Mapserver</title>
+    <link rel="alternate" href="http://forge.easysdi.org/boards/42/topics/504"/>
+    <id>http://forge.easysdi.org/boards/42/topics/504</id>
+    <updated>2014-04-10T13:53:03Z</updated>
+    <author>
+      <name>Hinot Georges</name>
+      <email>georges.hinot@gmail.com</email>
+    </author>
+    <content type="html">
+&lt;p&gt;Hello !&lt;/p&gt;
+
+
+	&lt;p&gt;I am french, so sorry for my english...&lt;/p&gt;
+
+
+	&lt;p&gt;I would to display a wms generate by my Mapserver from a Postgres DB, but it doesn't work !&lt;/p&gt;
+
+
+	&lt;p&gt;I have tested 2 syntaxes :&lt;/p&gt;
+
+
+	&lt;p&gt;- &lt;a class="external" href="http://hg-map.fr/cgi-bin/mapserv?mode=map&amp;#38;map=./mapfiles/rokin/zones_corail.map"&gt;http://hg-map.fr/cgi-bin/mapserv?mode=map&amp;#38;map=./mapfiles/rokin/zones_corail.map&lt;/a&gt;&lt;br /&gt;- &lt;a class="external" href="http://hg-map.fr/cgi-bin/mapserv?map=./mapfiles/rokin/evenements.map"&gt;http://hg-map.fr/cgi-bin/mapserv?map=./mapfiles/rokin/evenements.map&lt;/a&gt;&lt;/p&gt;
+
+
+	&lt;p&gt;But no one runs... Could you help me ?&lt;/p&gt;
+
+
+	&lt;p&gt;THX&lt;/p&gt;    </content>
+  </entry>
+</feed>

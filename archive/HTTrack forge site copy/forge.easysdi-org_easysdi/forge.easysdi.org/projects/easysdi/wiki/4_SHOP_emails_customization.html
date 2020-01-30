@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<!-- Mirrored from forge.easysdi.org/projects/easysdi/wiki/4_SHOP_emails_customization by HTTrack Website Copier/3.x [XR&CO'2014], Wed, 29 Jan 2020 11:23:23 GMT -->
+<!-- Added by HTTrack --><meta http-equiv="content-type" content="text/html;charset=utf-8" /><!-- /Added by HTTrack -->
+<head>
+<meta charset="utf-8" />
+<title>4 SHOP emails customization - easySDI - easySDI Forge</title>
+<meta name="description" content="Redmine" />
+<meta name="keywords" content="issue,bug,tracker" />
+<meta content="authenticity_token" name="csrf-param" />
+<meta content="KSbySdagXxOr/RIWnDaa7ws08VWjS/k1zNEJmufwces=" name="csrf-token" />
+<link rel='shortcut icon' href='https://forge.easysdi.org/favicon.ico?1413918776' />
+<link href="../../../stylesheets/jquery/jquery-ui-1.9.28dfc.css?1413918776" media="all" rel="stylesheet" type="text/css" />
+<link href="../../../themes/easysdi/stylesheets/applicationa60a.css?1406896293" media="all" rel="stylesheet" type="text/css" />
+
+<script src="../../../javascripts/jquery-1.8.3-ui-1.9.2-ujs-2.0.38dfc.js?1413918776" type="text/javascript"></script>
+<script src="../../../javascripts/application8dfc.js?1413918776" type="text/javascript"></script>
+<script type="text/javascript">
+//<![CDATA[
+$(window).load(function(){ warnLeavingUnsaved('Cette page contient du texte non sauvegardé qui sera perdu si vous quittez la page.'); });
+//]]>
+</script>
+
+
+<!-- page specific tags -->
+</head>
+<body class="theme-Easysdi project-easysdi controller-wiki action-show">
+<div id="wrapper">
+<div id="wrapper2">
+<div id="wrapper3">
+<div id="top-menu">
+    <div id="account">
+        <ul><li><a href="https://forge.easysdi.org/login" class="login">Connexion</a></li></ul>    </div>
+    
+    <ul><li><a href="https://forge.easysdi.org/" class="home">Accueil</a></li>
+<li><a href="https://forge.easysdi.org/projects" class="projects">Projets</a></li>
+<li><a href="http://www.redmine.org/guide" class="help">Aide</a></li></ul></div>
+
+<div id="header">
+    <div id="quick-search">
+        <form accept-charset="UTF-8" action="https://forge.easysdi.org/projects/easysdi/search" method="get"><div style="margin:0;padding:0;display:inline"><input name="utf8" type="hidden" value="&#x2713;" /></div>
+        <input name="wiki_pages" type="hidden" value="1" />
+        <label for='q'>
+          <a href="../search.html" accesskey="4">Recherche</a>:
+        </label>
+        <input accesskey="f" class="small" id="q" name="q" size="20" type="text" />
+</form>        
+    </div>
+
+    <h1>easySDI</h1>
+
+    <div id="main-menu">
+        <ul><li><a href="../../easysdi.html" class="overview">Aperçu</a></li>
+<li><a href="https://forge.easysdi.org/projects/easysdi/activity" class="activity">Activité</a></li>
+<li><a href="../roadmap.html" class="roadmap">Roadmap</a></li>
+<li><a href="https://forge.easysdi.org/projects/easysdi/issues" class="issues">Demandes</a></li>
+<li><a href="../news.html" class="news">Annonces</a></li>
+<li><a href="Documentation.html" class="wiki selected">Wiki</a></li>
+<li><a href="../boards.html" class="boards">Forums</a></li>
+<li><a href="../files.html" class="files">Fichiers</a></li>
+<li><a href="https://forge.easysdi.org/projects/easysdi/repository" class="repository">Dépôt</a></li></ul>
+    </div>
+</div>
+
+<div id="main" class="">
+    <div id="sidebar">
+          
+<h3>Wiki</h3>
+<ul>
+  <li><a href="Documentation.html">Page de démarrage</a></li>
+  <li><a href="index.html">Index par titre</a></li>
+  <li><a href="date_index.html">Index par date</a></li>
+</ul>
+
+
+        
+    </div>
+
+    <div id="content">
+        
+        <div class="contextual">
+  
+  
+  
+  
+  
+  
+
+</div>
+
+<p class="breadcrumb"><a href="Documentation.html">Documentation</a> » <a href="4.html">4</a> » <a href="4_shop_configuration.html">4 shop configuration</a> » </p>
+
+
+<div class="wiki wiki-page">
+  <a name="4-SHOP-emails-customization"></a>
+<h1 >4 SHOP emails customization<a href="#4-SHOP-emails-customization" class="wiki-anchor">&para;</a></h1>
+
+
+	<ul class="toc"><li><a href="#4-SHOP-emails-customization">4 SHOP emails customization</a><ul><li><a href="#EasySDI-44-email-customization-system">EasySDI 4.4+ email customization system.</a></li><li><a href="#Codes-list">Codes list</a></li><li><a href="#Email-strings-list">Email strings list</a></li><li><a href="#More-customization-with-plugins">More customization with plugins</a></li></ul></li></ul>
+
+
+	<a name="EasySDI-44-email-customization-system"></a>
+<h2 >EasySDI 4.4+ email customization system.<a href="#EasySDI-44-email-customization-system" class="wiki-anchor">&para;</a></h2>
+
+
+	<p>You can override the messages strings using the joomla language override process (see: <a href="https://docs.joomla.org/J3.x:Language_Overrides_in_Joomla" class="external">Joomla documentation</a>).</p>
+
+
+	<p>In the strings, you can uses codes (see codes list) you want to replaces in the email strings (see email strings list).</p>
+
+
+	<a name="Codes-list"></a>
+<h2 >Codes list<a href="#Codes-list" class="wiki-anchor">&para;</a></h2>
+
+
+	<p>These codes can be used in mail string</p>
+
+
+	<table>
+		<tr>
+			<th>Item                   </th>
+			<th>Code                   </th>
+			<th>Notes                                                                                              </th>
+		</tr>
+		<tr>
+			<td>Order ID                 </td>
+			<td>{ORDER_ID}               </td>
+			<td>                                                                                                     </td>
+		</tr>
+		<tr>
+			<td>Order name               </td>
+			<td>{ORDER_NAME}             </td>
+			<td>                                                                                                     </td>
+		</tr>
+		<tr>
+			<td>Order creation date      </td>
+			<td>{ORDER_CREATE_DATE}      </td>
+			<td>Joomla LC3 date format is used                                                                       </td>
+		</tr>
+		<tr>
+			<td>Client name              </td>
+			<td>{CLIENT_NAME}            </td>
+			<td>                                                                                                     </td>
+		</tr>
+		<tr>
+			<td>Client email             </td>
+			<td>{CLIENT_EMAIL}           </td>
+			<td>                                                                                                     </td>
+		</tr>
+		<tr>
+			<td>Client's organism name   </td>
+			<td>{CLIENT_ORG_NAME}        </td>
+			<td>                                                                                                     </td>
+		</tr>
+		<tr>
+			<td>List of diffusions name  </td>
+			<td>{DIFFUSIONS_LIST}        </td>
+			<td>The list is dynamic, a user gets all products, an extraction manager gets only his products          </td>
+		</tr>
+		<tr>
+			<td>Direct access URL        </td>
+			<td>{DIRECT_URL}             </td>
+			<td>The URL to a direct access to the order, if the user is not authenticated, it cannot access the page </td>
+		</tr>
+		<tr>
+			<td>Direct access URL + TOKEN</td>
+			<td>{DIRECT_URL_TOKEN}       </td>
+			<td>The URL to a direct access to the order with a token for:<br />                                                      - the user (client): if user is not authenticated he can access his order<br />                                                      - validation managers, a validator will by authenticated with the token if not logged in<br />                                                     Other users (extraction managers, etc) will not be authenticated (same as {DIRECT_URL})              </td>
+		</tr>
+		<tr>
+			<td>Third party org. name    </td>
+			<td>{THIRD_PARTY_NAME}       </td>
+			<td>Is only set if order has a thrid party  messages# : 4,8,9,10                                         </td>
+		</tr>
+		<tr>
+			<td>Mandate description      </td>
+			<td>{MANDATE_REF}            </td>
+			<td>Is only set if order has a thrid party + mandate, etc. messages# : 4,8,9,10                          </td>
+		</tr>
+		<tr>
+			<td>Mandate contact name     </td>
+			<td>{MANDATE_CONTACT}        </td>
+			<td>Is only set if order has a thrid party + mandate, etc. messages# : 4,8,9,10                          </td>
+		</tr>
+		<tr>
+			<td>Mandate contact email    </td>
+			<td>{MANDATE_EMAIL}          </td>
+			<td>Is only set if order has a thrid party + mandate, etc. messages# : 4,8,9,10                          </td>
+		</tr>
+		<tr>
+			<td>Date of validation/reject</td>
+			<td>{VALIDATED_DATE}         </td>
+			<td>Is only set if order has a thrid party + mandate and is valid/rejected by TP: messages# : 4,9,10     </td>
+		</tr>
+		<tr>
+			<td>Reason for validation/rej</td>
+			<td>{VALIDATED_REASON}       </td>
+			<td>Is only set if order has a thrid party + mandate and is valid/rejected by TP: messages# : 4,9,10     </td>
+		</tr>
+		<tr>
+			<td>Validator name           </td>
+			<td>{VALIDATED_BY_NAME}      </td>
+			<td>Is only set if order has a thrid party + mandate and is valid/rejected by TP: messages# : 4,9,10     </td>
+		</tr>
+		<tr>
+			<td>Validator organism       </td>
+			<td>{VALIDATED_BY_ORG}       </td>
+			<td>Is only set if order has a thrid party + mandate and is valid/rejected by TP: messages# : 4,9,10     </td>
+		</tr>
+		<tr>
+			<td>Website base URL         </td>
+			<td>{SITE_URL}               </td>
+			<td>example : <code>http://www.example.com/joomla/</code>                                                           </td>
+		</tr>
+		<tr>
+			<td>Site name                </td>
+			<td>{SITE_NAME}              </td>
+			<td>sitename configured in Joomla                                                                        </td>
+		</tr>
+		<tr>
+			<td>SIte HTML link           </td>
+			<td>{SITE_LINK}              </td>
+			<td>example: <code>&lt;a href="http://www.example.com/joomla/"&gt;My Sitename&lt;/a&gt;</code>                                  </td>
+		</tr>
+	</table>
+
+
+
+
+	<a name="Email-strings-list"></a>
+<h2 >Email strings list<a href="#Email-strings-list" class="wiki-anchor">&para;</a></h2>
+
+
+	<table>
+		<tr>
+			<td>#</td>
+			<th>Item/Event                 </th>
+			<th>Recipient              </th>
+			<th>Email subject                                                         </th>
+			<th>Email body                                                         </th>
+			<th>Notes     </th>
+		</tr>
+		<tr>
+			<td> 1</td>
+			<td>new order                    </td>
+			<td>client (order owner)     </td>
+			<td>COM_EASYSDI_SHOP_NOTIFICATION_CLIENT_NEW_ORDER_SUBJECT                  </td>
+			<td>COM_EASYSDI_SHOP_NOTIFICATION_CLIENT_NEW_ORDER_BODY                  </td>
+			<td>            </td>
+		</tr>
+		<tr>
+			<td> 2</td>
+			<td>first item ready             </td>
+			<td>client (order owner)     </td>
+			<td>COM_EASYSDI_SHOP_NOTIFICATION_CLIENT_ORDER_FIRST_PRODUCT_SUBJECT        </td>
+			<td>COM_EASYSDI_SHOP_NOTIFICATION_CLIENT_ORDER_FIRST_PRODUCT_BODY        </td>
+			<td>            </td>
+		</tr>
+		<tr>
+			<td> 3</td>
+			<td>order completed              </td>
+			<td>client (order owner)     </td>
+			<td>COM_EASYSDI_SHOP_NOTIFICATION_CLIENT_ORDER_FINISH_SUBJECT               </td>
+			<td>COM_EASYSDI_SHOP_NOTIFICATION_CLIENT_ORDER_FINISH_BODY               </td>
+			<td>            </td>
+		</tr>
+		<tr>
+			<td> 4</td>
+			<td>order rejected by thirdparty </td>
+			<td>client (order owner)     </td>
+			<td>COM_EASYSDI_SHOP_NOTIFICATION_CLIENT_ORDER_REJECTED_THIRD_PARTY_SUBJECT </td>
+			<td>COM_EASYSDI_SHOP_NOTIFICATION_CLIENT_ORDER_REJECTED_THIRD_PARTY_BODY </td>
+			<td>            </td>
+		</tr>
+		<tr>
+			<td> 5</td>
+			<td>order rejected by supplier(s)</td>
+			<td>client (order owner)     </td>
+			<td>COM_EASYSDI_SHOP_NOTIFICATION_CLIENT_ORDER_REJECTED_SUPPLIER_SUBJECT    </td>
+			<td>COM_EASYSDI_SHOP_NOTIFICATION_CLIENT_ORDER_REJECTED_SUPPLIER_BODY    </td>
+			<td>only when <ins>all</ins> products are rejected by supplier</td>
+		</tr>
+		<tr>
+			<td> 6</td>
+			<td>new order (or just validated)</td>
+			<td>notified users of product</td>
+			<td>COM_EASYSDI_SHOP_NOTIFICATION_NOTIFIEDUSER_NEW_ORDER_SUBJECT            </td>
+			<td>COM_EASYSDI_SHOP_NOTIFICATION_NOTIFIEDUSER_NEW_ORDER_BODY            </td>
+			<td>All products where user is notified</td>
+		</tr>
+		<tr>
+			<td> 7</td>
+			<td>new order (or just validated)</td>
+			<td>extraction responsibles  </td>
+			<td>COM_EASYSDI_SHOP_NOTIFICATION_EXTRACTION_RESPONSIBLE_NEW_ORDER_SUBJECT  </td>
+			<td>COM_EASYSDI_SHOP_NOTIFICATION_EXTRACTION_RESPONSIBLE_NEW_ORDER_BODY  </td>
+			<td>All <ins>manual</ins> products where user is extraction responsible</td>
+		</tr>
+		<tr>
+			<td> 8</td>
+			<td>new order with third party   </td>
+			<td>all validation managers  </td>
+			<td>COM_EASYSDI_SHOP_NOTIFICATION_VALIDATIONMANAGER_NEW_ORDER_SUBJECT       </td>
+			<td>COM_EASYSDI_SHOP_NOTIFICATION_VALIDATIONMANAGER_NEW_ORDER_BODY       </td>
+			<td>            </td>
+		</tr>
+		<tr>
+			<td> 9</td>
+			<td>an order has been validated  </td>
+			<td>all validation managers  </td>
+			<td>COM_EASYSDI_SHOP_NOTIFICATION_VALIDATIONMANAGER_VALIDATED_SUBJECT       </td>
+			<td>COM_EASYSDI_SHOP_NOTIFICATION_VALIDATIONMANAGER_VALIDATED_BODY       </td>
+			<td>            </td>
+		</tr>
+		<tr>
+			<td>10</td>
+			<td>an order has been rejected   </td>
+			<td>all validation managers  </td>
+			<td>COM_EASYSDI_SHOP_NOTIFICATION_VALIDATIONMANAGER_REJECTED_SUBJECT        </td>
+			<td>COM_EASYSDI_SHOP_NOTIFICATION_VALIDATIONMANAGER_REJECTED_BODY        </td>
+			<td>            </td>
+		</tr>
+	</table>
+
+
+
+
+	<p>(note: message number is only here for documentation)</p>
+
+
+	<a name="More-customization-with-plugins"></a>
+<h2 >More customization with plugins<a href="#More-customization-with-plugins" class="wiki-anchor">&para;</a></h2>
+
+
+	<p>You can write a plugin to override system replaced values, or add your own values.<br />Plugins must be in 'easysdi_shop_mails' folder and offer the 'getReplaceStringsArray($sdiBasket)' public function that returns and associative array of strings (same structure as Easysdi_shopBasketStringParser::searchStrings)<br />See code in /joomla/components/com_easysdi_shop/helpers/basket_string_parser.php for details</p>
+</div>
+
+
+
+
+
+
+
+
+        
+        <div style="clear:both;"></div>
+    </div>
+</div>
+</div>
+
+<div id="ajax-indicator" style="display:none;"><span>Chargement...</span></div>
+<div id="ajax-modal" style="display:none;"></div>
+
+<div id="footer">
+  <div class="bgl"><div class="bgr">
+    Powered by <a href="http://www.redmine.org/">Redmine</a> &copy; 2006-2014 Jean-Philippe Lang
+  </div></div>
+</div>
+</div>
+</div>
+
+</body>
+
+<!-- Mirrored from forge.easysdi.org/projects/easysdi/wiki/4_SHOP_emails_customization by HTTrack Website Copier/3.x [XR&CO'2014], Wed, 29 Jan 2020 11:23:23 GMT -->
+</html>

@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<!-- Mirrored from forge.easysdi.org/projects/easysdi/roadmap by HTTrack Website Copier/3.x [XR&CO'2014], Wed, 29 Jan 2020 11:23:02 GMT -->
+<!-- Added by HTTrack --><meta http-equiv="content-type" content="text/html;charset=utf-8" /><!-- /Added by HTTrack -->
+<head>
+<meta charset="utf-8" />
+<title>Roadmap - easySDI - easySDI Forge</title>
+<meta name="description" content="Redmine" />
+<meta name="keywords" content="issue,bug,tracker" />
+<meta content="authenticity_token" name="csrf-param" />
+<meta content="KSbySdagXxOr/RIWnDaa7ws08VWjS/k1zNEJmufwces=" name="csrf-token" />
+<link rel='shortcut icon' href='https://forge.easysdi.org/favicon.ico?1413918776' />
+<link href="../../stylesheets/jquery/jquery-ui-1.9.28dfc.css?1413918776" media="all" rel="stylesheet" type="text/css" />
+<link href="../../themes/easysdi/stylesheets/applicationa60a.css?1406896293" media="all" rel="stylesheet" type="text/css" />
+
+<script src="../../javascripts/jquery-1.8.3-ui-1.9.2-ujs-2.0.38dfc.js?1413918776" type="text/javascript"></script>
+<script src="../../javascripts/application8dfc.js?1413918776" type="text/javascript"></script>
+<script type="text/javascript">
+//<![CDATA[
+$(window).load(function(){ warnLeavingUnsaved('Cette page contient du texte non sauvegardé qui sera perdu si vous quittez la page.'); });
+//]]>
+</script>
+
+
+<!-- page specific tags -->
+<script src="../../javascripts/context_menu8dfc.js?1413918776" type="text/javascript"></script><link href="../../stylesheets/context_menu8dfc.css?1413918776" media="screen" rel="stylesheet" type="text/css" /></head>
+<body class="theme-Easysdi project-easysdi controller-versions action-index">
+<div id="wrapper">
+<div id="wrapper2">
+<div id="wrapper3">
+<div id="top-menu">
+    <div id="account">
+        <ul><li><a href="https://forge.easysdi.org/login" class="login">Connexion</a></li></ul>    </div>
+    
+    <ul><li><a href="https://forge.easysdi.org/" class="home">Accueil</a></li>
+<li><a href="https://forge.easysdi.org/projects" class="projects">Projets</a></li>
+<li><a href="http://www.redmine.org/guide" class="help">Aide</a></li></ul></div>
+
+<div id="header">
+    <div id="quick-search">
+        <form accept-charset="UTF-8" action="https://forge.easysdi.org/projects/easysdi/search" method="get"><div style="margin:0;padding:0;display:inline"><input name="utf8" type="hidden" value="&#x2713;" /></div>
+        
+        <label for='q'>
+          <a href="search.html" accesskey="4">Recherche</a>:
+        </label>
+        <input accesskey="f" class="small" id="q" name="q" size="20" type="text" />
+</form>        
+    </div>
+
+    <h1>easySDI</h1>
+
+    <div id="main-menu">
+        <ul><li><a href="../easysdi.html" class="overview">Aperçu</a></li>
+<li><a href="https://forge.easysdi.org/projects/easysdi/activity" class="activity">Activité</a></li>
+<li><a href="roadmap.html" class="roadmap selected">Roadmap</a></li>
+<li><a href="https://forge.easysdi.org/projects/easysdi/issues" class="issues">Demandes</a></li>
+<li><a href="news.html" class="news">Annonces</a></li>
+<li><a href="wiki/Documentation.html" class="wiki">Wiki</a></li>
+<li><a href="boards.html" class="boards">Forums</a></li>
+<li><a href="files.html" class="files">Fichiers</a></li>
+<li><a href="https://forge.easysdi.org/projects/easysdi/repository" class="repository">Dépôt</a></li></ul>
+    </div>
+</div>
+
+<div id="main" class="">
+    <div id="sidebar">
+        <form accept-charset="UTF-8" action="https://forge.easysdi.org/projects/easysdi/roadmap" method="get"><div style="margin:0;padding:0;display:inline"><input name="utf8" type="hidden" value="&#x2713;" /></div>
+<h3>Roadmap</h3>
+<ul>
+  <li>
+    <label>
+      <input checked="checked" name="tracker_ids[]" type="checkbox" value="1" />
+      Defect
+    </label>
+  </li>
+  <li>
+    <label>
+      <input checked="checked" name="tracker_ids[]" type="checkbox" value="3" />
+      Enhancement
+    </label>
+  </li>
+  <li>
+    <label>
+      <input checked="checked" name="tracker_ids[]" type="checkbox" value="2" />
+      Feature
+    </label>
+  </li>
+</ul>
+<p></p>
+<ul>
+  <li>
+    <label for="completed">
+      <input id="completed" name="completed" type="checkbox" value="1" /> Voir les versions passées
+    </label>
+  </li>
+</ul>
+<p><input class="button-small" type="submit" value="Appliquer" /></p>
+</form>
+<h3>Versions</h3>
+<ul>
+  <li>
+    <a href="#4.3.16">4.3.16</a>
+  </li>
+  <li>
+    <a href="#4.5.3">4.5.3</a>
+  </li>
+  <li>
+    <a href="#Unplanned">Unplanned</a>
+  </li>
+</ul>
+<p>
+  <a class="collapsible collapsed" href="#" id="toggle-completed-versions" onclick="$(&quot;#toggle-completed-versions&quot;).toggleClass(&quot;collapsed&quot;); $(&quot;#completed-versions&quot;).toggle(); return false;">Versions passées</a>
+  <ul id = "completed-versions" style = "display:none;">
+      <li><a href="https://forge.easysdi.org/versions/145">2.4.1</a></li>
+      <li><a href="https://forge.easysdi.org/versions/113">3.0.0</a></li>
+      <li><a href="https://forge.easysdi.org/versions/120">3.1.0</a></li>
+      <li><a href="https://forge.easysdi.org/versions/121">3.1.1</a></li>
+      <li><a href="https://forge.easysdi.org/versions/125">3.1.2</a></li>
+      <li><a href="https://forge.easysdi.org/versions/136">3.1.3</a></li>
+      <li><a href="https://forge.easysdi.org/versions/140">3.1.4</a></li>
+      <li><a href="https://forge.easysdi.org/versions/138">4.0.0</a></li>
+      <li><a href="https://forge.easysdi.org/versions/143">4.0.1</a></li>
+      <li><a href="https://forge.easysdi.org/versions/144">4.0.2</a></li>
+      <li><a href="https://forge.easysdi.org/versions/146">4.0.3</a></li>
+      <li><a href="https://forge.easysdi.org/versions/142">4.1.0</a></li>
+      <li><a href="https://forge.easysdi.org/versions/147">4.0.4</a></li>
+      <li><a href="https://forge.easysdi.org/versions/159">4.2.0</a></li>
+      <li><a href="https://forge.easysdi.org/versions/161">4.2.1</a></li>
+      <li><a href="https://forge.easysdi.org/versions/162">4.2.2</a></li>
+      <li><a href="https://forge.easysdi.org/versions/163">4.2.3</a></li>
+      <li><a href="https://forge.easysdi.org/versions/164">4.2.4</a></li>
+      <li><a href="https://forge.easysdi.org/versions/165">4.2.5</a></li>
+      <li><a href="https://forge.easysdi.org/versions/170">4.2.7</a></li>
+      <li><a href="https://forge.easysdi.org/versions/172">4.3.0</a></li>
+      <li><a href="https://forge.easysdi.org/versions/175">4.2.8</a></li>
+      <li><a href="https://forge.easysdi.org/versions/173">4.3.1</a></li>
+      <li><a href="https://forge.easysdi.org/versions/176">4.3.2</a></li>
+      <li><a href="https://forge.easysdi.org/versions/178">4.3.3</a></li>
+      <li><a href="https://forge.easysdi.org/versions/180">4.3.4</a></li>
+      <li><a href="https://forge.easysdi.org/versions/177">4.4.0</a></li>
+      <li><a href="https://forge.easysdi.org/versions/179">4.4.1</a></li>
+      <li><a href="https://forge.easysdi.org/versions/182">4.4.2</a></li>
+      <li><a href="https://forge.easysdi.org/versions/187">4.3.8</a></li>
+      <li><a href="https://forge.easysdi.org/versions/194">4.5.2</a></li>
+      <li><a href="https://forge.easysdi.org/versions/190">4.3.10</a></li>
+      <li><a href="https://forge.easysdi.org/versions/192">4.3.15</a></li>
+      <li><a href="https://forge.easysdi.org/versions/181">4.3.5</a></li>
+      <li><a href="https://forge.easysdi.org/versions/185">4.3.6</a></li>
+      <li><a href="https://forge.easysdi.org/versions/186">4.3.7</a></li>
+      <li><a href="https://forge.easysdi.org/versions/188">4.3.9</a></li>
+      <li><a href="https://forge.easysdi.org/versions/183">4.4.3</a></li>
+      <li><a href="https://forge.easysdi.org/versions/184">4.4.4</a></li>
+      <li><a href="https://forge.easysdi.org/versions/189">4.5.0</a></li>
+      <li><a href="https://forge.easysdi.org/versions/191">4.5.1</a></li>
+  </ul>
+</p>
+
+        
+    </div>
+
+    <div id="content">
+        
+        <div class="contextual">
+  
+</div>
+
+<h2>Roadmap</h2>
+
+  <div id="roadmap">
+    <h3 class="version"><a href="https://forge.easysdi.org/versions/193" name="4.3.16">4.3.16</a></h3>
+    
+<p></p>
+<ul>
+       <li>Joomla compliance: 3.6.4</li>
+</ul>
+
+    <table class="progress progress-0" style="width: 40em;"><tr><td class="todo" style="width: 100%;"></td></tr></table><p class="percent">0%</p>
+    <p class="progress-info">
+      <a href="https://forge.easysdi.org/projects/easysdi/issues?fixed_version_id=193&amp;set_filter=1&amp;status_id=%2A">1 demande</a>
+        &nbsp;
+        (0 fermée
+        &#8212;
+        <a href="https://forge.easysdi.org/projects/easysdi/issues?fixed_version_id=193&amp;set_filter=1&amp;status_id=o">1 ouverte</a>)
+    </p>
+
+    
+      <form accept-charset="UTF-8" action="https://forge.easysdi.org/projects/easysdi/roadmap" method="post"><div style="margin:0;padding:0;display:inline"><input name="utf8" type="hidden" value="&#x2713;" /><input name="authenticity_token" type="hidden" value="KSbySdagXxOr/RIWnDaa7ws08VWjS/k1zNEJmufwces=" /></div>        <table class="list related-issues">
+        <caption>Demandes liées</caption>
+          <tr class="hascontextmenu">
+            <td class="checkbox"><input name="ids[]" type="checkbox" value="1451" /></td>
+            <td class="subject"><a href="https://forge.easysdi.org/issues/1451" class="issue tracker-1 status-2 priority-4 priority-default">Defect #1451</a>: Métadata réplication: dernière version disponible</td>
+          </tr>
+        </table>
+</form>    
+    <h3 class="version"><a href="https://forge.easysdi.org/versions/195" name="4.5.3">4.5.3</a></h3>
+    
+<p></p>
+<ul>
+       <li>Joomla compliance: 3.9.5</li>
+</ul>
+
+    <p class="progress-info">Aucune demande pour cette version</p>
+
+    
+    
+    <h3 class="version"><a href="https://forge.easysdi.org/versions/114" name="Unplanned">Unplanned</a></h3>
+    
+<p>Issues that the easySDI Community would like to implement in future versions</p>
+<ul>
+       <li>Joomla compliance: undefined</li>
+</ul>
+
+    <table class="progress progress-20" style="width: 40em;"><tr><td class="closed" style="width: 20%;"></td><td class="todo" style="width: 80%;"></td></tr></table><p class="percent">20%</p>
+    <p class="progress-info">
+      <a href="https://forge.easysdi.org/projects/easysdi/issues?fixed_version_id=114&amp;set_filter=1&amp;status_id=%2A">10 demandes</a>
+        &nbsp;
+        (<a href="https://forge.easysdi.org/projects/easysdi/issues?fixed_version_id=114&amp;set_filter=1&amp;status_id=c">2 fermées</a>
+        &#8212;
+        <a href="https://forge.easysdi.org/projects/easysdi/issues?fixed_version_id=114&amp;set_filter=1&amp;status_id=o">8 ouvertes</a>)
+    </p>
+
+    
+      <form accept-charset="UTF-8" action="https://forge.easysdi.org/projects/easysdi/roadmap" method="post"><div style="margin:0;padding:0;display:inline"><input name="utf8" type="hidden" value="&#x2713;" /><input name="authenticity_token" type="hidden" value="KSbySdagXxOr/RIWnDaa7ws08VWjS/k1zNEJmufwces=" /></div>        <table class="list related-issues">
+        <caption>Demandes liées</caption>
+          <tr class="hascontextmenu">
+            <td class="checkbox"><input name="ids[]" type="checkbox" value="622" /></td>
+            <td class="subject"><a href="https://forge.easysdi.org/issues/622" class="issue tracker-1 status-2 priority-5 priority-high2">Defect #622</a>: &quot;File&quot; stereotype :deletion of file, problem of relpicated MD</td>
+          </tr>
+          <tr class="hascontextmenu">
+            <td class="checkbox"><input name="ids[]" type="checkbox" value="1354" /></td>
+            <td class="subject"><a href="https://forge.easysdi.org/issues/1354" class="issue tracker-1 status-2 priority-4 priority-default child">Defect #1354</a>: Cardinality between resources</td>
+          </tr>
+          <tr class="hascontextmenu">
+            <td class="checkbox"><input name="ids[]" type="checkbox" value="1436" /></td>
+            <td class="subject"><a href="https://forge.easysdi.org/issues/1436" class="issue tracker-1 status-10 priority-4 priority-default closed">Defect #1436</a>: Change Crowdin Url in continuous integration</td>
+          </tr>
+          <tr class="hascontextmenu">
+            <td class="checkbox"><input name="ids[]" type="checkbox" value="611" /></td>
+            <td class="subject"><a href="https://forge.easysdi.org/issues/611" class="issue tracker-3 status-9 priority-5 priority-high2">Enhancement #611</a>: Upgrading Geotools library</td>
+          </tr>
+          <tr class="hascontextmenu">
+            <td class="checkbox"><input name="ids[]" type="checkbox" value="661" /></td>
+            <td class="subject"><a href="https://forge.easysdi.org/issues/661" class="issue tracker-2 status-6 priority-5 priority-high2 closed">Feature #661</a>: Saving default configuration</td>
+          </tr>
+          <tr class="hascontextmenu">
+            <td class="checkbox"><input name="ids[]" type="checkbox" value="760" /></td>
+            <td class="subject"><a href="https://forge.easysdi.org/issues/760" class="issue tracker-2 status-9 priority-4 priority-default">Feature #760</a>: Applying organism&#x27;s category to every easySDI objects</td>
+          </tr>
+          <tr class="hascontextmenu">
+            <td class="checkbox"><input name="ids[]" type="checkbox" value="772" /></td>
+            <td class="subject"><a href="https://forge.easysdi.org/issues/772" class="issue tracker-2 status-9 priority-4 priority-default">Feature #772</a>: easySDI extensions definition</td>
+          </tr>
+          <tr class="hascontextmenu">
+            <td class="checkbox"><input name="ids[]" type="checkbox" value="773" /></td>
+            <td class="subject"><a href="https://forge.easysdi.org/issues/773" class="issue tracker-2 status-9 priority-4 priority-default">Feature #773</a>: Resource language compliant with INSPIRE directive</td>
+          </tr>
+          <tr class="hascontextmenu">
+            <td class="checkbox"><input name="ids[]" type="checkbox" value="775" /></td>
+            <td class="subject"><a href="https://forge.easysdi.org/issues/775" class="issue tracker-2 status-9 priority-5 priority-high2">Feature #775</a>: On Update Cascading Action</td>
+          </tr>
+          <tr class="hascontextmenu">
+            <td class="checkbox"><input name="ids[]" type="checkbox" value="878" /></td>
+            <td class="subject"><a href="https://forge.easysdi.org/issues/878" class="issue tracker-2 status-9 priority-4 priority-default">Feature #878</a>: Removing applications&#x27; management</td>
+          </tr>
+        </table>
+</form>    
+  </div>
+
+
+
+<script type="text/javascript">
+//<![CDATA[
+contextMenuInit('/issues/context_menu')
+//]]>
+</script>
+
+        
+        <div style="clear:both;"></div>
+    </div>
+</div>
+</div>
+
+<div id="ajax-indicator" style="display:none;"><span>Chargement...</span></div>
+<div id="ajax-modal" style="display:none;"></div>
+
+<div id="footer">
+  <div class="bgl"><div class="bgr">
+    Powered by <a href="http://www.redmine.org/">Redmine</a> &copy; 2006-2014 Jean-Philippe Lang
+  </div></div>
+</div>
+</div>
+</div>
+
+</body>
+
+<!-- Mirrored from forge.easysdi.org/projects/easysdi/roadmap by HTTrack Website Copier/3.x [XR&CO'2014], Wed, 29 Jan 2020 11:23:02 GMT -->
+</html>

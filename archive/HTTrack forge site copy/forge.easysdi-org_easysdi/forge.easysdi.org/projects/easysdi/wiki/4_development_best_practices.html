@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<!-- Mirrored from forge.easysdi.org/projects/easysdi/wiki/4_development_best_practices by HTTrack Website Copier/3.x [XR&CO'2014], Wed, 29 Jan 2020 11:23:35 GMT -->
+<!-- Added by HTTrack --><meta http-equiv="content-type" content="text/html;charset=utf-8" /><!-- /Added by HTTrack -->
+<head>
+<meta charset="utf-8" />
+<title>4 development best practices - easySDI - easySDI Forge</title>
+<meta name="description" content="Redmine" />
+<meta name="keywords" content="issue,bug,tracker" />
+<meta content="authenticity_token" name="csrf-param" />
+<meta content="KSbySdagXxOr/RIWnDaa7ws08VWjS/k1zNEJmufwces=" name="csrf-token" />
+<link rel='shortcut icon' href='https://forge.easysdi.org/favicon.ico?1413918776' />
+<link href="../../../stylesheets/jquery/jquery-ui-1.9.28dfc.css?1413918776" media="all" rel="stylesheet" type="text/css" />
+<link href="../../../themes/easysdi/stylesheets/applicationa60a.css?1406896293" media="all" rel="stylesheet" type="text/css" />
+
+<script src="../../../javascripts/jquery-1.8.3-ui-1.9.2-ujs-2.0.38dfc.js?1413918776" type="text/javascript"></script>
+<script src="../../../javascripts/application8dfc.js?1413918776" type="text/javascript"></script>
+<script type="text/javascript">
+//<![CDATA[
+$(window).load(function(){ warnLeavingUnsaved('Cette page contient du texte non sauvegardé qui sera perdu si vous quittez la page.'); });
+//]]>
+</script>
+
+
+<!-- page specific tags -->
+</head>
+<body class="theme-Easysdi project-easysdi controller-wiki action-show">
+<div id="wrapper">
+<div id="wrapper2">
+<div id="wrapper3">
+<div id="top-menu">
+    <div id="account">
+        <ul><li><a href="https://forge.easysdi.org/login" class="login">Connexion</a></li></ul>    </div>
+    
+    <ul><li><a href="https://forge.easysdi.org/" class="home">Accueil</a></li>
+<li><a href="https://forge.easysdi.org/projects" class="projects">Projets</a></li>
+<li><a href="http://www.redmine.org/guide" class="help">Aide</a></li></ul></div>
+
+<div id="header">
+    <div id="quick-search">
+        <form accept-charset="UTF-8" action="https://forge.easysdi.org/projects/easysdi/search" method="get"><div style="margin:0;padding:0;display:inline"><input name="utf8" type="hidden" value="&#x2713;" /></div>
+        <input name="wiki_pages" type="hidden" value="1" />
+        <label for='q'>
+          <a href="../search.html" accesskey="4">Recherche</a>:
+        </label>
+        <input accesskey="f" class="small" id="q" name="q" size="20" type="text" />
+</form>        
+    </div>
+
+    <h1>easySDI</h1>
+
+    <div id="main-menu">
+        <ul><li><a href="../../easysdi.html" class="overview">Aperçu</a></li>
+<li><a href="https://forge.easysdi.org/projects/easysdi/activity" class="activity">Activité</a></li>
+<li><a href="../roadmap.html" class="roadmap">Roadmap</a></li>
+<li><a href="https://forge.easysdi.org/projects/easysdi/issues" class="issues">Demandes</a></li>
+<li><a href="../news.html" class="news">Annonces</a></li>
+<li><a href="Documentation.html" class="wiki selected">Wiki</a></li>
+<li><a href="../boards.html" class="boards">Forums</a></li>
+<li><a href="../files.html" class="files">Fichiers</a></li>
+<li><a href="https://forge.easysdi.org/projects/easysdi/repository" class="repository">Dépôt</a></li></ul>
+    </div>
+</div>
+
+<div id="main" class="">
+    <div id="sidebar">
+          
+<h3>Wiki</h3>
+<ul>
+  <li><a href="Documentation.html">Page de démarrage</a></li>
+  <li><a href="index.html">Index par titre</a></li>
+  <li><a href="date_index.html">Index par date</a></li>
+</ul>
+
+
+        
+    </div>
+
+    <div id="content">
+        
+        <div class="contextual">
+  
+  
+  
+  
+  
+  
+
+</div>
+
+<p class="breadcrumb"><a href="Documentation.html">Documentation</a> » <a href="4.html">4</a> » </p>
+
+
+<div class="wiki wiki-page">
+  <a name="Development-best-practices"></a>
+<h1 >Development best practices<a href="#Development-best-practices" class="wiki-anchor">&para;</a></h1>
+
+
+	<ul class="toc"><li><a href="#Development-best-practices">Development best practices</a><ul><li><a href="#Joomla">Joomla!</a></li><li><a href="#Javascript">Javascript</a></li><li><a href="#SQL">SQL</a><ul><li><a href="#Mysql">Mysql</a></li><li><a href="#System-tables-classes">System tables -> classes</a></li></ul>
+</li><li><a href="#UI">UI</a></li><li><a href="#Code-style">Code style</a><ul><li><a href="#File-headers">File headers</a></li></ul>
+</li><li><a href="#External-libraries">External libraries</a></li><li><a href="#SVN-Management">SVN Management</a><ul><li><a href="#Make-one-commit-per-ticket">Make one commit per ticket.</a></li></ul></li></ul></li></ul>
+
+
+	<a name="Joomla"></a>
+<h2 >Joomla!<a href="#Joomla" class="wiki-anchor">&para;</a></h2>
+
+
+	<ul>
+	<li>Stick to Joomla! MVC as possible</li>
+		<li>Use PHP versions tested/marked as compatible with Joomla</li>
+		<li>Keep PHP warnings ON (PHP+Joomla)</li>
+		<li>Each developer has to handle version in Joomla build file AND Java pom files before commit in branch (or request an integration)</li>
+		<li>Joomla stores dates at GMT time, look at : <a class="external" href="http://webamoeba.co.uk/blog/working-with-dates-in-joomla/">http://webamoeba.co.uk/blog/working-with-dates-in-joomla/</a></li>
+	</ul>
+
+
+	<a name="Javascript"></a>
+<h2 >Javascript<a href="#Javascript" class="wiki-anchor">&para;</a></h2>
+
+
+	<ul>
+	<li>javascript must be in js files and not in view</li>
+		<li>javascript event should be set via javascript and not in html</li>
+		<li>chaining should be use everytime it's possible</li>
+		<li>if possible, generated javascript should be store in a .js.php file in the same folder than js files (ie: js for Thesaurus)</li>
+		<li>AJAX call can be reduce by using more precise DOM selector (cf resources.js:initActionList)</li>
+		<li>Minified javascript must be loaded when joomla is not in DEBUG mode but readable non minified javascript should be loaded in DEBUG mode.<br /><pre>
+if(JDEBUG)
+   $doc-&gt;addScript('library.debug.js');
+}else{
+   $doc-&gt;addScript('library.minify.js');
+}
+</pre></li>
+		<li>by using namespace, js objects default settings can be set once ; object's instances can extend/override this default settings ; by having default settings let's uniformize the solution (cf datatables definition in version.js)</li>
+		<li>JS strings must use Joomla JS translation and INI files</li>
+	</ul>
+
+
+	<a name="SQL"></a>
+<h2 >SQL<a href="#SQL" class="wiki-anchor">&para;</a></h2>
+
+
+	<ul>
+	<li>SQL files should be review to be more concistent.</li>
+		<li>All SQL files must be located in com_easysdi_core</li>
+		<li>Keep consistency (names, types, constraints) between INSTALL and UPDATE scripts</li>
+		<li>a DROP FOREIGN KEY statement should preceed an ADD FOREIGN KEY statement</li>
+	</ul>
+
+
+	<a name="Mysql"></a>
+<h3 >Mysql<a href="#Mysql" class="wiki-anchor">&para;</a></h3>
+
+
+Each 'CREATE TABLE':
+	<ul>
+	<li>is preceded by a DROP TABLE ;</li>
+		<li>defines its ENGINE ;</li>
+		<li>defines its COLLATE ;</li>
+		<li>define its CHARSET ;</li>
+		<li>have COMMENT to describe its utility (and its options if necessary) ;</li>
+		<li>column_definition can override the default table charset/collate (add a comment on that column to explain the reason) ;</li>
+		<li>key_definition should at least define the PRIMARY_KEY ;</li>
+		<li>ON DELETE/UPDATE have to be defined for each FOREIGN KEY (current behavior must be reviewed)</li>
+	</ul>
+
+
+	<p>Each 'INSERT' must be used with 'INSERT IGNORE' to prevent error if the record already exists</p>
+
+
+	<p>Each 'ALTER TABLE `#__tablename` ADD CONSTRAINT `#__fkname` FOREIGN KEY' must be preceded by<br /><pre>
+CALL drop_foreign_key('tablename', 'fkname');
+</pre></p>
+
+
+	<p>drop_foreign_key is a PROCEDURE that deletes the foreign key only if it exists. It has been created in the easysdi_cor preflight installer script.</p>
+
+
+	<p>Each 'ALTER TABLE `#__tablename` ADD COLUMN `columname` ' must be preceded by<br /><pre>
+CALL drop_column('tablename', 'columname');
+</pre></p>
+
+
+	<p>drop_column is a PROCEDURE that deletes the column only if it exists. It has been created in the easysdi_cor preflight installer script.</p>
+
+
+	<a name="System-tables-classes"></a>
+<h3 >System tables -> classes<a href="#System-tables-classes" class="wiki-anchor">&para;</a></h3>
+
+
+	<ul>
+	<li>In case of reused systables values in code: create a class containing enums:
+	<ul>
+	<li>we can directly make reference to this constants from everywhere without having to maintain the list in various place</li>
+		<li>constants are more readable than integer (with or without comment)</li>
+		<li>commenting removed table entries can hold history and be helpful for comprehension</li>
+	</ul></li>
+	</ul>
+
+
+	<a name="UI"></a>
+<h2 >UI<a href="#UI" class="wiki-anchor">&para;</a></h2>
+
+
+	<ul>
+	<li>Use default modals as possible (Bootstrap in Joomla!)</li>
+		<li>Modals buttons should be placed and colored as specified in <a href="https://forge.easysdi.org/issues/924" class="issue tracker-3 status-10 priority-4 priority-default closed" title="Standardize buttons in dialogs (modals) (Closed)">#924</a> (<a href="../../../attachments/download/822/standardize_buttons_in_dialogs.png">img</a>)</li>
+		<li>Keep consistency with buttons placement and colors (see: <a href="https://forge.easysdi.org/issues/924" class="issue tracker-3 status-10 priority-4 priority-default closed" title="Standardize buttons in dialogs (modals) (Closed)">#924</a>)</li>
+	</ul>
+
+
+	<a name="Code-style"></a>
+<h2 >Code style<a href="#Code-style" class="wiki-anchor">&para;</a></h2>
+
+
+	<a name="File-headers"></a>
+<h3 >File headers<a href="#File-headers" class="wiki-anchor">&para;</a></h3>
+
+
+	<p>PHP and JS files should have the following headers:<br /><pre>
+/**
+ * @version     4.x.x
+ * @package     com_easysdi_[component]
+ * @copyright   Copyright (C) 2013-2015. All rights reserved.
+ * @license     GNU General Public License version 3 or later; see LICENSE.txt
+ * @author      EasySDI Community &lt;contact@easysdi.org&gt; - http://www.easysdi.org
+ */
+</pre><br />Note : x.x is the current version. On version update, the continuous integration will adapt the headers. (ref <a href="https://forge.easysdi.org/issues/988" class="issue tracker-1 status-10 priority-4 priority-default closed" title="File header content (Closed)">#988</a>)</p>
+
+
+	<p>!! Temporary down : use manual script : <a class="external" href="http://forge.easysdi.org/login?back_url=http%3A%2F%2Fforge.easysdi.org%2Fprojects%2Fcommunity%2Fwiki%2FUpdate_headers_script">https://forge.easysdi.org/projects/community/wiki/Update_headers_script</a></p>
+
+
+	<a name="External-libraries"></a>
+<h2 >External libraries<a href="#External-libraries" class="wiki-anchor">&para;</a></h2>
+
+
+	<ul>
+	<li>External libraries have to be validated by TC before add or upgrade</li>
+		<li>If any hack has to be done in external libs, the have to be validated by TC, and reported in <a href="4_libs_code_hack_list.html" class="wiki-page">4 libs code hack list</a></li>
+	</ul>
+
+
+	<a name="SVN-Management"></a>
+<h2 >SVN Management<a href="#SVN-Management" class="wiki-anchor">&para;</a></h2>
+
+
+	<h3>SVN move<br />If you have to move a file and in order not to loose history of revisions, use a svn "move".<br />In windows with tortoise svn : <br /><pre>
+If you want to move files around inside your working copy, perhaps to a different sub-folder, use the right mouse drag-and-drop handler:
+
+select the files or directories you want to move
+
+right drag them to the new location inside the working copy
+
+release the right mouse button
+
+in the popup menu select Context Menu → SVN Move versioned files here
+</pre></h3>
+
+
+	<a name="Make-one-commit-per-ticket"></a>
+<h3 >Make one commit per ticket.<a href="#Make-one-commit-per-ticket" class="wiki-anchor">&para;</a></h3>
+</div>
+
+
+
+
+
+
+
+
+        
+        <div style="clear:both;"></div>
+    </div>
+</div>
+</div>
+
+<div id="ajax-indicator" style="display:none;"><span>Chargement...</span></div>
+<div id="ajax-modal" style="display:none;"></div>
+
+<div id="footer">
+  <div class="bgl"><div class="bgr">
+    Powered by <a href="http://www.redmine.org/">Redmine</a> &copy; 2006-2014 Jean-Philippe Lang
+  </div></div>
+</div>
+</div>
+</div>
+
+</body>
+
+<!-- Mirrored from forge.easysdi.org/projects/easysdi/wiki/4_development_best_practices by HTTrack Website Copier/3.x [XR&CO'2014], Wed, 29 Jan 2020 11:23:36 GMT -->
+</html>

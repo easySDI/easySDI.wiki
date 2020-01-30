@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>easySDI: Development</title>
+  <link rel="self" href="http://forge.easysdi.org/projects/easysdi/boards/41.atom"/>
+  <link rel="alternate" href="http://forge.easysdi.org/projects/easysdi/boards/41"/>
+  <id>http://forge.easysdi.org/</id>
+  <icon>http://forge.easysdi.org/favicon.ico?1413918776</icon>
+  <updated>2014-03-14T18:07:42Z</updated>
+  <author>
+    <name>easySDI Forge</name>
+  </author>
+  <generator uri="http://www.redmine.org/">
+Redmine  </generator>
+  <entry>
+    <title>Development: RE: Repository</title>
+    <link rel="alternate" href="http://forge.easysdi.org/boards/41/topics/479?r=480#message-480"/>
+    <id>http://forge.easysdi.org/boards/41/topics/479?r=480#message-480</id>
+    <updated>2014-03-14T18:07:42Z</updated>
+    <author>
+      <name>Magoni Bruno</name>
+      <email>bruno.magoni@iceng.ch</email>
+    </author>
+    <content type="html">
+&lt;p&gt;Hello,&lt;/p&gt;
+
+
+	&lt;p&gt;Info on main site seems to be quite correct as I've tried just know to parse the repository svn://www.easysdi.org/easysdi with login guest/guest&lt;br /&gt;Login guest/guest allows users to read the repository but doesn't give write access&lt;/p&gt;
+
+
+	&lt;p&gt;May be the repository was momently down when you try to reach it.&lt;/p&gt;    </content>
+  </entry>
+  <entry>
+    <title>Development: Repository</title>
+    <link rel="alternate" href="http://forge.easysdi.org/boards/41/topics/479"/>
+    <id>http://forge.easysdi.org/boards/41/topics/479</id>
+    <updated>2014-03-14T12:17:51Z</updated>
+    <author>
+      <name>Frankowski Piotr</name>
+      <email>piotr.frankowski@comarch.com</email>
+    </author>
+    <content type="html">
+&lt;p&gt;Hi,&lt;/p&gt;
+
+
+	&lt;p&gt;According to info on main site I was trying to checkout project from svn:&lt;br /&gt;svn checkout svn://www.easysdi.org/easysdi --username guest --password guest&lt;br /&gt;But i got a message:&lt;br /&gt;Can't connect to host 'www.easysdi.org': Connection timed out&lt;/p&gt;    </content>
+  </entry>
+  <entry>
+    <title>Development: Standard Web service interface within Joomla</title>
+    <link rel="alternate" href="http://forge.easysdi.org/boards/41/topics/432"/>
+    <id>http://forge.easysdi.org/boards/41/topics/432</id>
+    <updated>2013-04-04T06:07:11Z</updated>
+    <author>
+      <name>Mérour Xavier</name>
+    </author>
+    <content type="html">
+&lt;p&gt;Hello,&lt;/p&gt;
+
+
+	&lt;p&gt;I just discovered a project of integrating a standard web service interface (API) in Joomla, see here :&lt;/p&gt;
+
+
+	&lt;p&gt;Concept : &lt;br /&gt;&lt;a class="external" href="https://groups.google.com/d/msg/joomla-dev-cms/RUeuspByPYc/V74LMFjdCHYJ"&gt;https://groups.google.com/d/msg/joomla-dev-cms/RUeuspByPYc/V74LMFjdCHYJ&lt;/a&gt;&lt;/p&gt;
+
+
+	&lt;p&gt;Implementation :&lt;br /&gt;&lt;a class="external" href="https://groups.google.com/d/msg/joomla-dev-cms/mG56lpAOA84/aTg6vh8ECPkJ"&gt;https://groups.google.com/d/msg/joomla-dev-cms/mG56lpAOA84/aTg6vh8ECPkJ&lt;/a&gt;&lt;/p&gt;
+
+
+	&lt;p&gt;It seems to be to early to adopt it for EasySDI... but interesting to keep a look on it anyway.&lt;/p&gt;
+
+
+	&lt;p&gt;Xavier&lt;/p&gt;    </content>
+  </entry>
+</feed>

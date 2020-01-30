@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<!-- Mirrored from forge.easysdi.org/projects/easysdi/wiki/Layer by HTTrack Website Copier/3.x [XR&CO'2014], Wed, 29 Jan 2020 11:24:08 GMT -->
+<!-- Added by HTTrack --><meta http-equiv="content-type" content="text/html;charset=utf-8" /><!-- /Added by HTTrack -->
+<head>
+<meta charset="utf-8" />
+<title>Layer - easySDI - easySDI Forge</title>
+<meta name="description" content="Redmine" />
+<meta name="keywords" content="issue,bug,tracker" />
+<meta content="authenticity_token" name="csrf-param" />
+<meta content="KSbySdagXxOr/RIWnDaa7ws08VWjS/k1zNEJmufwces=" name="csrf-token" />
+<link rel='shortcut icon' href='https://forge.easysdi.org/favicon.ico?1413918776' />
+<link href="../../../stylesheets/jquery/jquery-ui-1.9.28dfc.css?1413918776" media="all" rel="stylesheet" type="text/css" />
+<link href="../../../themes/easysdi/stylesheets/applicationa60a.css?1406896293" media="all" rel="stylesheet" type="text/css" />
+
+<script src="../../../javascripts/jquery-1.8.3-ui-1.9.2-ujs-2.0.38dfc.js?1413918776" type="text/javascript"></script>
+<script src="../../../javascripts/application8dfc.js?1413918776" type="text/javascript"></script>
+<script type="text/javascript">
+//<![CDATA[
+$(window).load(function(){ warnLeavingUnsaved('Cette page contient du texte non sauvegardé qui sera perdu si vous quittez la page.'); });
+//]]>
+</script>
+
+
+<!-- page specific tags -->
+</head>
+<body class="theme-Easysdi project-easysdi controller-wiki action-show">
+<div id="wrapper">
+<div id="wrapper2">
+<div id="wrapper3">
+<div id="top-menu">
+    <div id="account">
+        <ul><li><a href="https://forge.easysdi.org/login" class="login">Connexion</a></li></ul>    </div>
+    
+    <ul><li><a href="https://forge.easysdi.org/" class="home">Accueil</a></li>
+<li><a href="https://forge.easysdi.org/projects" class="projects">Projets</a></li>
+<li><a href="http://www.redmine.org/guide" class="help">Aide</a></li></ul></div>
+
+<div id="header">
+    <div id="quick-search">
+        <form accept-charset="UTF-8" action="https://forge.easysdi.org/projects/easysdi/search" method="get"><div style="margin:0;padding:0;display:inline"><input name="utf8" type="hidden" value="&#x2713;" /></div>
+        <input name="wiki_pages" type="hidden" value="1" />
+        <label for='q'>
+          <a href="../search.html" accesskey="4">Recherche</a>:
+        </label>
+        <input accesskey="f" class="small" id="q" name="q" size="20" type="text" />
+</form>        
+    </div>
+
+    <h1>easySDI</h1>
+
+    <div id="main-menu">
+        <ul><li><a href="../../easysdi.html" class="overview">Aperçu</a></li>
+<li><a href="https://forge.easysdi.org/projects/easysdi/activity" class="activity">Activité</a></li>
+<li><a href="../roadmap.html" class="roadmap">Roadmap</a></li>
+<li><a href="https://forge.easysdi.org/projects/easysdi/issues" class="issues">Demandes</a></li>
+<li><a href="../news.html" class="news">Annonces</a></li>
+<li><a href="Documentation.html" class="wiki selected">Wiki</a></li>
+<li><a href="../boards.html" class="boards">Forums</a></li>
+<li><a href="../files.html" class="files">Fichiers</a></li>
+<li><a href="https://forge.easysdi.org/projects/easysdi/repository" class="repository">Dépôt</a></li></ul>
+    </div>
+</div>
+
+<div id="main" class="">
+    <div id="sidebar">
+          
+<h3>Wiki</h3>
+<ul>
+  <li><a href="Documentation.html">Page de démarrage</a></li>
+  <li><a href="index.html">Index par titre</a></li>
+  <li><a href="date_index.html">Index par date</a></li>
+</ul>
+
+
+        
+    </div>
+
+    <div id="content">
+        
+        <div class="contextual">
+  
+  
+  
+  
+  
+  
+
+</div>
+
+
+
+
+<div class="wiki wiki-page">
+  <a name="Layer"></a>
+<h1 >Layer<a href="#Layer" class="wiki-anchor">&para;</a></h1>
+
+
+	<a name="Properties-"></a>
+<h2 >Properties :<a href="#Properties-" class="wiki-anchor">&para;</a></h2>
+
+
+	<ul>
+	<li><strong>Name</strong> : initial layer name in the layer tree, overwrite with the value from the capabilities of the service</li>
+		<li><strong>Alias</strong> : internal denomination</li>
+		<li><strong>Overlay Groups</strong> : group to which the layer belongs to</li>
+		<li><strong>Service</strong> : physical or virtual service from which the layer is issued</li>
+		<li><strong>Authentication</strong> : optional user/password fields in case of the selected service requires authentication</li>
+		<li><strong>Layer</strong> : layer name as  defined in the service. Button at the right of this combobox executes a GetCapabilities on the selected service and populates with layer names this element</li>
+		<li><strong>Tiled</strong> : layer tiled state</li>
+		<li><strong>Default visible</strong> : initial layer visibility</li>
+		<li><strong>Opacity</strong> : initial layer opacity</li>
+		<li><strong>Metadata link</strong> : url to a web page. If defined, the layer tree node will be rendered as a link.</li>
+	</ul>
+
+
+	<ul>
+	<li><strong>To add as an OpenLayers layer</strong><br />Adding a layer to the viewer is done by using high-level libraries options (OpenGeo SDK and GeoExt).<br />However, this option allow to define a layer directly with the low-level librarie OpenLayers. <br />This can be usefull when :<br />- some specific parameters are not handle by the high-level libraries<br />- the layer to add is a WMTS which does not have a high-level libraries handler</li>
+	</ul>
+
+
+<blockquote>
+
+The following properties are used to build the OpenLayers layer, in combination with the previous generic properties :
+	<ul>
+	<li><strong>WMTS</strong></li>
+	</ul>
+
+
+<blockquote>
+
+	<ul>
+	<li>Style : One of the advertised layer styles.  Must be provided.</li>
+		<li>Matrix Set : One of the advertised matrix set identifiers.  Must be provided.</li>
+		<li>Options : All the key/value pairs (comma separated) to add in the 'config' object to send to the layer constructor</li>
+	</ul>
+
+
+<blockquote>
+
+<pre>new OpenLayers.Layer.WMTS (config)</pre><br />eg : <pre>format:"image/png",
+dimensions:[],
+requestEncoding: "KVP",
+matrixIds:[
+{identifier:"0",scaleDenominator:559082264.02,matrixWidth:1,matrixHeight:1,tileWidth:256,tileHeight:256,topLeftCorner:{lon:-20037508.34,lat:20037508.34 }},
+{identifier:"1",scaleDenominator:279541132.01,matrixWidth:2,matrixHeight:2,tileWidth:256,tileHeight:256,topLeftCorner:{lon:-20037508.34,lat:20037508.34 }},
+{identifier:"2",scaleDenominator:139770566.00,matrixWidth:4,matrixHeight:4,tileWidth:256,tileHeight:256,topLeftCorner:{lon:-20037508.34,lat:20037508.34 }},
+{identifier:"3",scaleDenominator:698852830.03,matrixWidth:8,matrixHeight:8,tileWidth:256,tileHeight:256,topLeftCorner:{lon:-20037508.34,lat:20037508.34 }}
+]</pre>
+
+</blockquote>
+
+	<p><strong>NB</strong> : To allow a WMTS layer with a KVP request Encoding to be print with MapFish Print, the matrixIds param must be provided with all the properties present in the previous example.</p>
+
+
+</blockquote>
+
+	<ul>
+	<li><strong>WMS/WMS-C</strong></li>
+	</ul>
+
+
+<blockquote>
+
+	<ul>
+	<li>Style : One of the advertised layer styles.  Must be provided.</li>
+		<li>Options : All the key/value pairs (comma separated) to add in the 'options' object to send to the layer constructor</li>
+	</ul>
+
+
+<blockquote>
+
+<pre>new OpenLayers.Layer.WMS (name, url, params, options)</pre><br />eg : <pre>resolutions: [1056.633663,528.3168317,264.1584158,132.0792079,66.03960396,26.41584158, 13.229166668, 6.614583334, 2.645833334],
+attribution:'&lt;a href="http://www.provider.org/" target="_blank"&gt;&lt;img src="http://provder.org/logo.gif"&gt;&lt;/a&gt;
+&lt;a href="http://www.provider.org/terms.pdf" alt="TOS" title="TOS" target="_blank"&gt;Terms of Service&lt;/a&gt;</pre>
+
+</blockquote></blockquote></blockquote>
+
+	<a name="Joomla-inherited-properties-"></a>
+<h2 ><a href="Joomla_inherited_properties.html" class="wiki-page">Joomla inherited properties</a> :<a href="#Joomla-inherited-properties-" class="wiki-anchor">&para;</a></h2>
+
+
+	<ul>
+	<li>Access level</li>
+		<li>Status</li>
+		<li>Permissions</li>
+	</ul>
+</div>
+
+
+
+
+
+
+
+
+        
+        <div style="clear:both;"></div>
+    </div>
+</div>
+</div>
+
+<div id="ajax-indicator" style="display:none;"><span>Chargement...</span></div>
+<div id="ajax-modal" style="display:none;"></div>
+
+<div id="footer">
+  <div class="bgl"><div class="bgr">
+    Powered by <a href="http://www.redmine.org/">Redmine</a> &copy; 2006-2014 Jean-Philippe Lang
+  </div></div>
+</div>
+</div>
+</div>
+
+</body>
+
+<!-- Mirrored from forge.easysdi.org/projects/easysdi/wiki/Layer by HTTrack Website Copier/3.x [XR&CO'2014], Wed, 29 Jan 2020 11:24:08 GMT -->
+</html>

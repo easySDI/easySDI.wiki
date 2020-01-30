@@ -1,0 +1,469 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>easySDI: CORE</title>
+  <link rel="self" href="http://forge.easysdi.org/projects/easysdi/boards/15.atom"/>
+  <link rel="alternate" href="http://forge.easysdi.org/projects/easysdi/boards/15"/>
+  <id>http://forge.easysdi.org/</id>
+  <icon>http://forge.easysdi.org/favicon.ico?1413918776</icon>
+  <updated>2015-04-23T13:00:24Z</updated>
+  <author>
+    <name>easySDI Forge</name>
+  </author>
+  <generator uri="http://www.redmine.org/">
+Redmine  </generator>
+  <entry>
+    <title>CORE: RE: Geonetwork/Geoserver compatibility</title>
+    <link rel="alternate" href="http://forge.easysdi.org/boards/15/topics/617?r=626#message-626"/>
+    <id>http://forge.easysdi.org/boards/15/topics/617?r=626#message-626</id>
+    <updated>2015-04-23T13:00:24Z</updated>
+    <author>
+      <name>Mérour Xavier</name>
+    </author>
+    <content type="html">
+&lt;p&gt;Hello Eugenio,&lt;/p&gt;
+
+
+	&lt;p&gt;Thanks for sharing your needs.&lt;/p&gt;
+
+
+	&lt;p&gt;I confirm what Yves said about GN compatiblity (here &lt;a class="external" href="https://forge.easysdi.org/boards/15/topics/617?r=622#message-622"&gt;https://forge.easysdi.org/boards/15/topics/617?r=622#message-622&lt;/a&gt;).&lt;br /&gt;There is currently no aim to move to GN 2.8 or upper version since GN 3.0 is about to be released and the Steering Comittee decided to wait for this release before doing any move in that direction.&lt;/p&gt;
+
+
+	&lt;p&gt;After reading your last post, I guess easySDI can fill your needs. I am not technical enough to give you a complete guideline on the "how-to" but I can tell you the following things :&lt;/p&gt;
+
+
+	&lt;p&gt;1. concerning "showing some maps", I guess the MAP component will cover your needs.&lt;br /&gt;2. concerning "showing harvested metadata", I know it's done in others easySDI's instances installed, here for example : &lt;a class="external" href="http://bit.ly/1HvMGcM"&gt;http://bit.ly/1HvMGcM&lt;/a&gt;&lt;br /&gt;You can create a CATALOG in backend, then you could harvest your current 2.10 GN with easySDI and then describe the search fields you want to show up in frontend.&lt;/p&gt;
+
+
+	&lt;p&gt;I guess others will be able to show you the way to achieve what you are looking for.&lt;/p&gt;
+
+
+	&lt;p&gt;All the best,&lt;/p&gt;
+
+
+	&lt;p&gt;Xavier&lt;/p&gt;    </content>
+  </entry>
+  <entry>
+    <title>CORE: RE: Geonetwork/Geoserver compatibility</title>
+    <link rel="alternate" href="http://forge.easysdi.org/boards/15/topics/617?r=625#message-625"/>
+    <id>http://forge.easysdi.org/boards/15/topics/617?r=625#message-625</id>
+    <updated>2015-04-23T07:15:38Z</updated>
+    <author>
+      <name>Trumpy Eugenio</name>
+      <email>frippe12573@hotmail.com</email>
+    </author>
+    <content type="html">
+&lt;p&gt;Hi Yves,&lt;/p&gt;
+
+
+	&lt;p&gt;thank you for your answer, actually my aims could be useful to solve my problem.&lt;/p&gt;
+
+
+	&lt;p&gt;I already have a running geonetwork (2.10.3) with some metadata(about 50-60 up to now),&lt;br /&gt;and a running geoserver (2.3.2) providing WFS and WMS services.&lt;br /&gt;For a pilot project I have a running webportal who describes the data presented&lt;br /&gt;in geonetwork (GN) and provided by geoserver (GS).&lt;br /&gt;The application are not completely integrated, of course I can link GN and GS&lt;br /&gt;in my joomla webportal, however I was looking for something more integrated&lt;br /&gt;and easySDI seemed to be a good solution, that's why I would like to test it.&lt;br /&gt;Truly I tested even other tools (e.g., geonode or ckan-spatial, mapstore)&lt;br /&gt;but I wanted to try something new.&lt;/p&gt;
+
+
+	&lt;p&gt;I don't want edit metadata neither use the shop facilities, since my geonetwork&lt;br /&gt;already harvests metadata from others geonetworks. I would like only to show &lt;br /&gt;all metadata harvested by my GN (that is the main) as well as show some maps&lt;br /&gt;and documents.&lt;/p&gt;
+
+
+	&lt;p&gt;hope to have clarify better my point&lt;/p&gt;
+
+
+	&lt;p&gt;best&lt;/p&gt;
+
+
+	&lt;p&gt;Eugenio&lt;/p&gt;    </content>
+  </entry>
+  <entry>
+    <title>CORE: RE: Geonetwork/Geoserver compatibility</title>
+    <link rel="alternate" href="http://forge.easysdi.org/boards/15/topics/617?r=624#message-624"/>
+    <id>http://forge.easysdi.org/boards/15/topics/617?r=624#message-624</id>
+    <updated>2015-04-22T16:07:23Z</updated>
+    <author>
+      <name>Blatti Yves</name>
+    </author>
+    <content type="html">
+&lt;p&gt;That depends on your needs ...&lt;/p&gt;
+
+
+	&lt;p&gt;What is the purpose of your easySDI installation ?&lt;/p&gt;
+
+
+	&lt;ul&gt;
+	&lt;li&gt;Consulting (read only) metadata ?&lt;/li&gt;
+		&lt;li&gt;Editing metadata ?&lt;/li&gt;
+		&lt;li&gt;Use advanced features of easySDI objects like:
+	&lt;ul&gt;
+	&lt;li&gt;Linking and or nesting metadata ?&lt;/li&gt;
+		&lt;li&gt;Distribute (download, extract or sell) geodata/datasets described in easySDI (SHOP features) ?&lt;/li&gt;
+		&lt;li&gt;Using easySDI MAP with easySDI objects (preview with services)?&lt;/li&gt;
+		&lt;li&gt;Manging users, organisms and rights ?&lt;/li&gt;
+	&lt;/ul&gt;
+	&lt;/li&gt;
+		&lt;li&gt;Using MONITOR ?&lt;/li&gt;
+		&lt;li&gt;Using PROXY (to secure OGC services)?&lt;/li&gt;
+	&lt;/ul&gt;
+
+
+I'm asking this because:
+	&lt;ul&gt;
+	&lt;li&gt;You cannot edit an harvested metadata in easySDI (at least to my knowledge, personally, I don't use harvesting)&lt;/li&gt;
+		&lt;li&gt;But easySDI to display haversted metadata is not a problem, many do this (see &lt;a href="http://www.sig-pyrenees.net/le-coin-des-cartographes/catalogue-de-donnees" class="external"&gt;APEM&lt;/a&gt; , &lt;a href="https://www.geoplateforme17.fr/nos-services/le-geocatalogue?view=catalog&amp;#38;search=true&amp;#38;id=4&amp;#38;preview=&amp;#38;jform[searchtype]=simple&amp;#38;jform[8_definedBoundary][]=&amp;#38;jform[id]=4&amp;#38;jform[1_fulltext]=&amp;#38;jform[7_organism][]=&amp;#38;jform[147_topicCat][]=&amp;#38;jform[148_AnyText][]=&amp;#38;jform[150_AnyText][]=#results" class="external"&gt;SI17&lt;/a&gt; , &lt;a href="http://www.tigeo.fr/rechercher-des-geodonnees?view=catalog&amp;#38;search=true&amp;#38;id=1&amp;#38;preview=&amp;#38;jform[searchtype]=simple&amp;#38;jform[id]=1&amp;#38;jform[1_fulltext]=&amp;#38;jform[7_organism][]=&amp;#38;jform[17_topicCat][]=&amp;#38;jform[8_definedBoundary][]=#results" class="external"&gt;TIGEO&lt;/a&gt; doing it)&lt;/li&gt;
+		&lt;li&gt;And your easySDI edited metadata can be harvested by another server !&lt;/li&gt;
+		&lt;li&gt;I &lt;ins&gt;think&lt;/ins&gt; advanced features like SHOP or previewing data cannot be enabled on harvested metadata (but that needs confirmation)&lt;/li&gt;
+	&lt;/ul&gt;
+
+
+	&lt;p&gt;Tell us more about your planned usage of easySDI ! ;-)&lt;/p&gt;
+
+
+	&lt;p&gt;Best regards&lt;/p&gt;
+
+
+	&lt;p&gt;Yves&lt;/p&gt;    </content>
+  </entry>
+  <entry>
+    <title>CORE: RE: Geonetwork/Geoserver compatibility</title>
+    <link rel="alternate" href="http://forge.easysdi.org/boards/15/topics/617?r=623#message-623"/>
+    <id>http://forge.easysdi.org/boards/15/topics/617?r=623#message-623</id>
+    <updated>2015-04-22T15:07:24Z</updated>
+    <author>
+      <name>Trumpy Eugenio</name>
+      <email>frippe12573@hotmail.com</email>
+    </author>
+    <content type="html">
+&lt;p&gt;Hi,&lt;/p&gt;
+
+
+	&lt;p&gt;I argue the only solution is the GN downgrade, since the easySDI compliance to GN 2.10.x or 3.0&lt;br /&gt;is not foreseen.&lt;/p&gt;
+
+
+	&lt;p&gt;My only solution could be to deploy a GN 2.6.3 who harvests my running GN 2.10.3, &lt;br /&gt;am I right?&lt;/p&gt;
+
+
+	&lt;p&gt;best&lt;/p&gt;
+
+
+	&lt;p&gt;Eugenio&lt;/p&gt;    </content>
+  </entry>
+  <entry>
+    <title>CORE: RE: Geonetwork/Geoserver compatibility</title>
+    <link rel="alternate" href="http://forge.easysdi.org/boards/15/topics/617?r=622#message-622"/>
+    <id>http://forge.easysdi.org/boards/15/topics/617?r=622#message-622</id>
+    <updated>2015-04-22T12:42:16Z</updated>
+    <author>
+      <name>Blatti Yves</name>
+    </author>
+    <content type="html">
+&lt;p&gt;It's a know issue of easySDI 4.x (feature &lt;a href="http://forge.easysdi.org/issues/629" class="issue tracker-2 status-7 priority-4 priority-default" title="Compatibility with geonetwork 3.0.x (Request For Comments)"&gt;#629&lt;/a&gt;).&lt;br /&gt;CSW connector have changed in GeoNetwork 2.8+ and there was no current user of easySDI that presented the need to extend easySDI for the new CSW connectors.&lt;br /&gt;Plus GeoNetwork 3.x is about to be released, and I don't know if 2.8.x and 3.x connectors are the same.&lt;/p&gt;
+
+
+	&lt;p&gt;So, as far as I know, easySDI has currently no sponsor for this feature :(&lt;/p&gt;
+
+
+	&lt;p&gt;Maybe someone else on the board can give you some more precise informations about this subject.&lt;/p&gt;    </content>
+  </entry>
+  <entry>
+    <title>CORE: RE: Geonetwork/Geoserver compatibility</title>
+    <link rel="alternate" href="http://forge.easysdi.org/boards/15/topics/617?r=620#message-620"/>
+    <id>http://forge.easysdi.org/boards/15/topics/617?r=620#message-620</id>
+    <updated>2015-04-22T10:33:06Z</updated>
+    <author>
+      <name>Trumpy Eugenio</name>
+      <email>frippe12573@hotmail.com</email>
+    </author>
+    <content type="html">
+&lt;p&gt;Hi Yves,&lt;/p&gt;
+
+
+	&lt;p&gt;I proposed this question because I got problem on physical service configuration as I inserted&lt;br /&gt;in the forum:&lt;/p&gt;
+
+
+	&lt;p&gt;&lt;a class="external" href="https://forge.easysdi.org/boards/42/topics/575?r=619#message-619"&gt;https://forge.easysdi.org/boards/42/topics/575?r=619#message-619&lt;/a&gt;&lt;/p&gt;
+
+
+	&lt;p&gt;I guess that problem occurs because of geonetwork version.&lt;/p&gt;
+
+
+	&lt;p&gt;I'm using geonetwork 2.10.3 in production mode/server, so I'm afraid &lt;br /&gt;I think is not possible to do a downgrade. In addiction I think &lt;br /&gt;I can't add a GN lower version in my tomcat container since another&lt;br /&gt;GN instance is already running.&lt;/p&gt;
+
+
+	&lt;p&gt;Do you think does not exist any other solution to use GN 2.10.3?&lt;/p&gt;
+
+
+	&lt;p&gt;best&lt;/p&gt;
+
+
+	&lt;p&gt;Eugenio&lt;/p&gt;    </content>
+  </entry>
+  <entry>
+    <title>CORE: RE: Geonetwork/Geoserver compatibility</title>
+    <link rel="alternate" href="http://forge.easysdi.org/boards/15/topics/617?r=618#message-618"/>
+    <id>http://forge.easysdi.org/boards/15/topics/617?r=618#message-618</id>
+    <updated>2015-04-22T08:58:09Z</updated>
+    <author>
+      <name>Blatti Yves</name>
+    </author>
+    <content type="html">
+&lt;p&gt;Hi Eugenio !&lt;/p&gt;
+
+
+For your versions concerns:
+	&lt;ul&gt;
+	&lt;li&gt;Joomla! 3.4.1 : is currently not officially supported, but I'm currently running on it for tests and haven't found any problem yet. Should be good.&lt;/li&gt;
+		&lt;li&gt;Ubuntu 12.04 : I don't think we have any OS limitations ....&lt;/li&gt;
+		&lt;li&gt;Tomcat 6 : I haven't tried the esaySDI 4.x series on this platform, but I think it should be OK. Minimum java version is JDK6 (but I currently test JDK7 only)&lt;/li&gt;
+		&lt;li&gt;GeoServer : I'm not aware of any version limitations. (easySDI communicate with OGC services, and GeoServer is quite good with OGC compliance)&lt;/li&gt;
+		&lt;li&gt;GeoNetwork : &lt;strong&gt;GeoNetwork version should be &lt;= 2.6.3&lt;/strong&gt; (2.6.4 can be used, but must be customized). &lt;strong&gt;GeoNetwork 2.8.+ is not compatible with easySDI&lt;/strong&gt; since all CSW interfaces have changed.
+	&lt;ul&gt;
+	&lt;li&gt;Is your geonetwork a fresh install or a production server? Is it possible for you to downgrade ?&lt;/li&gt;
+	&lt;/ul&gt;&lt;/li&gt;
+	&lt;/ul&gt;    </content>
+  </entry>
+  <entry>
+    <title>CORE: Geonetwork/Geoserver compatibility</title>
+    <link rel="alternate" href="http://forge.easysdi.org/boards/15/topics/617"/>
+    <id>http://forge.easysdi.org/boards/15/topics/617</id>
+    <updated>2015-04-21T16:27:55Z</updated>
+    <author>
+      <name>Trumpy Eugenio</name>
+      <email>frippe12573@hotmail.com</email>
+    </author>
+    <content type="html">
+&lt;p&gt;Hello,&lt;/p&gt;
+
+
+	&lt;p&gt;I installed easySDI on an already running joomla website in the version 3.4.1&lt;br /&gt;The website is on an Ubuntu server 12.04 LTS, with tomcat6.&lt;/p&gt;
+
+
+	&lt;p&gt;Up to now I was able to configure monitor and proxy. Now is the moment to &lt;br /&gt;configure my already running webservices: a geonetwork CSW catalogue and WMS/WFS geoserver.&lt;/p&gt;
+
+
+	&lt;p&gt;My CSW catalogue is a geonetwork at version 2.10.3, whilst geoserver is at version 2.3.2&lt;br /&gt;The easySDI installed is the last version 4.3.0&lt;/p&gt;
+
+
+	&lt;p&gt;What do you think?&lt;/p&gt;
+
+
+	&lt;p&gt;best&lt;/p&gt;
+
+
+	&lt;p&gt;Eugenio&lt;/p&gt;    </content>
+  </entry>
+  <entry>
+    <title>CORE: RE: Features options of ressource need some explanations</title>
+    <link rel="alternate" href="http://forge.easysdi.org/boards/15/topics/531?r=540#message-540"/>
+    <id>http://forge.easysdi.org/boards/15/topics/531?r=540#message-540</id>
+    <updated>2014-05-18T19:41:50Z</updated>
+    <author>
+      <name>Magoni Bruno</name>
+      <email>bruno.magoni@iceng.ch</email>
+    </author>
+    <content type="html">
+&lt;p&gt;Post now locked with new issues creation...&lt;/p&gt;    </content>
+  </entry>
+  <entry>
+    <title>CORE: RE: Features options of ressource need some explanations</title>
+    <link rel="alternate" href="http://forge.easysdi.org/boards/15/topics/531?r=534#message-534"/>
+    <id>http://forge.easysdi.org/boards/15/topics/531?r=534#message-534</id>
+    <updated>2014-04-28T12:22:08Z</updated>
+    <author>
+      <name>Mérour Xavier</name>
+    </author>
+    <content type="html">
+&lt;p&gt;I created a ticket as well for the "predefined" vocabulary issue here : &lt;a href="http://forge.easysdi.org/issues/698" class="issue tracker-3 status-10 priority-4 priority-default closed" title="Change &amp;quot;predefined&amp;quot; label in resource type BE (Closed)"&gt;#698&lt;/a&gt;&lt;/p&gt;    </content>
+  </entry>
+  <entry>
+    <title>CORE: RE: Features options of ressource need some explanations</title>
+    <link rel="alternate" href="http://forge.easysdi.org/boards/15/topics/531?r=533#message-533"/>
+    <id>http://forge.easysdi.org/boards/15/topics/531?r=533#message-533</id>
+    <updated>2014-04-24T14:58:23Z</updated>
+    <author>
+      <name>Mérour Xavier</name>
+    </author>
+    <content type="html">
+&lt;p&gt;Thanks Bruno,&lt;/p&gt;
+
+
+	&lt;p&gt;For the "predefined" feature, I understand now. Changing the label is indeed a good idea. I would suggest either :&lt;/p&gt;
+
+
+	&lt;p&gt;"read-only resource" or "non-editable resource"&lt;/p&gt;
+
+
+	&lt;p&gt;For others issues, I opened tickets here : &lt;a href="http://forge.easysdi.org/issues/693" class="issue tracker-2 status-10 priority-4 priority-default closed" title="Feature &amp;quot;diffusion&amp;quot; in ressource type (Closed)"&gt;#693&lt;/a&gt; &lt;a href="http://forge.easysdi.org/issues/694" class="issue tracker-2 status-10 priority-4 priority-default closed" title="Feature &amp;quot;visualization&amp;quot; in ressource type (Closed)"&gt;#694&lt;/a&gt; &lt;a href="http://forge.easysdi.org/issues/695" class="issue tracker-2 status-10 priority-4 priority-default closed" title="Should not be able to disactivate &amp;quot;metadata&amp;quot; in resource type (Closed)"&gt;#695&lt;/a&gt; &lt;a href="http://forge.easysdi.org/issues/696" class="issue tracker-2 status-10 priority-4 priority-default closed" title="&amp;quot;Application&amp;quot; feature should be optionnal (Closed)"&gt;#696&lt;/a&gt;&lt;/p&gt;    </content>
+  </entry>
+  <entry>
+    <title>CORE: RE: Features options of ressource need some explanations</title>
+    <link rel="alternate" href="http://forge.easysdi.org/boards/15/topics/531?r=532#message-532"/>
+    <id>http://forge.easysdi.org/boards/15/topics/531?r=532#message-532</id>
+    <updated>2014-04-24T13:53:25Z</updated>
+    <author>
+      <name>Magoni Bruno</name>
+      <email>bruno.magoni@iceng.ch</email>
+    </author>
+    <content type="html">
+&lt;p&gt;Hi Xavier,&lt;/p&gt;
+
+
+	&lt;p&gt;My responses below...&lt;/p&gt;
+
+
+	&lt;p&gt;Mérour Xavier wrote:&lt;/p&gt;
+
+
+&lt;blockquote&gt;
+
+	&lt;p&gt;Hello,&lt;/p&gt;
+
+
+	&lt;p&gt;In the backend, when defining a "type of resource", the administrator can activate/disactivate several features. Here is the overview with my remarks/questions&lt;/p&gt;
+
+
+	&lt;table&gt;
+		&lt;tr&gt;
+			&lt;th&gt;Feature&lt;/th&gt;
+			&lt;th&gt;Issues&lt;/th&gt;
+			&lt;th&gt;Questions&lt;/th&gt;
+			&lt;th&gt;Responses/Remarks&lt;/th&gt;
+		&lt;/tr&gt;
+		&lt;tr&gt;
+			&lt;th&gt;predefined&lt;/th&gt;
+			&lt;th&gt;-&lt;/th&gt;
+			&lt;td&gt;What is this option/feature ? no docs about it&lt;/td&gt;
+			&lt;td&gt;Specify if such resource type can be used to affect any resoure in FE (i.e. "Contact" resources metadata can be automatically generated from a specific database, so such metadata must not be manually captured into easySDI); in such case resource metadata can always been linked to metadata affected to such resource type (predefined=no) but you can not create new resource of such type &lt;strong&gt;--&gt; may be change label to "Synchronised metadata" ?&lt;/strong&gt;&lt;/td&gt;
+		&lt;/tr&gt;
+		&lt;tr&gt;
+			&lt;th&gt;versioning &lt;/th&gt;
+			&lt;th&gt;-&lt;/th&gt;
+			&lt;th&gt;-&lt;/th&gt;
+			&lt;td&gt;&lt;/td&gt;
+		&lt;/tr&gt;
+		&lt;tr&gt;
+			&lt;th&gt;metadata&lt;/th&gt;
+			&lt;td&gt;the toggle does not work on/off does not change anything&lt;/td&gt;
+			&lt;td&gt;why is it an option ? Metadata is the core of easySDI. It should not be disactivated, doesn' it? if so I would suggest to remove the toggle&lt;/td&gt;
+			&lt;td&gt;it seems your're right, as far as I remember such property is historical and shouldn't be here anymore (just need a close look inside the source code before) &lt;strong&gt;--&gt; new feature to open for such issue&lt;/strong&gt;&lt;/td&gt;
+		&lt;/tr&gt;
+		&lt;tr&gt;
+			&lt;th&gt;diffusion&lt;/th&gt;
+			&lt;td&gt;if disactivated, feature is not available which is OK. But roles "diffusion manager"  and "extraction manager" remain available under the ressource in FE&lt;/td&gt;
+			&lt;td&gt;If you agree, I open a ticket for this issue&lt;/td&gt;
+			&lt;td&gt;yes you can open such ticket&lt;/td&gt;
+		&lt;/tr&gt;
+		&lt;tr&gt;
+			&lt;th&gt;visualization &lt;/th&gt;
+			&lt;td&gt;if disactivated, feature is not available which is OK. But role "visualization manager" remains available under the ressource in FE&lt;/td&gt;
+			&lt;td&gt;If you agree, I open a ticket for this issue&lt;/td&gt;
+			&lt;td&gt;yes you can open such ticket&lt;/td&gt;
+		&lt;/tr&gt;
+	&lt;/table&gt;
+
+
+
+
+&lt;/blockquote&gt;
+
+	&lt;p&gt;Mérour Xavier wrote:&lt;/p&gt;
+
+
+&lt;blockquote&gt;
+
+	&lt;p&gt;Last thing :&lt;/p&gt;
+
+
+	&lt;p&gt;In FE, there is afeature called "Applications" in the "Manage" menu under "Resources". Why is there no toggle on this feature just like the others above ? --&gt; if we do not need applications to link to a ressource, we should be able to disacticate it.&lt;/p&gt;
+
+
+	&lt;p&gt;Thanks for your feedbacks and remarks.&lt;/p&gt;
+
+
+&lt;/blockquote&gt;
+
+	&lt;p&gt;Right, you can open a new feature ticket for such issue!&lt;/p&gt;    </content>
+  </entry>
+  <entry>
+    <title>CORE: Features options of ressource need some explanations</title>
+    <link rel="alternate" href="http://forge.easysdi.org/boards/15/topics/531"/>
+    <id>http://forge.easysdi.org/boards/15/topics/531</id>
+    <updated>2014-04-24T12:12:24Z</updated>
+    <author>
+      <name>Mérour Xavier</name>
+    </author>
+    <content type="html">
+&lt;p&gt;Hello,&lt;/p&gt;
+
+
+	&lt;p&gt;In the backend, when defining a "type of resource", the administrator can activate/disactivate several features. Here is the overview with my remarks/questions&lt;/p&gt;
+
+
+	&lt;table&gt;
+		&lt;tr&gt;
+			&lt;th&gt;Feature&lt;/th&gt;
+			&lt;th&gt;Issues&lt;/th&gt;
+			&lt;th&gt;Questions&lt;/th&gt;
+		&lt;/tr&gt;
+		&lt;tr&gt;
+			&lt;th&gt;predefined&lt;/th&gt;
+			&lt;th&gt;-&lt;/th&gt;
+			&lt;td&gt;What is this option/feature ? no docs about it&lt;/td&gt;
+		&lt;/tr&gt;
+		&lt;tr&gt;
+			&lt;th&gt;versioning &lt;/th&gt;
+			&lt;th&gt;-&lt;/th&gt;
+			&lt;th&gt;-&lt;/th&gt;
+		&lt;/tr&gt;
+		&lt;tr&gt;
+			&lt;th&gt;metadata&lt;/th&gt;
+			&lt;th&gt;the toggle does not work on/off does not change anything&lt;/th&gt;
+			&lt;th&gt;why is it an option ? Metadata is the core of easySDI. It should not be disactivated, doesn' it? if so I would suggest to remove the toggle&lt;/th&gt;
+		&lt;/tr&gt;
+		&lt;tr&gt;
+			&lt;th&gt;diffusion&lt;/th&gt;
+			&lt;th&gt;if disactivated, feature is not available which is OK. But roles "diffusion manager"  and "extraction manager" remain available under the ressource in FE&lt;/th&gt;
+			&lt;th&gt;If you agree, I open a ticket for this issue&lt;/th&gt;
+		&lt;/tr&gt;
+		&lt;tr&gt;
+			&lt;th&gt;visualization &lt;/th&gt;
+			&lt;th&gt;if disactivated, feature is not available which is OK. But role "visualization manager" remains available under the ressource in FE&lt;/th&gt;
+			&lt;th&gt;If you agree, I open a ticket for this issue&lt;/th&gt;
+		&lt;/tr&gt;
+	&lt;/table&gt;
+
+
+
+
+	&lt;p&gt;Last thing :&lt;/p&gt;
+
+
+	&lt;p&gt;In FE, there is afeature called "Applications" in the "Manage" menu under "Resources". Why is there no toggle on this feature just like the others above ? --&gt; if we do not need applications to link to a ressource, we should be able to disacticate it.&lt;/p&gt;
+
+
+	&lt;p&gt;Thanks for your feedbacks and remarks.&lt;/p&gt;    </content>
+  </entry>
+  <entry>
+    <title>CORE: RE: PHP versions compatibility</title>
+    <link rel="alternate" href="http://forge.easysdi.org/boards/15/topics/487?r=528#message-528"/>
+    <id>http://forge.easysdi.org/boards/15/topics/487?r=528#message-528</id>
+    <updated>2014-04-23T08:50:17Z</updated>
+    <author>
+      <name>Mérour Xavier</name>
+    </author>
+    <content type="html">
+&lt;p&gt;I agree with your last sentence Bruno :-)&lt;/p&gt;    </content>
+  </entry>
+  <entry>
+    <title>CORE: RE: PHP versions compatibility</title>
+    <link rel="alternate" href="http://forge.easysdi.org/boards/15/topics/487?r=523#message-523"/>
+    <id>http://forge.easysdi.org/boards/15/topics/487?r=523#message-523</id>
+    <updated>2014-04-21T14:42:26Z</updated>
+    <author>
+      <name>Magoni Bruno</name>
+      <email>bruno.magoni@iceng.ch</email>
+    </author>
+    <content type="html">
+&lt;p&gt;Thanks Xavier for your feedback.&lt;br /&gt;Joomla 3.x prerequisites are still now 5.3.1 + (minimum) and 5.4 + (recommended).&lt;br /&gt;Logically, such information will be updated at least when Joomla 5.3 will be officially released. Counsidering such security feature we have always a minimum PHP version (5.3.x) and a recommended version (5.4.x) :-)&lt;/p&gt;
+
+
+	&lt;p&gt;New minimum version and new recommended version will always be updated in the future (or Joomla won't be maintained anymore), so I guess that "Minimum" and "Recommended" are still to be discussed on how to be considered by easySDI Community.&lt;br /&gt;We must not forget that easySDI users are not always able to update their PHP frameworks, especially when they host their solution on shared web server. In this case it is important to be compliant with minimal requirements.&lt;br /&gt;Minus is that it is difficult for Community to maintain all requirements, so in this case recommended requirements is easier to follow.&lt;/p&gt;    </content>
+  </entry>
+</feed>

@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<!-- Mirrored from forge.easysdi.org/projects/easysdi/wiki/Component_presentation by HTTrack Website Copier/3.x [XR&CO'2014], Wed, 29 Jan 2020 11:24:04 GMT -->
+<!-- Added by HTTrack --><meta http-equiv="content-type" content="text/html;charset=utf-8" /><!-- /Added by HTTrack -->
+<head>
+<meta charset="utf-8" />
+<title>Component presentation - easySDI - easySDI Forge</title>
+<meta name="description" content="Redmine" />
+<meta name="keywords" content="issue,bug,tracker" />
+<meta content="authenticity_token" name="csrf-param" />
+<meta content="KSbySdagXxOr/RIWnDaa7ws08VWjS/k1zNEJmufwces=" name="csrf-token" />
+<link rel='shortcut icon' href='https://forge.easysdi.org/favicon.ico?1413918776' />
+<link href="../../../stylesheets/jquery/jquery-ui-1.9.28dfc.css?1413918776" media="all" rel="stylesheet" type="text/css" />
+<link href="../../../themes/easysdi/stylesheets/applicationa60a.css?1406896293" media="all" rel="stylesheet" type="text/css" />
+
+<script src="../../../javascripts/jquery-1.8.3-ui-1.9.2-ujs-2.0.38dfc.js?1413918776" type="text/javascript"></script>
+<script src="../../../javascripts/application8dfc.js?1413918776" type="text/javascript"></script>
+<script type="text/javascript">
+//<![CDATA[
+$(window).load(function(){ warnLeavingUnsaved('Cette page contient du texte non sauvegardé qui sera perdu si vous quittez la page.'); });
+//]]>
+</script>
+
+
+<!-- page specific tags -->
+</head>
+<body class="theme-Easysdi project-easysdi controller-wiki action-show">
+<div id="wrapper">
+<div id="wrapper2">
+<div id="wrapper3">
+<div id="top-menu">
+    <div id="account">
+        <ul><li><a href="https://forge.easysdi.org/login" class="login">Connexion</a></li></ul>    </div>
+    
+    <ul><li><a href="https://forge.easysdi.org/" class="home">Accueil</a></li>
+<li><a href="https://forge.easysdi.org/projects" class="projects">Projets</a></li>
+<li><a href="http://www.redmine.org/guide" class="help">Aide</a></li></ul></div>
+
+<div id="header">
+    <div id="quick-search">
+        <form accept-charset="UTF-8" action="https://forge.easysdi.org/projects/easysdi/search" method="get"><div style="margin:0;padding:0;display:inline"><input name="utf8" type="hidden" value="&#x2713;" /></div>
+        <input name="wiki_pages" type="hidden" value="1" />
+        <label for='q'>
+          <a href="../search.html" accesskey="4">Recherche</a>:
+        </label>
+        <input accesskey="f" class="small" id="q" name="q" size="20" type="text" />
+</form>        
+    </div>
+
+    <h1>easySDI</h1>
+
+    <div id="main-menu">
+        <ul><li><a href="../../easysdi.html" class="overview">Aperçu</a></li>
+<li><a href="https://forge.easysdi.org/projects/easysdi/activity" class="activity">Activité</a></li>
+<li><a href="../roadmap.html" class="roadmap">Roadmap</a></li>
+<li><a href="https://forge.easysdi.org/projects/easysdi/issues" class="issues">Demandes</a></li>
+<li><a href="../news.html" class="news">Annonces</a></li>
+<li><a href="Documentation.html" class="wiki selected">Wiki</a></li>
+<li><a href="../boards.html" class="boards">Forums</a></li>
+<li><a href="../files.html" class="files">Fichiers</a></li>
+<li><a href="https://forge.easysdi.org/projects/easysdi/repository" class="repository">Dépôt</a></li></ul>
+    </div>
+</div>
+
+<div id="main" class="">
+    <div id="sidebar">
+          
+<h3>Wiki</h3>
+<ul>
+  <li><a href="Documentation.html">Page de démarrage</a></li>
+  <li><a href="index.html">Index par titre</a></li>
+  <li><a href="date_index.html">Index par date</a></li>
+</ul>
+
+
+        
+    </div>
+
+    <div id="content">
+        
+        <div class="contextual">
+  
+  
+  
+  
+  
+  
+
+</div>
+
+
+
+
+<div class="wiki wiki-page">
+  <a name="Component-presentation"></a>
+<h1 >Component presentation<a href="#Component-presentation" class="wiki-anchor">&para;</a></h1>
+
+
+	<p>EasySDI Map consists of a <strong>geodata viewer</strong> and an <strong>administration section</strong>.</p>
+
+
+	<a name="EasySDI-Map-Administration"></a>
+<h2 >EasySDI Map Administration<a href="#EasySDI-Map-Administration" class="wiki-anchor">&para;</a></h2>
+
+
+	<p>As EasySDI Map is a Joomla! component, the administration section is a standard Joomla! back-end site.<br />The main purpose of the administration section is to define <strong>contexts</strong>.</p>
+
+
+	<p>A context consists of the contents (geoservices and layers) and of the tools available in the geodata viewer.<br />A context, and all of its constituting elements, are subject to access level restrictions.</p>
+
+
+	<p>With the combination of context definition and access level restrictions, you can build a powerfull geodata viewer with a very fine-tune user access management.</p>
+
+
+	<a name="EasySDI-Map-Geodata-viewer"></a>
+<h2 >EasySDI Map Geodata viewer<a href="#EasySDI-Map-Geodata-viewer" class="wiki-anchor">&para;</a></h2>
+
+
+	<p>EasySDI Map Geodata viewer is built on several javascript libraries :</p>
+
+
+	<p>- OpenLayers <a class="external" href="http://openlayers.org/">http://openlayers.org/</a><br />- ExtJS <a class="external" href="http://www.sencha.com/products/extjs">http://www.sencha.com/products/extjs</a><br />- GeoExt <a class="external" href="http://www.geoext.org/">http://www.geoext.org/</a><br />- OpenGeo Suite SDK <a class="external" href="http://opengeo.org/technology/sdk/">http://opengeo.org/technology/sdk/</a></p>
+
+
+	<p>The purpose of using this libraries combination is to give the best user experience.</p>
+
+
+	<p><img src="../../../attachments/download/568/UI-map.png" alt="" /></p>
+</div>
+
+
+<div class="attachments">
+<p><a href="../../../attachments/download/568/UI-map.png" class="icon icon-attachment">UI-map.png</a>  
+  <span class="size">(50,757 ko)</span>
+    <span class="author">Van Hoecke Hélène , 03/01/2013 15:12</span>
+  </p>
+</div>
+
+
+
+
+
+
+        
+        <div style="clear:both;"></div>
+    </div>
+</div>
+</div>
+
+<div id="ajax-indicator" style="display:none;"><span>Chargement...</span></div>
+<div id="ajax-modal" style="display:none;"></div>
+
+<div id="footer">
+  <div class="bgl"><div class="bgr">
+    Powered by <a href="http://www.redmine.org/">Redmine</a> &copy; 2006-2014 Jean-Philippe Lang
+  </div></div>
+</div>
+</div>
+</div>
+
+</body>
+
+<!-- Mirrored from forge.easysdi.org/projects/easysdi/wiki/Component_presentation by HTTrack Website Copier/3.x [XR&CO'2014], Wed, 29 Jan 2020 11:24:04 GMT -->
+</html>

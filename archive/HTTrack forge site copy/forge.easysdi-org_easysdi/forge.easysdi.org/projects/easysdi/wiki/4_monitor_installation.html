@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<!-- Mirrored from forge.easysdi.org/projects/easysdi/wiki/4_monitor_installation by HTTrack Website Copier/3.x [XR&CO'2014], Wed, 29 Jan 2020 11:23:35 GMT -->
+<!-- Added by HTTrack --><meta http-equiv="content-type" content="text/html;charset=utf-8" /><!-- /Added by HTTrack -->
+<head>
+<meta charset="utf-8" />
+<title>4 monitor installation - easySDI - easySDI Forge</title>
+<meta name="description" content="Redmine" />
+<meta name="keywords" content="issue,bug,tracker" />
+<meta content="authenticity_token" name="csrf-param" />
+<meta content="KSbySdagXxOr/RIWnDaa7ws08VWjS/k1zNEJmufwces=" name="csrf-token" />
+<link rel='shortcut icon' href='https://forge.easysdi.org/favicon.ico?1413918776' />
+<link href="../../../stylesheets/jquery/jquery-ui-1.9.28dfc.css?1413918776" media="all" rel="stylesheet" type="text/css" />
+<link href="../../../themes/easysdi/stylesheets/applicationa60a.css?1406896293" media="all" rel="stylesheet" type="text/css" />
+
+<script src="../../../javascripts/jquery-1.8.3-ui-1.9.2-ujs-2.0.38dfc.js?1413918776" type="text/javascript"></script>
+<script src="../../../javascripts/application8dfc.js?1413918776" type="text/javascript"></script>
+<script type="text/javascript">
+//<![CDATA[
+$(window).load(function(){ warnLeavingUnsaved('Cette page contient du texte non sauvegardé qui sera perdu si vous quittez la page.'); });
+//]]>
+</script>
+
+
+<!-- page specific tags -->
+</head>
+<body class="theme-Easysdi project-easysdi controller-wiki action-show">
+<div id="wrapper">
+<div id="wrapper2">
+<div id="wrapper3">
+<div id="top-menu">
+    <div id="account">
+        <ul><li><a href="https://forge.easysdi.org/login" class="login">Connexion</a></li></ul>    </div>
+    
+    <ul><li><a href="https://forge.easysdi.org/" class="home">Accueil</a></li>
+<li><a href="https://forge.easysdi.org/projects" class="projects">Projets</a></li>
+<li><a href="http://www.redmine.org/guide" class="help">Aide</a></li></ul></div>
+
+<div id="header">
+    <div id="quick-search">
+        <form accept-charset="UTF-8" action="https://forge.easysdi.org/projects/easysdi/search" method="get"><div style="margin:0;padding:0;display:inline"><input name="utf8" type="hidden" value="&#x2713;" /></div>
+        <input name="wiki_pages" type="hidden" value="1" />
+        <label for='q'>
+          <a href="../search.html" accesskey="4">Recherche</a>:
+        </label>
+        <input accesskey="f" class="small" id="q" name="q" size="20" type="text" />
+</form>        
+    </div>
+
+    <h1>easySDI</h1>
+
+    <div id="main-menu">
+        <ul><li><a href="../../easysdi.html" class="overview">Aperçu</a></li>
+<li><a href="https://forge.easysdi.org/projects/easysdi/activity" class="activity">Activité</a></li>
+<li><a href="../roadmap.html" class="roadmap">Roadmap</a></li>
+<li><a href="https://forge.easysdi.org/projects/easysdi/issues" class="issues">Demandes</a></li>
+<li><a href="../news.html" class="news">Annonces</a></li>
+<li><a href="Documentation.html" class="wiki selected">Wiki</a></li>
+<li><a href="../boards.html" class="boards">Forums</a></li>
+<li><a href="../files.html" class="files">Fichiers</a></li>
+<li><a href="https://forge.easysdi.org/projects/easysdi/repository" class="repository">Dépôt</a></li></ul>
+    </div>
+</div>
+
+<div id="main" class="">
+    <div id="sidebar">
+          
+<h3>Wiki</h3>
+<ul>
+  <li><a href="Documentation.html">Page de démarrage</a></li>
+  <li><a href="index.html">Index par titre</a></li>
+  <li><a href="date_index.html">Index par date</a></li>
+</ul>
+
+
+        
+    </div>
+
+    <div id="content">
+        
+        <div class="contextual">
+  
+  
+  
+  
+  
+  
+
+</div>
+
+<p class="breadcrumb"><a href="Documentation.html">Documentation</a> » <a href="4.html">4</a> » </p>
+
+
+<div class="wiki wiki-page">
+  <a name="Monitor-installation"></a>
+<h1 >Monitor installation<a href="#Monitor-installation" class="wiki-anchor">&para;</a></h1>
+
+
+	<p>The Monitor is composed by a java servlet configured by a JOOMLA component. In this section, we are going to show how to deploy the servlet and configure it to point on the JOOMLA installation.</p>
+
+
+	<a name="Conventions"></a>
+<h2 >Conventions:<a href="#Conventions" class="wiki-anchor">&para;</a></h2>
+
+
+	<ul>
+	<li>{Tomcat}  : Path to where is installed Tomcat.</li>
+		<li>{Monitor} : Path to where is installed Monitor (default : {Tomcat}\webapps\Monitor)</li>
+		<li>{Server}  : Tomcat's server name and port if required (for instance : localhost:8080)</li>
+	</ul>
+
+
+	<a name="Deploying-the-application"></a>
+<h2 >Deploying the application<a href="#Deploying-the-application" class="wiki-anchor">&para;</a></h2>
+
+
+	<ol>
+	<li>Copy the war file into {Tomcat}\webapps.</li>
+		<li>If Tomcat is down, start it up.</li>
+		<li>The application should be self extracted after a few seconds. If it is not the case, please restart Tomcat or take a coffee break.</li>
+	</ol>
+
+
+	<a name="Database-setup"></a>
+<h2 >Database setup<a href="#Database-setup" class="wiki-anchor">&para;</a></h2>
+
+
+	<p>You need to configure the application to connect properly to your database:</p>
+
+
+	<ol>
+	<li>Open the {Monitor}\WEB-INF\monitor-config.properties file.</li>
+		<li>Modify, if required, the followings parameters: <br />jdbc.driver          : Path to the Java JDBC driver. Must be in classpath.<br />jdbc.url             : JDBC URL to your Joomla+easySDI database. Must end with your schema or catalog name. Example : <code>jdbc.url=jdbc:mysql://localhost/joomla3</code><br />jdbc.username        : User name.<br />jdbc.password        : Password.</li>
+		<li>Choose the appropriate dialect for the property hibernate.dialect and indicate one of the followings dialect:<br />MySQL (all vers.)   : org.hibernate.dialect.MySQLDialect<br />MySQL 5             : with InnoDB org.hibernate.dialect.MySQL5InnoDBDialect<br />MySQL               : with InnoDB org.hibernate.dialect.MySQLInnoDBDialect<br />MySQL               : with MyISAM org.hibernate.dialect.MySQLMyISAMDialect</li>
+	</ol>
+
+
+	<ol>
+	<li>Open the {Monitor}\WEB-INF\classes\Email.properties file and modify, if required, the parameters to match your smtp host; this feature is required because EasySDI Monitor sends alerts via e-mail</li>
+		<li>Open the {Monitor}\WEB-INF\classes\image-config.properties file and set the folder pathes (local and url) to somewhere in the PHP server for saving the images into (remember to give write access), for example:<br /> - imagefolderLocal=C:\\xampp\\htdocs\\monitor\\img\\<br /> - imageFolderUrlPath=http://localhost/monitor/img/</li>
+		<li>Optional: Some actions (delete jobs, get a private job, ...) require an admin authentication. The credentials are stored into the "users" database table. The default credentials are: user:Admin pwd:adm. Feel free to set another one.</li>
+	</ol>
+
+
+	<p><strong>Note</strong> : you can also install monitor on another database. To do this you need to: setup a new database, create Monitor tables (last section in the easySDI SQL install script found in <code>com_easysdi_core/administrator/sql/install/mysql/install.sql</code>), then change the JDBC URL, user and password.</p>
+
+
+	<a name="Test-your-server-side-installation"></a>
+<h2 >Test your server side installation<a href="#Test-your-server-side-installation" class="wiki-anchor">&para;</a></h2>
+
+
+	<p>Enter into your web browser the following address: <a class="external" href="http://{server}/Monitor/jobs">http://{Server}/Monitor/jobs</a>. You should receive a JSON text with an empty data[] collection[]. In case of error, please search the forum first or post a new thread.</p>
+
+
+	<p>You will need to configure your JOOMLA component to point on this service.</p>
+
+
+	<a name="Known-issues"></a>
+<h2 >Known issues<a href="#Known-issues" class="wiki-anchor">&para;</a></h2>
+
+
+	<p>If Tomcat crashes and logs a PermGenSpace problem, change your JAVA_OPTS for Tomcat as : <br />JAVA_OPTS="-Djava.awt.headless=true -Dfile.encoding=UTF-8 -server -Xms512m -Xmx1024m -XX:NewSize=256m -XX:MaxNewSize=256m -XX:PermSize=256m -XX:MaxPermSize=256m -XX:+DisableExplicitGC"</p>
+</div>
+
+
+
+
+
+
+
+
+        
+        <div style="clear:both;"></div>
+    </div>
+</div>
+</div>
+
+<div id="ajax-indicator" style="display:none;"><span>Chargement...</span></div>
+<div id="ajax-modal" style="display:none;"></div>
+
+<div id="footer">
+  <div class="bgl"><div class="bgr">
+    Powered by <a href="http://www.redmine.org/">Redmine</a> &copy; 2006-2014 Jean-Philippe Lang
+  </div></div>
+</div>
+</div>
+</div>
+
+</body>
+
+<!-- Mirrored from forge.easysdi.org/projects/easysdi/wiki/4_monitor_installation by HTTrack Website Copier/3.x [XR&CO'2014], Wed, 29 Jan 2020 11:23:35 GMT -->
+</html>

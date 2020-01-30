@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<!-- Mirrored from forge.easysdi.org/projects/easysdi/wiki/4_BIRT_reports by HTTrack Website Copier/3.x [XR&CO'2014], Wed, 29 Jan 2020 11:24:06 GMT -->
+<!-- Added by HTTrack --><meta http-equiv="content-type" content="text/html;charset=utf-8" /><!-- /Added by HTTrack -->
+<head>
+<meta charset="utf-8" />
+<title>4 BIRT reports - easySDI - easySDI Forge</title>
+<meta name="description" content="Redmine" />
+<meta name="keywords" content="issue,bug,tracker" />
+<meta content="authenticity_token" name="csrf-param" />
+<meta content="KSbySdagXxOr/RIWnDaa7ws08VWjS/k1zNEJmufwces=" name="csrf-token" />
+<link rel='shortcut icon' href='https://forge.easysdi.org/favicon.ico?1413918776' />
+<link href="../../../stylesheets/jquery/jquery-ui-1.9.28dfc.css?1413918776" media="all" rel="stylesheet" type="text/css" />
+<link href="../../../themes/easysdi/stylesheets/applicationa60a.css?1406896293" media="all" rel="stylesheet" type="text/css" />
+
+<script src="../../../javascripts/jquery-1.8.3-ui-1.9.2-ujs-2.0.38dfc.js?1413918776" type="text/javascript"></script>
+<script src="../../../javascripts/application8dfc.js?1413918776" type="text/javascript"></script>
+<script type="text/javascript">
+//<![CDATA[
+$(window).load(function(){ warnLeavingUnsaved('Cette page contient du texte non sauvegardé qui sera perdu si vous quittez la page.'); });
+//]]>
+</script>
+
+
+<!-- page specific tags -->
+</head>
+<body class="theme-Easysdi project-easysdi controller-wiki action-show">
+<div id="wrapper">
+<div id="wrapper2">
+<div id="wrapper3">
+<div id="top-menu">
+    <div id="account">
+        <ul><li><a href="https://forge.easysdi.org/login" class="login">Connexion</a></li></ul>    </div>
+    
+    <ul><li><a href="https://forge.easysdi.org/" class="home">Accueil</a></li>
+<li><a href="https://forge.easysdi.org/projects" class="projects">Projets</a></li>
+<li><a href="http://www.redmine.org/guide" class="help">Aide</a></li></ul></div>
+
+<div id="header">
+    <div id="quick-search">
+        <form accept-charset="UTF-8" action="https://forge.easysdi.org/projects/easysdi/search" method="get"><div style="margin:0;padding:0;display:inline"><input name="utf8" type="hidden" value="&#x2713;" /></div>
+        <input name="wiki_pages" type="hidden" value="1" />
+        <label for='q'>
+          <a href="../search.html" accesskey="4">Recherche</a>:
+        </label>
+        <input accesskey="f" class="small" id="q" name="q" size="20" type="text" />
+</form>        
+    </div>
+
+    <h1>easySDI</h1>
+
+    <div id="main-menu">
+        <ul><li><a href="../../easysdi.html" class="overview">Aperçu</a></li>
+<li><a href="https://forge.easysdi.org/projects/easysdi/activity" class="activity">Activité</a></li>
+<li><a href="../roadmap.html" class="roadmap">Roadmap</a></li>
+<li><a href="https://forge.easysdi.org/projects/easysdi/issues" class="issues">Demandes</a></li>
+<li><a href="../news.html" class="news">Annonces</a></li>
+<li><a href="Documentation.html" class="wiki selected">Wiki</a></li>
+<li><a href="../boards.html" class="boards">Forums</a></li>
+<li><a href="../files.html" class="files">Fichiers</a></li>
+<li><a href="https://forge.easysdi.org/projects/easysdi/repository" class="repository">Dépôt</a></li></ul>
+    </div>
+</div>
+
+<div id="main" class="">
+    <div id="sidebar">
+          
+<h3>Wiki</h3>
+<ul>
+  <li><a href="Documentation.html">Page de démarrage</a></li>
+  <li><a href="index.html">Index par titre</a></li>
+  <li><a href="date_index.html">Index par date</a></li>
+</ul>
+
+
+        
+    </div>
+
+    <div id="content">
+        
+        <div class="contextual">
+  
+  
+  
+  
+  
+  
+
+</div>
+
+<p class="breadcrumb"><a href="Documentation.html">Documentation</a> » <a href="4.html">4</a> » <a href="4_dashboard_configuration.html">4 dashboard configuration</a> » </p>
+
+
+<div class="wiki wiki-page">
+  <a name="BIRT-reports"></a>
+<h1 >BIRT reports<a href="#BIRT-reports" class="wiki-anchor">&para;</a></h1>
+
+
+	<a name="BIRT-reports-are-not-supported-anymore-easySDI-440-this-article-is-kept-for-archive-You-can-customize-PDF-reports-in-Dashboard-backend-options-now"></a>
+<h2 ><span style="color:red;">BIRT reports are not supported anymore (easySDI >= 4.4.0), this article is kept for archive. You can customize PDF reports in Dashboard backend options now.</span><a href="#BIRT-reports-are-not-supported-anymore-easySDI-440-this-article-is-kept-for-archive-You-can-customize-PDF-reports-in-Dashboard-backend-options-now" class="wiki-anchor">&para;</a></h2>
+
+
+<hr />
+
+
+	<ul>
+	<li>To use BIRT reports in Dasboard components you need to deploy a BIRT Viewer Webapp:
+	<ul>
+	<li>Download : <a href="http://download.eclipse.org/birt/downloads/" class="external">here [runtime]</a> (tested version : 4.3.1)</li>
+		<li>Extract the .war file from the .zip archive</li>
+		<li>Deployment procedure: <a href="https://www.eclipse.org/birt/phoenix/deploy/viewerSetup.php" class="external">here</a></li>
+	</ul></li>
+	</ul>
+
+
+	<ul>
+	<li>Once BIRT Viewer is deployed, you can add EasySDI birt .rptdesign file
+	<ul>
+	<li>Download <a href="https://forge.easysdi.org/attachments/629/json_2columns.rptdesign" class="external">json_2columns.rptdesign</a>
+	<ul>
+	<li>This file is a basic report created to use Json from EasySDI dashboard</li>
+		<li>You can customize it with <a href="http://download.eclipse.org/birt/downloads/" class="external">BIRT Report Designer</a></li>
+	</ul>
+	</li>
+		<li>Copy to &lt;Apache_Tomcat_Root&gt;\webapps\birt\json_2columns.rptdesign</li>
+	</ul></li>
+	</ul>
+
+
+	<ul>
+	<li>You can now configure <a href="DASHBOARD315f.html?parent=4_BIRT_reports" class="wiki-page new">DASHBOARD</a> to use reporting</li>
+	</ul>
+
+
+<hr />
+</div>
+
+
+<div class="attachments">
+<p><a href="https://forge.easysdi.org/attachments/download/629/json_2columns.rptdesign" class="icon icon-attachment">json_2columns.rptdesign</a>   - BIRT rptdesign for easysdi dashboard - json source - 2columns
+  <span class="size">(9,407 ko)</span>
+    <span class="author">Blatti Yves, 21/03/2014 16:25</span>
+  </p>
+</div>
+
+
+
+
+
+
+        
+        <div style="clear:both;"></div>
+    </div>
+</div>
+</div>
+
+<div id="ajax-indicator" style="display:none;"><span>Chargement...</span></div>
+<div id="ajax-modal" style="display:none;"></div>
+
+<div id="footer">
+  <div class="bgl"><div class="bgr">
+    Powered by <a href="http://www.redmine.org/">Redmine</a> &copy; 2006-2014 Jean-Philippe Lang
+  </div></div>
+</div>
+</div>
+</div>
+
+</body>
+
+<!-- Mirrored from forge.easysdi.org/projects/easysdi/wiki/4_BIRT_reports by HTTrack Website Copier/3.x [XR&CO'2014], Wed, 29 Jan 2020 11:24:06 GMT -->
+</html>

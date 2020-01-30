@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<!-- Mirrored from forge.easysdi.org/projects/easysdi/wiki/Component_configuration by HTTrack Website Copier/3.x [XR&CO'2014], Wed, 29 Jan 2020 11:24:07 GMT -->
+<!-- Added by HTTrack --><meta http-equiv="content-type" content="text/html;charset=utf-8" /><!-- /Added by HTTrack -->
+<head>
+<meta charset="utf-8" />
+<title>Component configuration - easySDI - easySDI Forge</title>
+<meta name="description" content="Redmine" />
+<meta name="keywords" content="issue,bug,tracker" />
+<meta content="authenticity_token" name="csrf-param" />
+<meta content="KSbySdagXxOr/RIWnDaa7ws08VWjS/k1zNEJmufwces=" name="csrf-token" />
+<link rel='shortcut icon' href='https://forge.easysdi.org/favicon.ico?1413918776' />
+<link href="../../../stylesheets/jquery/jquery-ui-1.9.28dfc.css?1413918776" media="all" rel="stylesheet" type="text/css" />
+<link href="../../../themes/easysdi/stylesheets/applicationa60a.css?1406896293" media="all" rel="stylesheet" type="text/css" />
+
+<script src="../../../javascripts/jquery-1.8.3-ui-1.9.2-ujs-2.0.38dfc.js?1413918776" type="text/javascript"></script>
+<script src="../../../javascripts/application8dfc.js?1413918776" type="text/javascript"></script>
+<script type="text/javascript">
+//<![CDATA[
+$(window).load(function(){ warnLeavingUnsaved('Cette page contient du texte non sauvegardé qui sera perdu si vous quittez la page.'); });
+//]]>
+</script>
+
+
+<!-- page specific tags -->
+</head>
+<body class="theme-Easysdi project-easysdi controller-wiki action-show">
+<div id="wrapper">
+<div id="wrapper2">
+<div id="wrapper3">
+<div id="top-menu">
+    <div id="account">
+        <ul><li><a href="https://forge.easysdi.org/login" class="login">Connexion</a></li></ul>    </div>
+    
+    <ul><li><a href="https://forge.easysdi.org/" class="home">Accueil</a></li>
+<li><a href="https://forge.easysdi.org/projects" class="projects">Projets</a></li>
+<li><a href="http://www.redmine.org/guide" class="help">Aide</a></li></ul></div>
+
+<div id="header">
+    <div id="quick-search">
+        <form accept-charset="UTF-8" action="https://forge.easysdi.org/projects/easysdi/search" method="get"><div style="margin:0;padding:0;display:inline"><input name="utf8" type="hidden" value="&#x2713;" /></div>
+        <input name="wiki_pages" type="hidden" value="1" />
+        <label for='q'>
+          <a href="../search.html" accesskey="4">Recherche</a>:
+        </label>
+        <input accesskey="f" class="small" id="q" name="q" size="20" type="text" />
+</form>        
+    </div>
+
+    <h1>easySDI</h1>
+
+    <div id="main-menu">
+        <ul><li><a href="../../easysdi.html" class="overview">Aperçu</a></li>
+<li><a href="https://forge.easysdi.org/projects/easysdi/activity" class="activity">Activité</a></li>
+<li><a href="../roadmap.html" class="roadmap">Roadmap</a></li>
+<li><a href="https://forge.easysdi.org/projects/easysdi/issues" class="issues">Demandes</a></li>
+<li><a href="../news.html" class="news">Annonces</a></li>
+<li><a href="Documentation.html" class="wiki selected">Wiki</a></li>
+<li><a href="../boards.html" class="boards">Forums</a></li>
+<li><a href="../files.html" class="files">Fichiers</a></li>
+<li><a href="https://forge.easysdi.org/projects/easysdi/repository" class="repository">Dépôt</a></li></ul>
+    </div>
+</div>
+
+<div id="main" class="">
+    <div id="sidebar">
+          
+<h3>Wiki</h3>
+<ul>
+  <li><a href="Documentation.html">Page de démarrage</a></li>
+  <li><a href="index.html">Index par titre</a></li>
+  <li><a href="date_index.html">Index par date</a></li>
+</ul>
+
+
+        
+    </div>
+
+    <div id="content">
+        
+        <div class="contextual">
+  
+  
+  
+  
+  
+  
+
+</div>
+
+<p class="breadcrumb"><a href="Documentation.html">Documentation</a> » <a href="MAP.html">MAP</a> » </p>
+
+
+<div class="wiki wiki-page">
+  <a name="Component-administration"></a>
+<h1 >Component administration<a href="#Component-administration" class="wiki-anchor">&para;</a></h1>
+
+
+	<ul class="toc right"><li><a href="#Component-administration">Component administration</a><ul><li><a href="#Component-options">Component options</a><ul><li><a href="#Proxyhost">Proxyhost</a></li><li><a href="#Url-of-the-print-service">Url of the print service</a></li><li><a href="#Url-of-the-method-print">Url of the method print</a></li><li><a href="#Url-of-the-method-create">Url of the method create</a></li><li><a href="#Joomla-inherited-properties">Joomla inherited properties</a></li></ul>
+</li><li><a href="#Layer-groups">Layer groups</a><ul><li><a href="#Properties-">Properties :</a></li><li><a href="#Joomla-inherited-properties-2">Joomla inherited properties</a></li></ul>
+</li><li><a href="#Layer">Layer</a><ul><li><a href="#Properties--2">Properties :</a></li><li><a href="#Joomla-inherited-properties-3">Joomla inherited properties</a></li></ul>
+</li><li><a href="#Context">Context</a><ul><li><a href="#Properties--3">Properties :</a></li><li><a href="#Joomla-inherited-properties-4">Joomla inherited properties</a></li></ul>
+</li><li><a href="#Joomla-inherited-properties-description">Joomla inherited properties description</a><ul><li><a href="#Access-level">Access level</a></li><li><a href="#Permissions">Permissions</a></li><li><a href="#Status">Status</a></li></ul></li></ul></li></ul>
+
+
+	<a name="Component-options"></a>
+<h2 >Component options<a href="#Component-options" class="wiki-anchor">&para;</a></h2>
+
+
+<hr />
+
+
+<blockquote>
+
+	<a name="Proxyhost"></a>
+<h3 >Proxyhost<a href="#Proxyhost" class="wiki-anchor">&para;</a></h3>
+
+
+	<p>Path to the proxy host script, eg : "/cgi-bin/proxy.cgi?url=".<br />If left empty, no proxy host script will be used.</p>
+
+
+	<a name="Url-of-the-print-service"></a>
+<h3 >Url of the print service<a href="#Url-of-the-print-service" class="wiki-anchor">&para;</a></h3>
+
+
+	<p>Url of the mapfish-print service, eg : <a class="external" href="http://localhost/print-servlet/pdf/">http://localhost/print-servlet/pdf/</a><br />If this URL is not defined, the Print tool will be automatically disabled.</p>
+
+
+	<a name="Url-of-the-method-print"></a>
+<h3 >Url of the method print<a href="#Url-of-the-method-print" class="wiki-anchor">&para;</a></h3>
+
+
+	<p>Url of the print method.<br />If not set, it will be deducted from the print service URL like this :<br />[print service url]print.pdf</p>
+
+
+	<a name="Url-of-the-method-create"></a>
+<h3 >Url of the method create<a href="#Url-of-the-method-create" class="wiki-anchor">&para;</a></h3>
+
+
+	<p>Url of the create method.<br />If not set, it will be deducted from the print service URL like this :<br />[print service url]create.json</p>
+
+
+	<a name="Joomla-inherited-properties"></a>
+<h3 ><a href="#Joomla-inherited-properties-description" class="wiki-page">Joomla inherited properties</a><a href="#Joomla-inherited-properties" class="wiki-anchor">&para;</a></h3>
+
+
+	<ul>
+	<li>Permissions</li>
+	</ul>
+
+
+</blockquote>
+
+	<a name="Layer-groups"></a>
+<h2 >Layer groups<a href="#Layer-groups" class="wiki-anchor">&para;</a></h2>
+
+
+<hr />
+
+
+<blockquote>
+
+	<p>Layer groups are used to gather layers by theme/subject in the map viewer.</p>
+
+
+	<a name="Properties-"></a>
+<h3 >Properties :<a href="#Properties-" class="wiki-anchor">&para;</a></h3>
+
+
+	<ul>
+	<li><strong>Name</strong> : visible denomination of the group in the layers tree </li>
+		<li><strong>Alias</strong> : internal denomination of the group in the map viewer.<br />The alias 'background' is a reserved word used by the viewer to identify the background layer group (typically, a background layer group contains exclusive base layers).<br />As background group is defined by context and is not an intrinsic property of a group, the used of this alias is protected.</li>
+		<li><strong>is default open</strong> : initial opening status of the group</li>
+	</ul>
+
+
+	<a name="Joomla-inherited-properties-2"></a>
+<h3 ><a href="#Joomla-inherited-properties-description" class="wiki-page">Joomla inherited properties</a><a href="#Joomla-inherited-properties-2" class="wiki-anchor">&para;</a></h3>
+
+
+	<ul>
+	<li>Access level</li>
+		<li>Status</li>
+		<li>Permissions</li>
+	</ul>
+
+
+</blockquote>
+
+	<a name="Layer"></a>
+<h2 >Layer<a href="#Layer" class="wiki-anchor">&para;</a></h2>
+
+
+<hr />
+
+
+<blockquote>
+
+	<a name="Properties--2"></a>
+<h3 >Properties :<a href="#Properties--2" class="wiki-anchor">&para;</a></h3>
+
+
+	<ul>
+	<li><strong>Name</strong> : initial layer name in the layer tree, overwrite with the value from the capabilities of the service</li>
+		<li><strong>Alias</strong> : internal denomination</li>
+		<li><strong>Overlay Groups</strong> : group to which the layer belongs to</li>
+		<li><strong>Service</strong> : physical or virtual service from which the layer is issued</li>
+		<li><strong>Authentication</strong> : optional user/password fields in case of the selected service requires authentication</li>
+		<li><strong>Layer</strong> : layer name as  defined in the service. Button at the right of this combobox executes a GetCapabilities on the selected service and populates with layer names this element</li>
+		<li><strong>Tiled</strong> : layer tiled state</li>
+		<li><strong>Default visible</strong> : initial layer visibility</li>
+		<li><strong>Opacity</strong> : initial layer opacity</li>
+		<li><strong>Metadata link</strong> : url to a web page. If defined, the layer tree node will be rendered as a link.</li>
+	</ul>
+
+
+	<ul>
+	<li><strong>To add as an OpenLayers layer</strong><br />Adding a layer to the viewer is done by using high-level libraries options (OpenGeo SDK and GeoExt).<br />However, this option allow to define a layer directly with the low-level librarie OpenLayers. <br />This can be usefull when :<br />- some specific parameters are not handle by the high-level libraries<br />- the layer to add is a WMTS which does not have a high-level libraries handler</li>
+	</ul>
+
+
+<blockquote>
+
+The following properties are used to build the OpenLayers layer, in combination with the previous generic properties :
+	<ul>
+	<li><strong>WMTS</strong></li>
+	</ul>
+
+
+<blockquote>
+
+	<ul>
+	<li>Style : One of the advertised layer styles.  Must be provided.</li>
+		<li>Matrix Set : One of the advertised matrix set identifiers.  Must be provided.</li>
+		<li>Options : All the key/value pairs (comma separated) to add in the 'config' object to send to the layer constructor</li>
+	</ul>
+
+
+<blockquote>
+
+<pre>new OpenLayers.Layer.WMTS (config)</pre><br />eg : <pre>format:"image/png",
+&gt; dimensions:[],
+&gt; requestEncoding: "KVP",
+&gt; matrixIds:[
+&gt; {identifier:"0",scaleDenominator:559082264.02,matrixWidth:1,matrixHeight:1,tileWidth:256,tileHeight:256,topLeftCorner:{lon:-20037508.34,lat:20037508.34 }},
+&gt; {identifier:"1",scaleDenominator:279541132.01,matrixWidth:2,matrixHeight:2,tileWidth:256,tileHeight:256,topLeftCorner:{lon:-20037508.34,lat:20037508.34 }},
+&gt; {identifier:"2",scaleDenominator:139770566.00,matrixWidth:4,matrixHeight:4,tileWidth:256,tileHeight:256,topLeftCorner:{lon:-20037508.34,lat:20037508.34 }},
+&gt; {identifier:"3",scaleDenominator:698852830.03,matrixWidth:8,matrixHeight:8,tileWidth:256,tileHeight:256,topLeftCorner:{lon:-20037508.34,lat:20037508.34 }}
+&gt; ]</pre>
+
+</blockquote>
+
+	<p><strong>NB</strong> : To allow a WMTS layer with a KVP request Encoding to be print with MapFish Print, the matrixIds param must be provided with all the properties present in the previous example.</p>
+
+
+</blockquote>
+
+	<ul>
+	<li><strong>WMS/WMS-C</strong></li>
+	</ul>
+
+
+<blockquote>
+
+	<ul>
+	<li>Style : One of the advertised layer styles.  Must be provided.</li>
+		<li>Options : All the key/value pairs (comma separated) to add in the 'options' object to send to the layer constructor</li>
+	</ul>
+
+
+<blockquote>
+
+<pre>new OpenLayers.Layer.WMS (name, url, params, options)</pre><br />eg : <pre>resolutions: [1056.633663,528.3168317,264.1584158,132.0792079,66.03960396,26.41584158, 13.229166668, 6.614583334, 2.645833334],
+&gt; attribution:'&lt;a href="http://www.provider.org/" target="_blank"&gt;&lt;img src="http://provder.org/logo.gif"&gt;&lt;/a&gt;
+&gt; &lt;a href="http://www.provider.org/terms.pdf" alt="TOS" title="TOS" target="_blank"&gt;Terms of Service&lt;/a&gt;</pre>
+
+</blockquote></blockquote></blockquote>
+
+	<a name="Joomla-inherited-properties-3"></a>
+<h3 ><a href="#Joomla-inherited-properties-description" class="wiki-page">Joomla inherited properties</a><a href="#Joomla-inherited-properties-3" class="wiki-anchor">&para;</a></h3>
+
+
+	<ul>
+	<li>Access level</li>
+		<li>Status</li>
+		<li>Permissions</li>
+	</ul>
+
+
+</blockquote>
+
+	<a name="Context"></a>
+<h2 >Context<a href="#Context" class="wiki-anchor">&para;</a></h2>
+
+
+<hr />
+
+
+<blockquote>
+
+	<a name="Properties--3"></a>
+<h3 >Properties :<a href="#Properties--3" class="wiki-anchor">&para;</a></h3>
+
+
+	<ul>
+	<li><strong>Name</strong> : page title</li>
+		<li><strong>Alias</strong> : internal identifier</li>
+		<li><strong>Url</strong> : URL to view the context (with the default Joomla! template. To go further on integrated context in Joomla!, see <a href="Defining_Context_Linksa56b.html?parent=Component_configuration" class="wiki-page new">Defining Context Links</a>)</li>
+		<li><strong>Background group</strong> : group to use as background group. This means that layers of this group will be used as base layers in the map.</li>
+		<li><strong>Overlay Groups</strong> : groups to use as overlay group.</li>
+		<li><strong>Default adding group</strong> : the layer adding with the "Add layer" tool will be here. If not set, the first overlay group will be used for that purpose.</li>
+		<li><strong>Service</strong> : available services in this context. This list must contain all the services delivering the layers belonging to the selected groups (background and overlay). <br />This list can contain additional services available for adding layer with the "Add layer" tool.</li>
+		<li><strong>Default service type</strong> : when using a Proxyhost (see <a href="System_environment.html" class="wiki-page">System_environment</a>), you can dynamically add services in the viewer. The type of those services must be set here. Only one type by context.</li>
+		<li><strong>Srs</strong> : System reference system of the map, eg : EPSG:900913</li>
+		<li><strong>Unit</strong> : Unit of the map.</li>
+		<li><strong>Center coordinates</strong> : Center coordinates, in the previous srs, of the map, eg : -900, 5350000</li>
+		<li><strong>Max resolution</strong> : max resolution of the map, eg : 156543</li>
+		<li><strong>Max extent</strong> : max extent, in the previous srs, of the map, eg : -1100000,4600000,989115,6216470</li>
+		<li><strong>Root node text</strong> : optional text to overwrite the layer tree root node text. Default value is empty.</li>
+		<li><strong>Map title</strong> : Title of the document to print</li>
+		<li><strong>Abstract</strong> : Abstract of the document to print</li>
+		<li><strong>Tools</strong> : list of the tools available in the context. No dependencies between each other.</li>
+	</ul>
+
+
+	<a name="Joomla-inherited-properties-4"></a>
+<h3 ><a href="#Joomla-inherited-properties-description" class="wiki-page">Joomla inherited properties</a><a href="#Joomla-inherited-properties-4" class="wiki-anchor">&para;</a></h3>
+
+
+	<ul>
+	<li>Access level</li>
+		<li>Status</li>
+		<li>Permissions</li>
+	</ul>
+
+
+</blockquote>
+
+	<a name="Joomla-inherited-properties-description"></a>
+<h2 >Joomla inherited properties description<a href="#Joomla-inherited-properties-description" class="wiki-anchor">&para;</a></h2>
+
+
+<hr />
+
+
+<blockquote>
+
+	<p>Each item defined in the EasySDI Map component inherits of these 3 standard Joomla! properties :</p>
+
+
+	<a name="Access-level"></a>
+<h3 >Access level<a href="#Access-level" class="wiki-anchor">&para;</a></h3>
+
+
+<blockquote>
+
+	<p>From : <a class="external" href="http://docs.joomla.org/ACL_Tutorial_for_Joomla_1.6">http://docs.joomla.org/ACL_Tutorial_for_Joomla_1.6</a></p>
+
+
+	<p><strong>Controlling What Users Can See</strong></p>
+
+
+	<p>The setup for controlling what users can see is done as follows:</p>
+
+
+	<ol>
+	<li>Create the different User Groups required for the site. Each Group can be thought of as a role that a user will have for the site. Keep in mind that one User can be a member of one or more Groups. If desired, groups can have parent groups. In this case, they automatically inherit the Access Levels of the parent group.</li>
+		<li>Create the set of Access Levels required for the site. This could be a small number or a large number depending on the number of different groups and how many categories of items there are. Assign each Access Level to one or more of the User Groups created in step 1.</li>
+		<li>Assign each item to be viewed to one Access Level. Items include content items (articles, contacts, and so on), menu items, and modules.</li>
+	</ol>
+
+
+	<p>Any time a user is about to view an item on a Joomla page, the the program checks whether the user has access to the item, as follows:</p>
+
+
+	<ol>
+	<li>Creates a list of all the Access Levels that the User has access to, based on all Groups that the User belongs to. Also, if a group has a parent group, access levels for the parent group are also included in the list.</li>
+		<li>Checks whether the Access Level for the item (article, module, menu item, and so on) is on that list. If yes, then the item is displayed to the user. If no, then the item is not displayed.</li>
+		<li>Note that Access Levels are set separately for each Group and are not inherited from a group's parent group.</li>
+	</ol>
+
+
+	<p><em><strong>Access level checkin for map items is detailled in <a href="Loading_a_context.html" class="wiki-page">Loading a context</a></strong></em></p>
+
+
+</blockquote>
+
+	<a name="Permissions"></a>
+<h3 >Permissions<a href="#Permissions" class="wiki-anchor">&para;</a></h3>
+
+
+<blockquote>
+
+	<p>From : <a class="external" href="http://docs.joomla.org/ACL_Tutorial_for_Joomla_1.6">http://docs.joomla.org/ACL_Tutorial_for_Joomla_1.6</a></p>
+
+
+	<p><strong>Controlling What Users Can Do</strong></p>
+
+
+	<p>The system for setting up what users can do -- what actions they can take on a given item -- is set up with the Permissions tab of Global Configuration and the Permissions tab of the Options screen of each component. Permissions can also be set up at the Category level for core components and at the Article level for articles.</p>
+
+
+	<p>Note that this set up is independent of the setup for viewing.</p>
+
+
+	<p>When a user wants to initiate a specific action against a component item (for example, edit an article), the system checks the permission for this combination of user, item, and action. If it is allowed, then the user can proceed. Otherwise, the action is not allowed.</p>
+
+
+</blockquote>
+
+	<a name="Status"></a>
+<h3 >Status<a href="#Status" class="wiki-anchor">&para;</a></h3>
+
+
+<blockquote>
+
+	<p>An item can have one of the following status :<br />- published<br />- unpublished<br />- archived<br />- trashed</p>
+
+
+	<p>Only published items can be accessible on the site by users.<br />Other status are handle by administrators and allow them to manage life cyle of the items.</p>
+
+
+	<p>The usual life cycle of item in Joomla! is:</p>
+
+
+	<ol>
+	<li>unpublished : Item is editing/reviewing by an administrator and is not visible in the site.</li>
+		<li>published : Item is made available for the site. Users could see it according to their access level.</li>
+		<li>archived : Item are no more visible. </li>
+		<li>trashed : Item is place in the trash. It still exists and can be retrieved</li>
+	</ol>
+
+
+</blockquote></blockquote>
+</div>
+
+
+
+
+
+
+
+
+        
+        <div style="clear:both;"></div>
+    </div>
+</div>
+</div>
+
+<div id="ajax-indicator" style="display:none;"><span>Chargement...</span></div>
+<div id="ajax-modal" style="display:none;"></div>
+
+<div id="footer">
+  <div class="bgl"><div class="bgr">
+    Powered by <a href="http://www.redmine.org/">Redmine</a> &copy; 2006-2014 Jean-Philippe Lang
+  </div></div>
+</div>
+</div>
+</div>
+
+</body>
+
+<!-- Mirrored from forge.easysdi.org/projects/easysdi/wiki/Component_configuration by HTTrack Website Copier/3.x [XR&CO'2014], Wed, 29 Jan 2020 11:24:07 GMT -->
+</html>

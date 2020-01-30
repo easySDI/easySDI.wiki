@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<!-- Mirrored from forge.easysdi.org/projects/easysdi/wiki/4_monitor_api_description by HTTrack Website Copier/3.x [XR&CO'2014], Wed, 29 Jan 2020 11:23:35 GMT -->
+<!-- Added by HTTrack --><meta http-equiv="content-type" content="text/html;charset=utf-8" /><!-- /Added by HTTrack -->
+<head>
+<meta charset="utf-8" />
+<title>4 monitor api description - easySDI - easySDI Forge</title>
+<meta name="description" content="Redmine" />
+<meta name="keywords" content="issue,bug,tracker" />
+<meta content="authenticity_token" name="csrf-param" />
+<meta content="KSbySdagXxOr/RIWnDaa7ws08VWjS/k1zNEJmufwces=" name="csrf-token" />
+<link rel='shortcut icon' href='https://forge.easysdi.org/favicon.ico?1413918776' />
+<link href="../../../stylesheets/jquery/jquery-ui-1.9.28dfc.css?1413918776" media="all" rel="stylesheet" type="text/css" />
+<link href="../../../themes/easysdi/stylesheets/applicationa60a.css?1406896293" media="all" rel="stylesheet" type="text/css" />
+
+<script src="../../../javascripts/jquery-1.8.3-ui-1.9.2-ujs-2.0.38dfc.js?1413918776" type="text/javascript"></script>
+<script src="../../../javascripts/application8dfc.js?1413918776" type="text/javascript"></script>
+<script type="text/javascript">
+//<![CDATA[
+$(window).load(function(){ warnLeavingUnsaved('Cette page contient du texte non sauvegardé qui sera perdu si vous quittez la page.'); });
+//]]>
+</script>
+
+
+<!-- page specific tags -->
+</head>
+<body class="theme-Easysdi project-easysdi controller-wiki action-show">
+<div id="wrapper">
+<div id="wrapper2">
+<div id="wrapper3">
+<div id="top-menu">
+    <div id="account">
+        <ul><li><a href="https://forge.easysdi.org/login" class="login">Connexion</a></li></ul>    </div>
+    
+    <ul><li><a href="https://forge.easysdi.org/" class="home">Accueil</a></li>
+<li><a href="https://forge.easysdi.org/projects" class="projects">Projets</a></li>
+<li><a href="http://www.redmine.org/guide" class="help">Aide</a></li></ul></div>
+
+<div id="header">
+    <div id="quick-search">
+        <form accept-charset="UTF-8" action="https://forge.easysdi.org/projects/easysdi/search" method="get"><div style="margin:0;padding:0;display:inline"><input name="utf8" type="hidden" value="&#x2713;" /></div>
+        <input name="wiki_pages" type="hidden" value="1" />
+        <label for='q'>
+          <a href="../search.html" accesskey="4">Recherche</a>:
+        </label>
+        <input accesskey="f" class="small" id="q" name="q" size="20" type="text" />
+</form>        
+    </div>
+
+    <h1>easySDI</h1>
+
+    <div id="main-menu">
+        <ul><li><a href="../../easysdi.html" class="overview">Aperçu</a></li>
+<li><a href="https://forge.easysdi.org/projects/easysdi/activity" class="activity">Activité</a></li>
+<li><a href="../roadmap.html" class="roadmap">Roadmap</a></li>
+<li><a href="https://forge.easysdi.org/projects/easysdi/issues" class="issues">Demandes</a></li>
+<li><a href="../news.html" class="news">Annonces</a></li>
+<li><a href="Documentation.html" class="wiki selected">Wiki</a></li>
+<li><a href="../boards.html" class="boards">Forums</a></li>
+<li><a href="../files.html" class="files">Fichiers</a></li>
+<li><a href="https://forge.easysdi.org/projects/easysdi/repository" class="repository">Dépôt</a></li></ul>
+    </div>
+</div>
+
+<div id="main" class="">
+    <div id="sidebar">
+          
+<h3>Wiki</h3>
+<ul>
+  <li><a href="Documentation.html">Page de démarrage</a></li>
+  <li><a href="index.html">Index par titre</a></li>
+  <li><a href="date_index.html">Index par date</a></li>
+</ul>
+
+
+        
+    </div>
+
+    <div id="content">
+        
+        <div class="contextual">
+  
+  
+  
+  
+  
+  
+
+</div>
+
+<p class="breadcrumb"><a href="Documentation.html">Documentation</a> » <a href="4.html">4</a> » </p>
+
+
+<div class="wiki wiki-page">
+  <a name="Restfull-API-description"></a>
+<h1 >Restfull API description<a href="#Restfull-API-description" class="wiki-anchor">&para;</a></h1>
+
+
+	<ul class="toc right"><li><a href="#Restfull-API-description">Restfull API description</a></li><li><a href="#Conventions">Conventions</a><ul><li><a href="#Administrator-functionnalities">Administrator functionnalities</a></li><li><a href="#DELETE-and-PUT-methods">DELETE and PUT methods</a></li><li><a href="#Some-conventions">Some conventions</a></li></ul>
+</li><li><a href="#Setting-jobs">Setting jobs</a><ul><li><a href="#Default-parameters">Default parameters</a><ul><li><a href="#Admin-Interrogation">[Admin] Interrogation</a></li><li><a href="#Admin-Setting">[Admin] Setting</a></li></ul>
+</li><li><a href="#Existing-jobs">Existing jobs</a><ul><li><a href="#Admin-List-of-all-jobs">[Admin] List of all jobs</a></li><li><a href="#Public-jobs-list">Public jobs list</a></li></ul>
+</li><li><a href="#Admin-Create-a-job">[Admin] Create a job</a></li><li><a href="#Visualize-a-job">Visualize a job</a></li><li><a href="#Execute-a-job">Execute a job</a></li><li><a href="#Admin-Modify-a-job">[Admin] Modify a job</a></li><li><a href="#Admin-Delete-a-job">[Admin] Delete a job</a></li></ul>
+</li><li><a href="#Alerts-and-actions">Alerts and actions</a><ul><li><ul><li><a href="#List-of-alerts">List of alerts</a></li><li><a href="#Feed-RSS">Feed RSS</a></li></ul>
+</li><li><a href="#Actions">Actions</a><ul><li><a href="#Admin-Action-definition">[Admin] Action definition</a></li><li><a href="#Admin-List-of-job-actions">[Admin] List of job actions</a></li><li><a href="#Admin-Visualize-an-action">[Admin] Visualize an action</a></li><li><a href="#Admin-Change-an-action">[Admin] Change an action</a></li><li><a href="#Admin-Delete-an-action">[Admin] Delete an action</a></li></ul>
+</li></ul>
+</li><li><a href="#Automatic-tasks">Automatic tasks</a></li><li><a href="#Message-languages">Message languages</a></li></ul>
+
+
+	<a name="Conventions"></a>
+<h1 >Conventions<a href="#Conventions" class="wiki-anchor">&para;</a></h1>
+
+
+	<a name="Administrator-functionnalities"></a>
+<h2 >Administrator functionnalities<a href="#Administrator-functionnalities" class="wiki-anchor">&para;</a></h2>
+
+
+	<p>Some functionnalities are restricted to users with adminiatror rights. alogin/password is therefore required to access them. Such functionnalities are decribed in this documentation with the mention <strong>[Admin]</strong>.</p>
+
+
+	<a name="DELETE-and-PUT-methods"></a>
+<h2 >DELETE and PUT methods<a href="#DELETE-and-PUT-methods" class="wiki-anchor">&para;</a></h2>
+
+
+	<p>Note that if you want to use the REST interface with a web navigator (IE, Firefox,...), it is not possible to execute DELETE or PUT methods for somes operations. In that case, it is recommended to use a POST request with the parameter _method containing the name of the real HTTP method to use.</p>
+
+
+	<a name="Some-conventions"></a>
+<h2 >Some conventions<a href="#Some-conventions" class="wiki-anchor">&para;</a></h2>
+
+
+	<p>In this document, texts between {} signs are to be replaced with the appropiate value</p>
+
+
+	<p><em>Text            to be replaced by</em></p>
+
+
+	<p>{id_action}       Id for alert action</p>
+
+
+	<p>{id_job}       id for a job</p>
+
+
+	<p>{id_query}       id for a query</p>
+
+
+	<p>{name_job}       name of the job</p>
+
+
+	<p>{name_query}       name of the query</p>
+
+
+	<p>{URL_Job}       URL of a given job. Correspond to {URL_Monitor}/jobs/{id_job} or {URL_Monitor}/jobs/{name_job}</p>
+
+
+	<p>{URL_Job_or_Query} job or query URL depending of what is be be proceeded. Correspond to {URL_Job} or {URL_Query}</p>
+
+
+	<p>{URL_Monitor}       application URL. Example : <a class="external" href="http://myserver:8080/Monitor">http://myserver:8080/Monitor</a></p>
+
+
+	<p>{URL_Query}       given query URL. Correspond to {URL_Job}/queries/{id_query} or {URL_Job}/queries/{name_query}</p>
+
+
+	<a name="Setting-jobs"></a>
+<h1 >Setting jobs<a href="#Setting-jobs" class="wiki-anchor">&para;</a></h1>
+
+
+	<p>A job is defined for un given webservice and contains common information for all queries (see chapter "Query") and parameters for automatic execution, public access, errors management,etc.</p>
+
+
+	<a name="Default-parameters"></a>
+<h2 >Default parameters<a href="#Default-parameters" class="wiki-anchor">&para;</a></h2>
+
+
+	<p>Some job parameters have default values which are sistematically used when a new job is created. Default values are :</p>
+
+
+	<ul>
+	<li><strong>Parameter</strong> | Description -> Default value</li>
+	</ul>
+
+
+	<ul>
+	<li><strong>allowsRealTime</strong> |Can the job be executed on demand (real-time) ?-> true</li>
+		<li><strong>bizErrors</strong> | Should the job detect business errors (means OGC errors) ?-> true</li>
+		<li><strong>httpErrors</strong> | Should the job detect HTTP errors (error 404,...) ?-> true</li>
+		<li><strong>isAutomatic</strong> | Is the job running automatically ?-> false</li>
+		<li><strong>isPublic</strong> | Is the job queryable by public users (not admin) ? -> false. If isPublic is set to true, the job goes on the "jobs" collection otherwise on the adminJobs collection.</li>
+		<li><strong>slaEndTime</strong> | Service Level Agreement end-time ->18:00:00</li>
+		<li><strong>slaStartTime</strong> | Service Level Agreement start time -> 08:00:00</li>
+		<li><strong>testInterval</strong> | Interval in seconds between to automatic execution (ignored if isAutomatic set to false)-> 3600</li>
+		<li><strong>timeout</strong> | Delay of response in seconds -> 30</li>
+		<li><strong>triggersAlerts</strong> | Does the job trigger alerts on status change ? -> false</li>
+	</ul>
+
+
+	<a name="Admin-Interrogation"></a>
+<h3 >[Admin] Interrogation<a href="#Admin-Interrogation" class="wiki-anchor">&para;</a></h3>
+
+
+	<p>To get current default values, write a GET request on the URL {URL_Monitor}/jobDefaults.</p>
+
+
+	<a name="Admin-Setting"></a>
+<h3 >[Admin] Setting<a href="#Admin-Setting" class="wiki-anchor">&para;</a></h3>
+
+
+	<p>Setting of one or more default parameters are done with a PUT request on the URL {URL_Monitor}/jobDefaults.<br />Ones should specify the parameter and the value to be changed.</p>
+
+
+	<a name="Existing-jobs"></a>
+<h2 >Existing jobs<a href="#Existing-jobs" class="wiki-anchor">&para;</a></h2>
+
+
+	<a name="Admin-List-of-all-jobs"></a>
+<h3 >[Admin] List of all jobs<a href="#Admin-List-of-all-jobs" class="wiki-anchor">&para;</a></h3>
+
+
+	<p>A GET request on job admin collection ({URL_Monitor}/adminJobs) will return all informations about existing job. Request on specific jobs is possible with the following parameters :</p>
+
+
+	<ul>
+	<li><strong>Parameter</strong> | Description -> Value</li>
+	</ul>
+
+
+	<ul>
+	<li><strong>allowsRealTime</strong> | Can the job be executed on demand (real-time) ?-> (true/false)</li>
+		<li><strong>isAutomatic</strong> | Is the job running automatically ?-> (true/false)</li>
+		<li><strong>isPublic</strong> | Is the job queryable by public users (not admin) ? -> (true/false)</li>
+		<li><strong>triggersAlerts</strong> | Does the job trigger alerts on status change ? ->  (true/false)</li>
+	</ul>
+
+
+	<a name="Public-jobs-list"></a>
+<h3 >Public jobs list<a href="#Public-jobs-list" class="wiki-anchor">&para;</a></h3>
+
+
+	<p>Users with no specific admin rights can request public job list with a GET on the ressource {URL_Monitor}/jobs.</p>
+
+
+	<a name="Admin-Create-a-job"></a>
+<h2 >[Admin] Create a job<a href="#Admin-Create-a-job" class="wiki-anchor">&para;</a></h2>
+
+
+	<p>Execute a POST request on jobs collection {URL_Monitor}/jobs. Required parameters are :</p>
+
+
+	<ul>
+	<li><strong>Parameter</strong> | Value</li>
+	</ul>
+
+
+	<ul>
+	<li><strong>httpMethod</strong> | HTTP method to request the service (GET ou POST)</li>
+		<li><strong>name</strong> |    name of the job</li>
+		<li><strong>serviceType</strong> | OGC service type (CSW, SOS, WFS, WMS, WMTS)</li>
+		<li><strong>url</strong> | webservice URL</li>
+	</ul>
+
+
+	<p>Optionnal parameters are (MONITOR take default values if no others are specified):</p>
+
+
+	<ul>
+	<li><strong>Parameter</strong> | Value</li>
+	</ul>
+
+
+	<ul>
+	<li><strong>allowsRealTime</strong> | Can the job be executed on demand (real-time) ?-> (true/false)</li>
+		<li><strong>bizErrors</strong> | Should the job detect business errors (means OGC errors) ?->(true/false)</li>
+		<li><strong>httpErrors</strong> | Should the job detect HTTP errors (error 404,...) ?-> (true/false)</li>
+		<li><strong>isAutomatic</strong> | Is the job running automatically ?->(true/false)</li>
+		<li><strong>isPublic</strong> | Le job est-il consultable par les utilisateurs publics ? (true/false)</li>
+		<li><strong>login</strong> | login to connect for http authentification</li>
+		<li><strong>password</strong> | password for http authentification</li>
+		<li><strong>slaEndTime</strong> | Service Level Agreement end-time ->(hh:mm:ss)</li>
+		<li><strong>slaStartTime</strong> | Service Level Agreement start-time ->(hh:mm:ss)</li>
+		<li><strong>testInterval</strong> | Interval in seconds between to automatic execution (ignored if isAutomatic set to false) </li>
+		<li><strong>timeout</strong> | Delay of response in seconds</li>
+		<li><strong>triggersAlerts</strong> | Does the job trigger alerts on status change ? -> (true/false)</li>
+	</ul>
+
+
+	<a name="Visualize-a-job"></a>
+<h2 >Visualize a job<a href="#Visualize-a-job" class="wiki-anchor">&para;</a></h2>
+
+
+	<p>A GET request on job URL ({URL_Monitor}/jobs/{id_job} or {URL_Monitor}/jobs/{name_job}) will return all job parameters.</p>
+
+
+	<a name="Execute-a-job"></a>
+<h2 >Execute a job<a href="#Execute-a-job" class="wiki-anchor">&para;</a></h2>
+
+
+	<p>If real-time job is allowed (allowsRealTime true), a GET request on {URL_Monitor}/jobs/{id_job}/status or {URL_Monitor}/jobs/{name_job}/status will return the status of the job. No logs are saved. No alerts triggered.</p>
+
+
+	<p>Note : if the job is not public, only Admin can use this method.</p>
+
+
+	<a name="Admin-Modify-a-job"></a>
+<h2 >[Admin] Modify a job<a href="#Admin-Modify-a-job" class="wiki-anchor">&para;</a></h2>
+
+
+	<p>A PUT request on the given job ({URL_Monitor}/jobs/{id_job} or {URL_Monitor}/jobs/{name_job}) with parameters to be changed with corresponding values will update the job. Parameters that are not mentioned will not be changed.<br />Please note that if a query is already assigned to a job, the parameter serviceType remains read-only.</p>
+
+
+	<a name="Admin-Delete-a-job"></a>
+<h2 >[Admin] Delete a job<a href="#Admin-Delete-a-job" class="wiki-anchor">&para;</a></h2>
+
+
+	<p>A DELETE request on a given job ({URL_Monitor}/jobs/{id_job} or {URL_Monitor}/jobs/{name_job}) will delete the job.</p>
+
+
+	<a name="Alerts-and-actions"></a>
+<h1 >Alerts and actions<a href="#Alerts-and-actions" class="wiki-anchor">&para;</a></h1>
+
+
+	<p>If the <strong>triggersAlerts</strong> parameter is activated for a given job, an alert is triggered when job status is changed on automatic mode.</p>
+
+
+	<a name="List-of-alerts"></a>
+<h3 >List of alerts<a href="#List-of-alerts" class="wiki-anchor">&para;</a></h3>
+
+
+	<p>A GET request on a job ({URL_Job}/alerts) will return the list of alerts saved for this job</p>
+
+
+	<a name="Feed-RSS"></a>
+<h3 >Feed RSS<a href="#Feed-RSS" class="wiki-anchor">&para;</a></h3>
+
+
+	<p>TO DO</p>
+
+
+	<a name="Actions"></a>
+<h2 >Actions<a href="#Actions" class="wiki-anchor">&para;</a></h2>
+
+
+	<p>When an alert is triggered, actions can be defined :</p>
+
+
+	<p>1. send an email<br />2. feed an RSS</p>
+
+
+	<a name="Admin-Action-definition"></a>
+<h3 >[Admin] Action definition<a href="#Admin-Action-definition" class="wiki-anchor">&para;</a></h3>
+
+
+	<p>A POST resquest can be done on a action collection for a given job ({URL_Job}/actions). Parameters are :</p>
+
+
+	<ul>
+	<li><strong>Parameter</strong> | Value</li>
+	</ul>
+
+
+	<ul>
+	<li><strong>Lang</strong>  |ISO 639-1 code of the language that will be used for the action. For an E-MAIL action, if the language is not managed or the parameter omitted, the default one will be used. For RSS action, the language is defined the the RSS reader.</li>
+		<li><strong>Target</strong> | List of email adresses separated by ";". No value for RSS action.</li>
+		<li><strong>Type</strong>  | Action type (E-MAIL or RSS)</li>
+	</ul>
+
+
+	<a name="Admin-List-of-job-actions"></a>
+<h3 >[Admin] List of job actions<a href="#Admin-List-of-job-actions" class="wiki-anchor">&para;</a></h3>
+
+
+	<p>A GET request on jobs collection ({URL_Job}/actions) will return the list of actions for the given job.</p>
+
+
+	<a name="Admin-Visualize-an-action"></a>
+<h3 >[Admin] Visualize an action<a href="#Admin-Visualize-an-action" class="wiki-anchor">&para;</a></h3>
+
+
+	<p>A GET request on ({URL_Job}/actions) will return the paramters of a given action.</p>
+
+
+	<a name="Admin-Change-an-action"></a>
+<h3 >[Admin] Change an action<a href="#Admin-Change-an-action" class="wiki-anchor">&para;</a></h3>
+
+
+	<p>A PUT request on ({URL_Job}/actions/{id_action}) with specified parameters will modify the given action.</p>
+
+
+	<a name="Admin-Delete-an-action"></a>
+<h3 >[Admin] Delete an action<a href="#Admin-Delete-an-action" class="wiki-anchor">&para;</a></h3>
+
+
+	<p>A DELETE request on ({URL_Job}/actions/{id_action}) will delete the given action.</p>
+
+
+	<a name="Automatic-tasks"></a>
+<h1 >Automatic tasks<a href="#Automatic-tasks" class="wiki-anchor">&para;</a></h1>
+
+
+	<p>Automatic execution of jobs and aggregation of logs are carried through scheduled tasks. However, they can only take place when the MONITOR application is running. In case of interruption (server down for example), these tasks are rescheduled, then executed when the MONITOR is running again.</p>
+
+
+	<a name="Message-languages"></a>
+<h1 >Message languages<a href="#Message-languages" class="wiki-anchor">&para;</a></h1>
+
+
+MONITOR supports localization of alert messages. Specifying the language to be used can be done by : 
+	<ul>
+	<li>Accept-Language header in the HTTP request (automatic for most of the web browser)</li>
+		<li>add parameter "_lang_" in the request. Values are based on ISO code (Example : lang=fr for french)</li>
+	</ul>
+
+
+	<p>If you want another language than the default one, the paramater <em>lang</em> should be added in each request.</p>
+
+
+	<p>Note : only french and english languages are supported in localization file of MONITOR. In case of others langagues, the default language will be used. Or you should add other translations in the localization file.</p>
+</div>
+
+
+<div class="attachments">
+<p><a href="https://forge.easysdi.org/attachments/download/667/MONITOR.eap" class="icon icon-attachment">MONITOR.eap</a>   - Use case Diagram MONITOR
+  <span class="size">(2,105 Mo)</span>
+    <span class="author">Portier Thomas, 07/04/2014 18:00</span>
+  </p>
+<p><a href="https://forge.easysdi.org/attachments/download/668/EasySDI-Monitor-Business-Class-Diagramm.xls" class="icon icon-attachment">EasySDI-Monitor-Business-Class-Diagramm.xls</a>   - Business Class diagramm
+  <span class="size">(23 ko)</span>
+    <span class="author">Portier Thomas, 07/04/2014 18:00</span>
+  </p>
+</div>
+
+
+
+
+
+
+        
+        <div style="clear:both;"></div>
+    </div>
+</div>
+</div>
+
+<div id="ajax-indicator" style="display:none;"><span>Chargement...</span></div>
+<div id="ajax-modal" style="display:none;"></div>
+
+<div id="footer">
+  <div class="bgl"><div class="bgr">
+    Powered by <a href="http://www.redmine.org/">Redmine</a> &copy; 2006-2014 Jean-Philippe Lang
+  </div></div>
+</div>
+</div>
+</div>
+
+</body>
+
+<!-- Mirrored from forge.easysdi.org/projects/easysdi/wiki/4_monitor_api_description by HTTrack Website Copier/3.x [XR&CO'2014], Wed, 29 Jan 2020 11:23:35 GMT -->
+</html>
