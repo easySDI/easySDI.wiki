@@ -18,11 +18,11 @@ The authentication is done via the HTTP Basic Authentication header.
 
 ## HTTP methods
 
-@getOrders@ without restrictions (all new products/diffusions) can be called by GET or POST method.
+`getOrders` without restrictions (all new products/diffusions) can be called by GET or POST method.
 
-@getOrders@ with parameters and @setProduct@ have to use POST method.
+`getOrders` with parameters and `setProduct` have to use POST method.
 
-When using POST, the data has to be sent using @Content-Type: application/x-www-form-urlencoded@
+When using POST, the data has to be sent using `Content-Type: application/x-www-form-urlencoded`
 
 Fields are:
 * "xml" for all XML inputs (optionnal for getOrders, mandatory for setProduct)
@@ -679,9 +679,10 @@ The setProduct output validate the xsd: http://www.easysdi.org/schema/4.4.4/setp
 
 ### Status Explanation
 
-p(. Both methods could fall into an error for various reasons ; here is the explanation for each one:
+Both methods could fall into an error for various reasons ; here is the explanation for each one:
 
-|_. Code |_. Message |_. Details |_. Explanation |
+| Code | Message | Details | Explanation |
+|--------| --------| --------| --------|
 | 200 | OK | | |
 | 400 | Bad Request | The given XML is not valid. Please consult the XSD : <xsd_url> | The XSD cannot validate the 'xml' input |
 | 401 | Unauthorized | | The authentication failed |
@@ -706,7 +707,6 @@ p(. Both methods could fall into an error for various reasons ; here is the expl
 
 ### Sample
 
-p(. (Display the xml sample)
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
 <sdi:exception 
