@@ -1,5 +1,9 @@
 # easySDI 4.x documentation [[/images/joomla_30.png|joomla_30]]
 
+| :warning: WARNING: easySDI has no community support |
+| --- |
+| To obtain maintenance/support on this product, contact [Depth SA (CH)](http://www.depth.ch/) or [Datakode (FR)](https://www.datakode.fr/)|
+
 ## EasySDI architecture
 
 [[/images/easysdi_modules.png|easysdi_modules]]
@@ -50,25 +54,22 @@ pages : [[Use custom plugins]]
 * [Tomcat](http://tomcat.apache.org/) version \>= 6  
 * [Geoserver](http://geoserver.org/)
 ([Mapserver](http://mapserver.org) , [ArcGIS for
-Server](http://www.esri.com) ,… could be used as well)  
+Server](http://www.esri.com) ,… )  
 * [Geonetwork](http://geonetwork-opensource.org/) version \<= 2.6.3
 (Required for Catalog. Geonetwork is used to store metadata)  
 * [MapFish Print](https://github.com/mapfish/mapfish-print)
 (Optional: java servlet for printing maps in PDF)
 
-\>  
-\> \[\[Proxy Installation\]\]  
-\> \[\[Geonetwork configuration\]\]  
-\> \[\[4\_monitor\_installation|Monitor Installation\]\]  
-\> \[\[Extract Installation\]\]
+- [[Proxy Installation]] 
+- [[Geonetwork configuration]]
+- [[Monitor Installation]]
+- [[Extract Installation]]
 
 ## Developer manual
 
-  - \[\[4\_development\_environment|Development environment\]\]
-  - \[\[4\_monitor\_api\_description|Restfull Monitor API
-    description\]\]
-  - \[\[4\_shop\_wps|Documentation of the Shop WPS\]\]
-  - \[\[4\_shop\_rest|Shop REST Service Documentation\]\] (easySDI \>=
-    4.3.x)
-  - \[\[4\_development\_cycle|Development Cycle\]\]
-  - \[\[4\_development\_best\_practices|Development best practices\]\]
+- [[Development environment]]
+- [[Restfull Monitor API]]
+- [[WPS]] (deprecated)
+- [[Shop REST Service 4.3.0]] (easySDI >= 4.3.x)
+- [[Shop REST Service]] (easySDI >= 4.4.4)
+- [[Development best practices]]
