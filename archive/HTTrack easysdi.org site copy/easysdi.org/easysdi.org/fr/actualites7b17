@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- generator="Joomla! - Open Source Content Management" -->
+<feed xmlns="http://www.w3.org/2005/Atom"  xml:lang="fr-fr">
+	<title type="text">easySDI - Actualités</title>
+	<subtitle type="text">The official web site of easySDI</subtitle>
+	<link rel="alternate" type="text/html" href="http://easysdi.org"/>
+	<id>http://easysdi.org/fr/actualites</id>
+	<updated>2020-01-29T09:48:05+01:00</updated>
+	<author>
+		<name>easySDI</name>
+		<email>no-reply [AT] easysdi [DOT] org</email>
+	</author>
+	<generator uri="https://www.joomla.org">Joomla! - Open Source Content Management</generator>
+	<link rel="self" type="application/atom+xml" href="http://easysdi.org/fr/actualites?format=feed&amp;type=atom"/>
+	<entry>
+		<title>Sortie d'EasySDI V4</title>
+		<link rel="alternate" type="text/html" href="http://easysdi.org/fr/actualites/150-sortie-d-easysdi-v4"/>
+		<published>2014-04-25T10:33:15+02:00</published>
+		<updated>2014-04-25T10:33:15+02:00</updated>
+		<id>http://easysdi.org/fr/actualites/150-sortie-d-easysdi-v4</id>
+		<author>
+			<name>Thomas Portier</name>
+			<email>portier [AT] depth [DOT] fr</email>
+		</author>
+		<summary type="html">&lt;div style=&quot;color: #222222; font-family: arial, sans-serif; font-size: 13px; line-height: normal;&quot;&gt;La version 4 d'EasySDI est disponible au téléchargement. Elle est compatible avec la nouvelle version 3 de JOOMLA.&lt;/div&gt;
+&lt;div style=&quot;color: #222222; font-family: arial, sans-serif; font-size: 13px; line-height: normal;&quot;&gt;Cette version a été réécrite totalement pour proposer des interfaces encore plus ergonomiques et une installation simplifiée.&lt;/div&gt;
+&lt;div style=&quot;color: #222222; font-family: arial, sans-serif; font-size: 13px; line-height: normal;&quot;&gt;&amp;nbsp;&lt;/div&gt;
+&lt;div style=&quot;color: #222222; font-family: arial, sans-serif; font-size: 13px; line-height: normal;&quot;&gt;Les principales fonctionnalités d'EasySDI :&amp;nbsp;&lt;/div&gt;
+&lt;div style=&quot;color: #222222; font-family: arial, sans-serif; font-size: 13px; line-height: normal;&quot;&gt;- Catalogue de données&lt;/div&gt;
+&lt;div style=&quot;color: #222222; font-family: arial, sans-serif; font-size: 13px; line-height: normal;&quot;&gt;- Commande de données&lt;/div&gt;
+&lt;div style=&quot;color: #222222; font-family: arial, sans-serif; font-size: 13px; line-height: normal;&quot;&gt;- Visualisateur cartographique&lt;/div&gt;
+&lt;div style=&quot;color: #222222; font-family: arial, sans-serif; font-size: 13px; line-height: normal;&quot;&gt;- Gestion de services OGC avec règles de sécurité et de filtrage&lt;/div&gt;
+&lt;div style=&quot;color: #222222; font-family: arial, sans-serif; font-size: 13px; line-height: normal;&quot;&gt;- Monitoring de webservices&lt;/div&gt;
+&lt;div style=&quot;color: #222222; font-family: arial, sans-serif; font-size: 13px; line-height: normal;&quot;&gt;- Tableau de bord statistique de l'utilisation de l'IDS&lt;/div&gt;
+&lt;div style=&quot;color: #222222; font-family: arial, sans-serif; font-size: 13px; line-height: normal;&quot;&gt;&amp;nbsp;&lt;/div&gt;
+&lt;div style=&quot;color: #222222; font-family: arial, sans-serif; font-size: 13px; line-height: normal;&quot;&gt;Les principales nouveautés de cette version :&amp;nbsp;&lt;/div&gt;
+&lt;div style=&quot;color: #222222; font-family: arial, sans-serif; font-size: 13px; line-height: normal;&quot;&gt;- Liens entre &lt;span style=&quot;color: #222222; font-family: arial, sans-serif; font-size: 13px; line-height: normal;&quot;&gt;Visualisateur&amp;nbsp;&lt;/span&gt;et catalogue&lt;/div&gt;
+&lt;div style=&quot;color: #222222; font-family: arial, sans-serif; font-size: 13px; line-height: normal;&quot;&gt;- Nouvelle interface de gestion des données basée sur Bootstrap&lt;/div&gt;
+&lt;div style=&quot;color: #222222; font-family: arial, sans-serif; font-size: 13px; line-height: normal;&quot;&gt;- Sécurisation optimisée des services OGC&lt;/div&gt;
+&lt;div style=&quot;color: #222222; font-family: arial, sans-serif; font-size: 13px; line-height: normal;&quot;&gt;- Nouvelle ergonomie du panier de commande&lt;/div&gt;
+&lt;div style=&quot;color: #222222; font-family: arial, sans-serif; font-size: 13px; line-height: normal;&quot;&gt;- Amélioration des la gestion des droits utilisateur&lt;/div&gt;
+&lt;div style=&quot;color: #222222; font-family: arial, sans-serif; font-size: 13px; line-height: normal;&quot;&gt;&amp;nbsp;&lt;/div&gt;
+&lt;div style=&quot;color: #222222; font-family: arial, sans-serif; font-size: 13px; line-height: normal;&quot;&gt;Avec EasySDI V4, le déploiement d'une IDS n'a jamais été aussi facile.&lt;/div&gt;
+&lt;div style=&quot;color: #222222; font-family: arial, sans-serif; font-size: 13px; line-height: normal;&quot;&gt;&amp;nbsp;&lt;/div&gt;
+&lt;div style=&quot;color: #222222; font-family: arial, sans-serif; font-size: 13px; line-height: normal;&quot;&gt;+ d'infos :&amp;nbsp;&lt;a style=&quot;color: #1155cc;&quot; href=&quot;http://www.easysdi.org/&quot; target=&quot;_blank&quot;&gt;http://www.easysdi.org&lt;/a&gt;&lt;/div&gt;
+&lt;div style=&quot;color: #222222; font-family: arial, sans-serif; font-size: 13px; line-height: normal;&quot;&gt;Téléchargement :&amp;nbsp;&lt;a style=&quot;color: #1155cc;&quot; href=&quot;https://forge.easysdi.org/projects/easysdi/files&quot; target=&quot;_blank&quot;&gt;https://forge.easysdi.org/projects/easysdi/files&lt;/a&gt;&lt;/div&gt;
+&lt;div style=&quot;color: #222222; font-family: arial, sans-serif; font-size: 13px; line-height: normal;&quot;&gt;Documentation :&amp;nbsp;&lt;a style=&quot;color: #1155cc;&quot; href=&quot;https://forge.easysdi.org/projects/easysdi/wiki/Documentation&quot; target=&quot;_blank&quot;&gt;https://forge.easysdi.org/projects/easysdi/wiki/Documentation&lt;/a&gt;&lt;/div&gt;
+&lt;div style=&quot;color: #222222; font-family: arial, sans-serif; font-size: 13px; line-height: normal;&quot;&gt;&amp;nbsp;&lt;/div&gt;
+&lt;div style=&quot;color: #222222; font-family: arial, sans-serif; font-size: 13px; line-height: normal;&quot;&gt;Merci aux contributeurs de cette nouvelle version :&amp;nbsp;&lt;/div&gt;
+&lt;div style=&quot;color: #222222; font-family: arial, sans-serif; font-size: 13px; line-height: normal;&quot;&gt;Syndicat Informatique de Charente-Maritime&lt;/div&gt;
+&lt;div style=&quot;color: #222222; font-family: arial, sans-serif; font-size: 13px; line-height: normal;&quot;&gt;ASIT-VD&lt;/div&gt;
+&lt;div style=&quot;color: #222222; font-family: arial, sans-serif; font-size: 13px; line-height: normal;&quot;&gt;Canton de Berne&lt;/div&gt;
+&lt;div style=&quot;color: #222222; font-family: arial, sans-serif; font-size: 13px; line-height: normal;&quot;&gt;Depth&lt;/div&gt;
+&lt;div style=&quot;color: #222222; font-family: arial, sans-serif; font-size: 13px; line-height: normal;&quot;&gt;&amp;nbsp;&lt;/div&gt;
+&lt;div style=&quot;color: #222222; font-family: arial, sans-serif; font-size: 13px; line-height: normal;&quot;&gt;Le comité de pilotage EasySDI&lt;/div&gt;</summary>
+		<content type="html">&lt;div style=&quot;color: #222222; font-family: arial, sans-serif; font-size: 13px; line-height: normal;&quot;&gt;La version 4 d'EasySDI est disponible au téléchargement. Elle est compatible avec la nouvelle version 3 de JOOMLA.&lt;/div&gt;
+&lt;div style=&quot;color: #222222; font-family: arial, sans-serif; font-size: 13px; line-height: normal;&quot;&gt;Cette version a été réécrite totalement pour proposer des interfaces encore plus ergonomiques et une installation simplifiée.&lt;/div&gt;
+&lt;div style=&quot;color: #222222; font-family: arial, sans-serif; font-size: 13px; line-height: normal;&quot;&gt;&amp;nbsp;&lt;/div&gt;
+&lt;div style=&quot;color: #222222; font-family: arial, sans-serif; font-size: 13px; line-height: normal;&quot;&gt;Les principales fonctionnalités d'EasySDI :&amp;nbsp;&lt;/div&gt;
+&lt;div style=&quot;color: #222222; font-family: arial, sans-serif; font-size: 13px; line-height: normal;&quot;&gt;- Catalogue de données&lt;/div&gt;
+&lt;div style=&quot;color: #222222; font-family: arial, sans-serif; font-size: 13px; line-height: normal;&quot;&gt;- Commande de données&lt;/div&gt;
+&lt;div style=&quot;color: #222222; font-family: arial, sans-serif; font-size: 13px; line-height: normal;&quot;&gt;- Visualisateur cartographique&lt;/div&gt;
+&lt;div style=&quot;color: #222222; font-family: arial, sans-serif; font-size: 13px; line-height: normal;&quot;&gt;- Gestion de services OGC avec règles de sécurité et de filtrage&lt;/div&gt;
+&lt;div style=&quot;color: #222222; font-family: arial, sans-serif; font-size: 13px; line-height: normal;&quot;&gt;- Monitoring de webservices&lt;/div&gt;
+&lt;div style=&quot;color: #222222; font-family: arial, sans-serif; font-size: 13px; line-height: normal;&quot;&gt;- Tableau de bord statistique de l'utilisation de l'IDS&lt;/div&gt;
+&lt;div style=&quot;color: #222222; font-family: arial, sans-serif; font-size: 13px; line-height: normal;&quot;&gt;&amp;nbsp;&lt;/div&gt;
+&lt;div style=&quot;color: #222222; font-family: arial, sans-serif; font-size: 13px; line-height: normal;&quot;&gt;Les principales nouveautés de cette version :&amp;nbsp;&lt;/div&gt;
+&lt;div style=&quot;color: #222222; font-family: arial, sans-serif; font-size: 13px; line-height: normal;&quot;&gt;- Liens entre &lt;span style=&quot;color: #222222; font-family: arial, sans-serif; font-size: 13px; line-height: normal;&quot;&gt;Visualisateur&amp;nbsp;&lt;/span&gt;et catalogue&lt;/div&gt;
+&lt;div style=&quot;color: #222222; font-family: arial, sans-serif; font-size: 13px; line-height: normal;&quot;&gt;- Nouvelle interface de gestion des données basée sur Bootstrap&lt;/div&gt;
+&lt;div style=&quot;color: #222222; font-family: arial, sans-serif; font-size: 13px; line-height: normal;&quot;&gt;- Sécurisation optimisée des services OGC&lt;/div&gt;
+&lt;div style=&quot;color: #222222; font-family: arial, sans-serif; font-size: 13px; line-height: normal;&quot;&gt;- Nouvelle ergonomie du panier de commande&lt;/div&gt;
+&lt;div style=&quot;color: #222222; font-family: arial, sans-serif; font-size: 13px; line-height: normal;&quot;&gt;- Amélioration des la gestion des droits utilisateur&lt;/div&gt;
+&lt;div style=&quot;color: #222222; font-family: arial, sans-serif; font-size: 13px; line-height: normal;&quot;&gt;&amp;nbsp;&lt;/div&gt;
+&lt;div style=&quot;color: #222222; font-family: arial, sans-serif; font-size: 13px; line-height: normal;&quot;&gt;Avec EasySDI V4, le déploiement d'une IDS n'a jamais été aussi facile.&lt;/div&gt;
+&lt;div style=&quot;color: #222222; font-family: arial, sans-serif; font-size: 13px; line-height: normal;&quot;&gt;&amp;nbsp;&lt;/div&gt;
+&lt;div style=&quot;color: #222222; font-family: arial, sans-serif; font-size: 13px; line-height: normal;&quot;&gt;+ d'infos :&amp;nbsp;&lt;a style=&quot;color: #1155cc;&quot; href=&quot;http://www.easysdi.org/&quot; target=&quot;_blank&quot;&gt;http://www.easysdi.org&lt;/a&gt;&lt;/div&gt;
+&lt;div style=&quot;color: #222222; font-family: arial, sans-serif; font-size: 13px; line-height: normal;&quot;&gt;Téléchargement :&amp;nbsp;&lt;a style=&quot;color: #1155cc;&quot; href=&quot;https://forge.easysdi.org/projects/easysdi/files&quot; target=&quot;_blank&quot;&gt;https://forge.easysdi.org/projects/easysdi/files&lt;/a&gt;&lt;/div&gt;
+&lt;div style=&quot;color: #222222; font-family: arial, sans-serif; font-size: 13px; line-height: normal;&quot;&gt;Documentation :&amp;nbsp;&lt;a style=&quot;color: #1155cc;&quot; href=&quot;https://forge.easysdi.org/projects/easysdi/wiki/Documentation&quot; target=&quot;_blank&quot;&gt;https://forge.easysdi.org/projects/easysdi/wiki/Documentation&lt;/a&gt;&lt;/div&gt;
+&lt;div style=&quot;color: #222222; font-family: arial, sans-serif; font-size: 13px; line-height: normal;&quot;&gt;&amp;nbsp;&lt;/div&gt;
+&lt;div style=&quot;color: #222222; font-family: arial, sans-serif; font-size: 13px; line-height: normal;&quot;&gt;Merci aux contributeurs de cette nouvelle version :&amp;nbsp;&lt;/div&gt;
+&lt;div style=&quot;color: #222222; font-family: arial, sans-serif; font-size: 13px; line-height: normal;&quot;&gt;Syndicat Informatique de Charente-Maritime&lt;/div&gt;
+&lt;div style=&quot;color: #222222; font-family: arial, sans-serif; font-size: 13px; line-height: normal;&quot;&gt;ASIT-VD&lt;/div&gt;
+&lt;div style=&quot;color: #222222; font-family: arial, sans-serif; font-size: 13px; line-height: normal;&quot;&gt;Canton de Berne&lt;/div&gt;
+&lt;div style=&quot;color: #222222; font-family: arial, sans-serif; font-size: 13px; line-height: normal;&quot;&gt;Depth&lt;/div&gt;
+&lt;div style=&quot;color: #222222; font-family: arial, sans-serif; font-size: 13px; line-height: normal;&quot;&gt;&amp;nbsp;&lt;/div&gt;
+&lt;div style=&quot;color: #222222; font-family: arial, sans-serif; font-size: 13px; line-height: normal;&quot;&gt;Le comité de pilotage EasySDI&lt;/div&gt;</content>
+		<category term="Actualités" />
+	</entry>
+</feed>

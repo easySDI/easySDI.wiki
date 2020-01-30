@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- generator="Joomla! - Open Source Content Management" -->
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>easySDI - News</title>
+		<description><![CDATA[The official web site of easySDI]]></description>
+		<link>http://easysdi.org/news</link>
+		<lastBuildDate>Wed, 29 Jan 2020 09:47:06 +0100</lastBuildDate>
+		<generator>Joomla! - Open Source Content Management</generator>
+		<atom:link rel="self" type="application/rss+xml" href="http://easysdi.org/news?format=feed&amp;type=rss"/>
+		<language>en-gb</language>
+		<managingEditor>no-reply [AT] easysdi [DOT] org (easySDI)</managingEditor>
+		<item>
+			<title>easySDI V4 out now!</title>
+			<link>http://easysdi.org/news/146-easysdi-v4</link>
+			<guid isPermaLink="true">http://easysdi.org/news/146-easysdi-v4</guid>
+			<description><![CDATA[<p>EasySDI V4 is now available for download. It is compatible with the version 3 of JOOMLA .<br />This version has been completely rewritten to provide more ergonomic interfaces and simplified installation.</p>
+<p>The main features of EasySDI :<br />- Data Catalog<br />- Order and extract data<br />- Map Viewer<br />- Management of OGC services with security rules and spatial filtering<br />- Monitoring of webservices<br />- Statistical Dashboard</p>
+<p>The main new features :<br />- Links between viewer and catalog<br />- New data management interface based on Bootstrap<br />- Security optimised for OGC webservices<br />- New interface for shopping cart<br />- Improved management of user rights</p>
+<p>With EasySDI V4, the deployment of SDI has never been easier.</p>
+<p>More info: <a href="http://www.easysdi.org">http://www.easysdi.org</a><br />Download: <a href="https://forge.easysdi.org/projects/easysdi/files">https://forge.easysdi.org/projects/easysdi/files</a><br />Documentation: <a href="https://forge.easysdi.org/projects/easysdi/wiki/Documentation">https://forge.easysdi.org/projects/easysdi/wiki/Documentation</a></p>
+<p>Thanks to contributors :<br />SI17<br />ASIT-VD<br />Canton de Berne<br />Depth</p>
+<p>EasySDI steering committee</p>]]></description>
+			<author>bruno [DOT] magoni [AT] iceng [DOT] ch (Bruno Magoni)</author>
+			<category>News</category>
+			<pubDate>Thu, 03 Apr 2014 11:35:43 +0200</pubDate>
+		</item>
+	</channel>
+</rss>

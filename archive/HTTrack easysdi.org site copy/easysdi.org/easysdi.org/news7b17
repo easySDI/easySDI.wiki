@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- generator="Joomla! - Open Source Content Management" -->
+<feed xmlns="http://www.w3.org/2005/Atom"  xml:lang="en-gb">
+	<title type="text">easySDI - News</title>
+	<subtitle type="text">The official web site of easySDI</subtitle>
+	<link rel="alternate" type="text/html" href="http://easysdi.org"/>
+	<id>http://easysdi.org/news</id>
+	<updated>2020-01-29T09:47:07+01:00</updated>
+	<author>
+		<name>easySDI</name>
+		<email>no-reply [AT] easysdi [DOT] org</email>
+	</author>
+	<generator uri="https://www.joomla.org">Joomla! - Open Source Content Management</generator>
+	<link rel="self" type="application/atom+xml" href="http://easysdi.org/news?format=feed&amp;type=atom"/>
+	<entry>
+		<title>easySDI V4 out now!</title>
+		<link rel="alternate" type="text/html" href="http://easysdi.org/news/146-easysdi-v4"/>
+		<published>2014-04-03T11:35:43+02:00</published>
+		<updated>2014-04-03T11:35:43+02:00</updated>
+		<id>http://easysdi.org/news/146-easysdi-v4</id>
+		<author>
+			<name>Bruno Magoni</name>
+			<email>bruno [DOT] magoni [AT] iceng [DOT] ch</email>
+		</author>
+		<summary type="html">&lt;p&gt;EasySDI V4 is now available for download. It is compatible with the version 3 of JOOMLA .&lt;br /&gt;This version has been completely rewritten to provide more ergonomic interfaces and simplified installation.&lt;/p&gt;
+&lt;p&gt;The main features of EasySDI :&lt;br /&gt;- Data Catalog&lt;br /&gt;- Order and extract data&lt;br /&gt;- Map Viewer&lt;br /&gt;- Management of OGC services with security rules and spatial filtering&lt;br /&gt;- Monitoring of webservices&lt;br /&gt;- Statistical Dashboard&lt;/p&gt;
+&lt;p&gt;The main new features :&lt;br /&gt;- Links between viewer and catalog&lt;br /&gt;- New data management interface based on Bootstrap&lt;br /&gt;- Security optimised for OGC webservices&lt;br /&gt;- New interface for shopping cart&lt;br /&gt;- Improved management of user rights&lt;/p&gt;
+&lt;p&gt;With EasySDI V4, the deployment of SDI has never been easier.&lt;/p&gt;
+&lt;p&gt;More info: &lt;a href=&quot;http://www.easysdi.org&quot;&gt;http://www.easysdi.org&lt;/a&gt;&lt;br /&gt;Download: &lt;a href=&quot;https://forge.easysdi.org/projects/easysdi/files&quot;&gt;https://forge.easysdi.org/projects/easysdi/files&lt;/a&gt;&lt;br /&gt;Documentation: &lt;a href=&quot;https://forge.easysdi.org/projects/easysdi/wiki/Documentation&quot;&gt;https://forge.easysdi.org/projects/easysdi/wiki/Documentation&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Thanks to contributors :&lt;br /&gt;SI17&lt;br /&gt;ASIT-VD&lt;br /&gt;Canton de Berne&lt;br /&gt;Depth&lt;/p&gt;
+&lt;p&gt;EasySDI steering committee&lt;/p&gt;</summary>
+		<content type="html">&lt;p&gt;EasySDI V4 is now available for download. It is compatible with the version 3 of JOOMLA .&lt;br /&gt;This version has been completely rewritten to provide more ergonomic interfaces and simplified installation.&lt;/p&gt;
+&lt;p&gt;The main features of EasySDI :&lt;br /&gt;- Data Catalog&lt;br /&gt;- Order and extract data&lt;br /&gt;- Map Viewer&lt;br /&gt;- Management of OGC services with security rules and spatial filtering&lt;br /&gt;- Monitoring of webservices&lt;br /&gt;- Statistical Dashboard&lt;/p&gt;
+&lt;p&gt;The main new features :&lt;br /&gt;- Links between viewer and catalog&lt;br /&gt;- New data management interface based on Bootstrap&lt;br /&gt;- Security optimised for OGC webservices&lt;br /&gt;- New interface for shopping cart&lt;br /&gt;- Improved management of user rights&lt;/p&gt;
+&lt;p&gt;With EasySDI V4, the deployment of SDI has never been easier.&lt;/p&gt;
+&lt;p&gt;More info: &lt;a href=&quot;http://www.easysdi.org&quot;&gt;http://www.easysdi.org&lt;/a&gt;&lt;br /&gt;Download: &lt;a href=&quot;https://forge.easysdi.org/projects/easysdi/files&quot;&gt;https://forge.easysdi.org/projects/easysdi/files&lt;/a&gt;&lt;br /&gt;Documentation: &lt;a href=&quot;https://forge.easysdi.org/projects/easysdi/wiki/Documentation&quot;&gt;https://forge.easysdi.org/projects/easysdi/wiki/Documentation&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Thanks to contributors :&lt;br /&gt;SI17&lt;br /&gt;ASIT-VD&lt;br /&gt;Canton de Berne&lt;br /&gt;Depth&lt;/p&gt;
+&lt;p&gt;EasySDI steering committee&lt;/p&gt;</content>
+		<category term="News" />
+	</entry>
+</feed>
