@@ -42,7 +42,7 @@ for EasSDI\]\]
 : [Official
 documentation](https://docs.joomla.org/J3.x:Language_Overrides_in_Joomla)  
 * You can add your custom plugins to change the behavior of some
-pages : \[\[4\_use\_custom\_plugins|Use custom plugins\]\]
+pages : [[Use custom plugins]]
 
 ### EasySDI server [[/images/java.jpg|java]]
 
