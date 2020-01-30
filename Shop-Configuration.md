@@ -1,11 +1,5 @@
 # Shop configuration
 
-<pre>
-Warning: this page is under construction !
-</pre>
-
-{{TOC}}
-
 ## Intro
 
 *easySDI shop offers two main features:*
@@ -31,12 +25,12 @@ Warning: this page is under construction !
 Minimal requirements for easySDI SHOP to run are:
 * For download and extraction:
   * A functional easySDI CATALOG with at least one resource type with "Diffusion enabled"
-    * How to configure easySDI CATALOG: [[4_catalog_configuration|Catalog Configuration]]
+    * How to configure easySDI CATALOG: [[Catalog Configuration]]
     * To enable Diffusion on a ressource type go to: Components/EasySDI/Catalog/Resource types , edit the resource type you want to be "orderable" and toggle diffusion to "YES"
     * Create at least one resource of the type you enabled "Diffusion"
 * For extraction
   * A functional easySDI MAP
-    * How to configure easySDI MAP: [[4_map_configuration|Map Configuration]]
+    * How to configure easySDI MAP: [[Map Configuration]]
     * TIP: configure a specific map for your SHOP, because you'll certainly want specific tools in this map that don't belongs in other maps or vice versa.
     * TIP: pay attention to the "Proxyhost" section, as MAP features used by SHOP needs features not offered by default php proxy
 
@@ -56,7 +50,7 @@ Note: all fields are mandatory. If you only use download features, you can keep 
     * Folder to store uploaded diffusion package : [download]: choose the folder where packaged data for download will be stored (securize this folder with an htaccess)
     * Folder to store uploaded data for integration purpose : if you have an integration system, this is where file will be uploaded to (securize this folder with an htaccess)
     * Map context for the basket : [extraction] the easySDI MAP you created for the shop	
-    * Global extraction user : [extraction] this is the user that will have access to the [[4_shop_wps|WPS]] service (v4.0+) or [[4_shop_extraction_interface|extractionInterface]] (v4.3+)
+    * Global extraction user : [extraction] this is the user that will have access to the [[WPS]] service (v4.0+) or [[extractionInterface]] (v4.3+)
 *    * This user will have access to ALL order (in sent status) of ALL providers
 *    * To give access to the service to a specific organism (with only it's products): set it in Contact/Organisms
     * Folder to store the uploaded order responses : [extraction] Files containing order's response data files will be uploaded here (securize this folder with an htaccess)
@@ -127,7 +121,7 @@ DOC TODO
 
 DOC TODO
 
-### [[4_SHOP_emails_customization|SHOP emails customization]] (v4.4+)
+### [[SHOP emails customization]] (v4.4+)
 
 
 
