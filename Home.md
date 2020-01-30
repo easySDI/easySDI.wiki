@@ -50,7 +50,7 @@ pages : [[Use custom plugins]]
 * [Tomcat](http://tomcat.apache.org/) version \>= 6  
 * [Geoserver](http://geoserver.org/)
 ([Mapserver](http://mapserver.org) , [ArcGIS for
-Server](http://www.esri.com) ,… could be used as well)  
+Server](http://www.esri.com) ,… )  
 * [Geonetwork](http://geonetwork-opensource.org/) version \<= 2.6.3
 (Required for Catalog. Geonetwork is used to store metadata)  
 * [MapFish Print](https://github.com/mapfish/mapfish-print)
