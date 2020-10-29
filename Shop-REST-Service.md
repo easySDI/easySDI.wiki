@@ -687,23 +687,23 @@ Both methods could fall into an error for various reasons ; here is the explanat
 | 400 | Bad Request | The given XML is not valid. Please consult the XSD : <xsd_url> | The XSD cannot validate the 'xml' input |
 | 401 | Unauthorized | | The authentication failed |
 | 403 | Forbidden | You cannot update this product | You can't update a product you don't own |
-|/5. 409 |/5. Conflict | The product you are trying to update has already been updated | |
-| Couple product/order integrity violation | The requested product is not part of the requested order |
-| Unit size not recognized |/3. Note: should never fall in this cases with xsd validation |
-| Product state not recognized |
-| Product storage not recognized |
-|/13. 500 |/13. Internal Server Error | Cannot load the XML | The XML cannot be loaded for internal reason : contact the easySDI Platform administrator |
-| Cannot load the requested product | The product cannot be retrieved in the db |
-| Cannot load the requested order | The order cannot be retrieved in the db |
-| Cannot load the requested pricing product | The pricing data for the ordered product cannot be retrieved in the db |
-| Cannot load the requested pricing supplier | The pricing data for the ordered product's supplier cannot be retrieve in the db |
-| Cannot create the required folder | The order response folder configured in the Shop component is missing and cannot be created |
-| Cannot save uploaded file | |
-| Cannot update order diffusion | The ordered product cannot be updated |
-| Cannot update pricing order supplier product | The pricing data for the ordered product cannot be updated |
-| Cannot update pricing order supplier | The pricing data for the ordered product's supplier cannot be updated |
-| Cannot update pricing order | The order pricing data cannot be updated |
-| (mixed) | Error while validating an XML against an XSD or saving an uploaded file |
+| 409 | Conflict | The product you are trying to update has already been updated | |
+| 409 | Conflict | Couple product/order integrity violation | The requested product is not part of the requested order |
+| 409 | Conflict | Unit size not recognized |/3. Note: should never fall in this cases with xsd validation |
+| 409 | Conflict | Product state not recognized |
+| 409 | Conflict | Product storage not recognized |
+| 500 | Internal Server Error | Cannot load the XML | The XML cannot be loaded for internal reason : contact the easySDI Platform administrator |
+| 500 | Internal Server Error | Cannot load the requested product | The product cannot be retrieved in the db |
+| 500 | Internal Server Error | Cannot load the requested order | The order cannot be retrieved in the db |
+| 500 | Internal Server Error | Cannot load the requested pricing product | The pricing data for the ordered product cannot be retrieved in the db |
+| 500 | Internal Server Error | Cannot load the requested pricing supplier | The pricing data for the ordered product's supplier cannot be retrieve in the db |
+| 500 | Internal Server Error | Cannot create the required folder | The order response folder configured in the Shop component is missing and cannot be created |
+| 500 | Internal Server Error | Cannot save uploaded file | |
+| 500 | Internal Server Error | Cannot update order diffusion | The ordered product cannot be updated |
+| 500 | Internal Server Error | Cannot update pricing order supplier product | The pricing data for the ordered product cannot be updated |
+| 500 | Internal Server Error | Cannot update pricing order supplier | The pricing data for the ordered product's supplier cannot be updated |
+| 500 | Internal Server Error | Cannot update pricing order | The order pricing data cannot be updated |
+| 500 | Internal Server Error | (mixed) | Error while validating an XML against an XSD or saving an uploaded file |
 
 ### Sample
 
