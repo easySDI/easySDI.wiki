@@ -75,6 +75,6 @@ Server](http://www.esri.com) ,… )
 - [[Development environment]]
 - [[Restfull Monitor API]]
 - [[WPS]] (deprecated)
-- [[Shop REST Service 4.3.0]] (easySDI >= 4.3.x)
-- [[Shop REST Service]] (easySDI >= 4.4.4)
+- [[Shop REST Service 4.3.0]] (easySDI >= 4.3.x, easySDI < 4.4.4)
+- [[Shop REST Service]] 4.4.4+ (easySDI >= 4.4.4)
 - [[Development best practices]]
